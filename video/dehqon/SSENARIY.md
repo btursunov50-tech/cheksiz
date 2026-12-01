@@ -23,3 +23,7 @@ Sahnalar zanjiri va ovoz bloki: chatdagi 2026-12-01 xabarida (13 qator). Navbat:
 | s7 | 0–3.0 s | orqadan yuradi ✅; 3 s dan o'girilganda yuzi multfilmga aylanadi ❌ — 0–3 s sekinlashtiriladi (1.8x) |
 
 Saboq: Veo Shodmon kameraga o'girilganda yuzini karikaturaga aylantiryapti (mo'ylov kattalashadi). Promptlarga «face never a cartoon, mustache keeps the same size» qo'shildi; iloji bo'lsa yuzi burilmaydigan harakat.
+| s6 (v3) | — | egasi eski k6 kadridan qildi (Shodmon bor) → yuz yana buzildi; k6b (Shodmonsiz) bilan qilinadi |
+| s8a | 0–7.9 s | Sobir yaqin planda, tuxum bilan gapiradi, yuzi o'zgarmaydi ✅ |
+
+Saboq 2 (2026-12-01): Veo Shodmonning yuzini u kameraga o'girilganda yoki ifoda o'zgarganda karikaturaga aylantiradi; promptdagi «never a cartoon» yetmaydi. Yechim: Shodmon boshini pastga egib yoki profilda turadi, ifodasi o'zgarmaydi, yuzi kichik; kerak bo'lmasa uni kadrdan chiqarish (k6b).
