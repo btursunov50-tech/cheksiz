@@ -52,7 +52,7 @@ for a, b, txt in subs:  # uzun qatorni 2 bo'lakka
     step = (b - a) / len(parts)
     for i, p in enumerate(parts): ass += f"Dialogue: 0,{a_(a + i * step)},{a_(a + (i + 1) * step - .05)},S,,0,0,0,,{p}\n"
 open(f"{W0}/sub.ass", "w").write(ass)
-MUS = os.environ.get("MUS", f"{D}/../robot/music/the_silk_road.mp3"); MSS = os.environ.get("MSS", "0")
+MUS = os.environ.get("MUS", f"{D}/music/4-freemusicforvideo-ethnic-tribal-jungle-music-495619.mp3"); MSS = os.environ.get("MSS", "0")
 ins = ["-i", f"{W0}/v.mp4"]; fc = []
 for i, (vf, st) in enumerate(voice): ins += ["-i", vf]; fc.append(f"[{i + 1}:a]adelay={int(st * 1000)}|{int(st * 1000)}[a{i}]")
 n = len(voice); ins += ["-ss", MSS, "-i", MUS]
