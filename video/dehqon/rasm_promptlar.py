@@ -44,13 +44,13 @@ S = [
  ("11", "11", "Unutmang: pul siz uchun ishlasin…", [RS], "Tong: Shodmonning hovlisida tovuq qutida o'tiribdi, u eshik oldida jilmayadi.",
   f"Wide shot at sunrise: in the small left yard a brown hen sits on the straw box; {SH} stands in his doorway smiling at it; beyond the low clay wall on the right the large poultry farm with white barns glows in the first sunlight. Golden sky."),
 ]
-DONE = {"1a", "1b", "2", "3b", "4a", "4b", "5", "7", "8a", "9a", "6", "8b"}  # tasdiqlangan (6, 8b — 9:16 ga kengaytiriladi, pastda)
+DONE = {"1a", "1b", "2", "3a", "3b", "4a", "4b", "5", "6", "7", "8a", "8b", "9a", "9b"}  # tasdiqlangan (6, 8b — 9:16 ga kengaytiriladi, pastda)
 EXT = ("Extend this exact image to a tall vertical 9:16 format. Keep everything that is already in the picture exactly the same: the same people, faces, clothes, poses, "
        "colours and drawing style, nothing moved or redrawn. Only add more of the same scene: more sky and tree leaves at the top and more ground at the bottom, so the image becomes tall. "
        "No text, no letters, no logos, no watermark, no new people, no ring or circle of light above or behind any head.")
 cards = [dict(num=f"{n}", title=f"{n}-kadr — 9:16 ga kengaytirish (ChatGPT)", shot=f"web/{k}.webp", shotcap=f"{k}.png — shu rasmni ChatGPT'ga yuklang (chatda)",
               whatlbl="Nima qilinadi", what="Rasm yaxshi, lekin 3:4 chiqqan. Shu rasmni yuklab, ChatGPT'dan tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT)
-         for n, k in (("6", "k6_3x4"), ("8b", "k8b_3x4"))] + [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w,
+         for n, k in ()] + [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w,
               prompt=f"Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style, faces and clothes as the attached reference images", ""))) for n, ln, v, r, w, p in S if n not in DONE]
 page("Ikki dehqon rasmlari", "«Ikki dehqon» — <em>boshlang'ich kadrlar</em>",
      "Faqat qolgan kadrlar (tayyorlari olib tashlandi). Har biri videoning shu sahnasi BOSHLANADIGAN payti. ChatGPT'da 9:16 ni tanlang, chapdagi namunalarni (ref_shodmon.png, ref_sobir.png — chatda) biriktiring, «Nusxa olish» bilan promptni qo'ying. Rasmlarni menga yuboring — tekshiraman.",

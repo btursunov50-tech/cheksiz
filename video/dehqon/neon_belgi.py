@@ -46,5 +46,13 @@ elif kind == "k4a":  # quti: tashqi chiziq + old qirralar
 elif kind == "k4b":
     E1 = [(0, 1118), (700, 1392), (941, 1225)]; E2 = [(700, 1392), (680, 1672)]
     im = neon(im, [E1, E2])
+elif kind == "k3a":  # TV qutisi; televizor ramkasidagi mayda yozuvni yashirish
+    d = ImageDraw.Draw(im); d.rectangle([612, 828, 648, 837], fill=(28, 26, 28))
+    O = [(436, 552), (862, 550), (941, 540)]; B = [(436, 552), (436, 890), (862, 893), (941, 905)]; V = [(862, 550), (862, 893)]
+    im = neon(im, [O, B, V])
+elif kind == "k9b":
+    O = [(405, 1350), (650, 1295), (893, 1350), (890, 1500), (615, 1595), (408, 1520), (405, 1350)]
+    E1 = [(405, 1350), (612, 1418), (893, 1350)]; E2 = [(612, 1418), (615, 1595)]
+    im = neon(im, [O, E1, E2])
 im.save(out)
 
