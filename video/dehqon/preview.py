@@ -13,12 +13,14 @@ LY = {1: "Diqqat, diqqat! Ikki dehqon bir xil tovuq bilan boshladi. O'n yildan k
       5: "Yillar o'tib, u katta parranda fermasi qurdi, ishchilar yolladi va daromadining bir qismini yana ishga tikdi.",
       6: "Qishloq shivirlay boshladi: «U boyib ketdi. Bu adolatsizlik!»",
       7: "Shodmon fermaga borib so'radi: «Biz bir xil boshlagan edik. Boylikning siri nimada?»",
-      8: "Sobir jilmaydi: «Sen tuxumni faqat pulga aylantirding. Men esa uni yangi imkoniyatga aylantirdim. Pul topishning o'zi kam, uni qanday ishlatishni ham bilish kerak.»"}
+      8: "Sobir jilmaydi: «Sen tuxumni faqat pulga aylantirding. Men esa uni yangi imkoniyatga aylantirdim. Pul topishning o'zi kam, uni qanday ishlatishni ham bilish kerak.»",
+      9: "Kambag'allikning sababi har doim ham mehnat qilmaslik emas. Ba'zan inson bor imkoniyatini faqat bugun uchun sarflaydi. Boylik ko'p pul topishda emas, topganingdan ertangi kun uchun ham foydalanishda.",
+      10: "O'sha kechasi Shodmon birinchi marta bitta tuxumni ertaga uchun ajratib qo'ydi."}
 # har qatorga: [(klip, boshi, oxiri, ulush)]
 CL = {1: [("s1a", 0, 7.93, .68), ("s1b", 0, 3.4, .32)], 2: [("s2", 0, 7.93, 1)], 3: [("s3a", 0, 6.4, .45), ("s3b", 0, 7.93, .55)],
-      4: [("s4a", 0, 7.93, .5), ("s4b", 0, 7.93, .5)], 5: [("s5", 0, 7.93, 1)], 6: [("s6", 0, 7.93, 1)], 7: [("s7", 0, 3.1, 1)], 8: [("s8a", 0, 7.93, 1)]}
+      4: [("s4a", 0, 7.93, .5), ("s4b", 0, 7.93, .5)], 5: [("s5", 0, 7.93, 1)], 6: [("s6", 0, 7.93, 1)], 7: [("s7", 0, 3.1, 1)], 8: [("s8a", 0, 7.93, .55), ("s8b", 0, 7.93, .45)], 9: [("s9a", 0, 7.93, .5), ("s9b", 0, 7.93, .5)], 10: [("s10", 0, 7.93, 1)]}
 segs, voice, t, subs = [], [], 0.0, []
-for ln in range(1, 9):
+for ln in range(1, 11):
     vf = f"{W0}/v{ln}.wav"; run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/voice/{ln:02}_usta.wav", "-af", f"atempo={SP}", "-ar", "48000", vf])
     L = dur(vf) + GAP; voice.append((vf, t)); subs.append((t, t + L - GAP, LY[ln]))
     for k, (c, a, b, sh) in enumerate(CL[ln]):

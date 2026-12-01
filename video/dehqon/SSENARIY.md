@@ -30,3 +30,7 @@ Saboq 2 (2026-12-01): Veo Shodmonning yuzini u kameraga o'girilganda yoki ifoda 
 | s6 (v4, k6b) | 0–7.9 s | 3 chol shivirlashadi, Shodmon yo'q, yuzlar barqaror ✅ |
 
 Musiqa (egasi, 2026-12-01): 4 — «Ethnic Tribal Jungle Music» (freemusicforvideo, Pixabay, 2:00), `music/4-…495619.mp3`.
+| s8b | 0–7.9 s | Sobir tuxumni beradi, Shodmon boshi egilgan, yuz barqaror ✅ |
+| s9a | 0–7.9 s | shomda tuxum bilan yuradi ✅ |
+| s9b | 0–7.9 s | hovlida o'ylanadi, quti neon saqlangan ✅ |
+| s10 | 0–7.9 s | tuxum qutiga qo'yiladi, qo'llar chiqib ketadi, neon saqlangan ✅ |
