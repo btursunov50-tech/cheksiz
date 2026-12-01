@@ -49,7 +49,7 @@ LY_EN = {1: "Attention, attention! Two farmers started with the same chickens. T
 if LANG == "ru": LY = LY_RU
 if LANG == "en": LY = LY_EN
 BT = {"uz": ("Nasiya taklifi keldimi?", "Misol hisob", ["Oyiga", "Muddat", "Jami", "Naqd narxi"], ["450 000 so'm", "× 12 oy", "5 400 000 so'm", "4 000 000 so'm"], "Ortiqcha", "+1 400 000 so'm", "Yuboring:"),
-      "ru": ("Предлагают рассрочку?", "Пример расчёта", ["В месяц", "Срок", "Итого", "Цена наличными"], ["450 000 сум", "× 12 мес.", "5 400 000 сум", "4 000 000 сум"], "Переплата", "+1 400 000 сум", "Отправьте:"),
+      "ru": ("Предлагают рассрочку?", "Пример расчёта", ["В месяц", "Срок", "Итого", "Наличными"], ["450 000 сум", "× 12 мес.", "5 400 000 сум", "4 000 000 сум"], "Переплата", "+1 400 000 сум", "Отправьте:"),
       "en": ("Got an installment offer?", "Example", ["Per month", "Term", "Total", "Cash price"], ["450,000 UZS", "× 12 months", "5,400,000 UZS", "4,000,000 UZS"], "You overpay", "+1,400,000 UZS", "Send it to:")}[LANG]
 AVQ = {"uz": "Siz-chi?|Daromadingizning qancha qismini ertangi kun uchun ajratasiz?|Izohga yozing!",
        "ru": "А вы?|Какую часть дохода вы откладываете на завтра?|Напишите в комментариях!",
