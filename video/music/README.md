@@ -12,3 +12,4 @@ Boshqa loyihalardagi treklar: `video/robot/music/`, `video/korish/music/`, `vide
 | `../robot/music/curious_unease.mp3`, `kafeda_inson_va_robot.mp3`, `doira_and_the_robot.mp3` | Suno treklari | 3:14–3:26 | egasi, Suno (bepul tarif, tijoratsiz) | — |
 | `../korish/music/Nocturnal_Tension.mp3`, `Nocturnal_Pressure.mp3` | Nocturnal Tension / Pressure | ~1:40 | egasi, Suno | Ko'rish, VAQT / Sovg'a yutdingiz |
 | `../korish/music/Whitefish_Salad_-_LATASH.mp3`, `Yo_Picasso_-_Verified_Picasso.mp3` | LATASH / Verified Picasso | 2:41 / 2:24 | YouTube Fonotekasi (monetizatsiyaga ruxsat) | — |
+| `audio_qism_1.mp3` | «audio_qism_1» (egasi yubordi, 2026-12-01) | 44:26 (mono, 64 kbit/s, −15.3 LUFS) | egasi yubordi; manbasi va litsenziyasi yozilmagan: birinchi ishlatishdan oldin egasidan so'raladi (Content ID xavfi). 3:46, 14:13, 31:41 da qisqa jimlik (qismlar orasi bo'lishi mumkin) | — |
