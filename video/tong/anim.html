@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8">
-<style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<style>html,body{margin:0;background:#000}html.clr,html.clr body{background:transparent}canvas{display:block}</style></head><body>
 <canvas id="c" width="1080" height="1080"></canvas>
 <script>
 const W=1080,H=1080,T=6,TAU=Math.PI*2;
@@ -10,6 +10,7 @@ const DAY=P.get('day')||'Shanba, 10-oktyabr';
 const WISH=P.get('wish')??'Yakshanba muborak!';
 const mark=new Image();mark.src='../mark.png';
 // Rasm fon (kuzgi O'zbekiston obidalari): ?bg=kuz/registon.jpg — gullar o'rniga rasm, sekin yaqinlashadi
+const CLEAR=P.get('clear')==='1';if(CLEAR)document.documentElement.classList.add('clr');
 const BGF=P.get('bg');const bimg=BGF?new Image():null;if(bimg)bimg.src=BGF;
 // deterministic random
 let seed=7;function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
@@ -271,9 +272,10 @@ function drawFlower(f,t){const sw=Math.sin(TAU*t/T*f.k+f.ph),br=1+.035*Math.sin(
   x.drawImage(f.spr,-f.R,-f.R+f.r*.1);x.restore();}
 function drawLeaf(l,t){const sw=Math.sin(TAU*t/T*l.k+l.ph)*.12;x.save();x.translate(l.x,l.y);x.rotate(sw);x.drawImage(l.spr,-l.R,-l.R);x.restore();}
 function photo(t){const z=1.03+.035*(.5-.5*Math.cos(TAU*t/T));
-  const sc=Math.max(W/bimg.width,H/bimg.height)*z,w=bimg.width*sc,h=bimg.height*sc;x.drawImage(bimg,(W-w)/2,(H-h)/2,w,h);
+  const sc=Math.max(W/bimg.width,H/bimg.height)*z,w=bimg.width*sc,h=bimg.height*sc;if(CLEAR)x.clearRect(0,0,W,H);else x.drawImage(bimg,(W-w)/2,(H-h)/2,w,h);
   // tepa va past yorug' parda (yozuv o'qilsin)
   let g=x.createLinearGradient(0,0,0,290);g.addColorStop(0,'rgba(255,248,232,.6)');g.addColorStop(.6,'rgba(255,248,232,.3)');g.addColorStop(1,'rgba(255,248,232,0)');x.fillStyle=g;x.fillRect(0,0,W,290);
+  if(CLEAR){let k=x.createLinearGradient(0,760,0,980);k.addColorStop(0,'rgba(10,25,45,0)');k.addColorStop(.35,'rgba(10,25,45,.42)');k.addColorStop(.75,'rgba(10,25,45,.42)');k.addColorStop(1,'rgba(10,25,45,0)');x.fillStyle=k;x.fillRect(0,760,W,220);}
   g=x.createLinearGradient(0,H-300,0,H);g.addColorStop(0,'rgba(60,30,10,0)');g.addColorStop(.4,'rgba(60,30,10,.18)');g.addColorStop(1,'rgba(60,30,10,.3)');x.fillStyle=g;x.fillRect(0,H-300,W,300);}
 function drawPhoto(t){
   photo(t);if(!SP)build();

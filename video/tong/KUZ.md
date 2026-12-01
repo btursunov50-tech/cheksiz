@@ -28,3 +28,7 @@ Egasi yuborgan 3 ta internet rasmi (park, teleminora surati) ishlatilmaydi: mual
 
 ## Ovoz (2026-11-06)
 Egasi yuborgan «Tabsirah» nashidi, 1:26.4–1:33.35 (6.95 s), past ovoz (−24 LUFS). Rus subtitri bo'yicha misralar: «Мы несём лучший путь жизни» → «И мы пришли, чтобы осветить каждую тьму» (eng yaxshi hayot yo'lini olib kelamiz / har bir zulmatni yoritish uchun keldik). Azon ishlatilmadi (bomdoddan oldin chalg'itishi mumkin). Ovoz bo'lgani uchun post endi `sendVideo` bilan ketadi (GIF ovozsiz).
+
+## Qish (2026-12-01)
+Egasi «Mürren» qishki videosini yubordi (`video/tong/qish/video/murren_manba.mp4`, 4:04, 1280×720; Shveytsariya, egasiga yuborilgan, muallifi boshqa odam — mualliflik huquqi xavfi egasiga aytildi). Undan 7 ta qorli bo'lak (162, 169, 178, 185, 193, 222, 232 s; 1:1 o'rtadan, «MÜRREN» yozuvi kesib tashlangan), ustida qor yog'adi (`snow=1`), yozuvlar shaffof qatlam (`clear=1`, `PNG=1`), shior ortida to'q yo'lak. `bash all_qish.sh`. `MEDIA_VER = "qish2026"`. Bahorda (1-mart) gullarga qaytiladi (`all.sh`).
+Kodda qishlatish ham bor: `qishla.py` (kuzgi rasmni qishga; Registon namunasi `qish/registon.jpg`), hozir ishlatilmayapti.
