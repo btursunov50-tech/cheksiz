@@ -48,9 +48,10 @@ S = [
 def prompt(p, neon, k=""):
     neg = VEO_NEG.replace("no text, no letters", "no other text, no other letters") if "NASIYA" in p else VEO_NEG
     return f"Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {neon} {STYLE} {"" if k in ("k1a", "k4b") else KEEP} {SIL}\n{neg}".replace("  ", " ")
+DONE = {"1a", "1b", "2", "3a"}  # klip tayyor
 cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/{k}.webp", shotcap=f"img/{k}.png — Veo'ga shuni yuklang (chatda)",
-              whatlbl="Ovoz", what=v, cam=c, prompt=prompt(p, ne, k)) for n, k, v, c, p, ne in S]
+              whatlbl="Ovoz", what=v, cam=c, prompt=prompt(p, ne, k)) for n, k, v, c, p, ne in S if n not in DONE]
 page("Ikki dehqon sahnalari", "«Ikki dehqon» — <em>Veo promptlari</em>",
-     "16 ta sahna, har biri 9:16, 8 s. Chapdagi kadrni Veo'ga (yoki Google Vids'ga) yuklang — ko'k neon chizilgan kadrlarni chatdan oling. Ko'k neon chiziq promptda batafsil yozilgan; Veo baribir yo'qotsa, uni videoda kodda qayta chizaman.",
+     "Faqat qolgan sahnalar (tayyor kliplar olib tashlandi), har biri 9:16, 8 s. Chapdagi kadrni Veo'ga (yoki Google Vids'ga) yuklang — ko'k neon chizilgan kadrlarni chatdan oling. Ko'k neon chiziq promptda batafsil yozilgan; Veo baribir yo'qotsa, uni videoda kodda qayta chizaman.",
      cards, os.path.join(D, "sahnalar.html"))
 print(len(cards))
