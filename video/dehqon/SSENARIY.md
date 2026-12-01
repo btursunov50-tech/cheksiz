@@ -19,3 +19,7 @@ Sahnalar zanjiri va ovoz bloki: chatdagi 2026-12-01 xabarida (13 qator). Navbat:
 | s4b | 0–7.9 s | tuxumlar yoriladi, 2 ta jo'ja chiqadi, neon saqlangan ✅ |
 | s5 | 0–7.9 s | ishchilar tuxum ortadi, mashina ketadi, kamera yuqoriga ✅ |
 | s6 | 0–1.9 s | 2 s dan Shodmonning yuzi multfilmga aylanadi (katta mo'ylov, boshqa yuz) ❌ — qayta (profilda qoladi) |
+| s6 (v2) | 0–2.0 s | yana Shodmonning yuzi multfilmga aylanadi ❌ → yangi boshlang'ich kadr k6b (faqat 3 chol, Shodmonsiz, k6 dan kesilgan) |
+| s7 | 0–3.0 s | orqadan yuradi ✅; 3 s dan o'girilganda yuzi multfilmga aylanadi ❌ — 0–3 s sekinlashtiriladi (1.8x) |
+
+Saboq: Veo Shodmon kameraga o'girilganda yuzini karikaturaga aylantiryapti (mo'ylov kattalashadi). Promptlarga «face never a cartoon, mustache keeps the same size» qo'shildi; iloji bo'lsa yuzi burilmaydigan harakat.
