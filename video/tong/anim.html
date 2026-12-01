@@ -194,7 +194,12 @@ function bg(t){
     x.fillStyle=r;x.beginPath();x.arc(b.x,b.y+Math.sin(TAU*t/T+b.ph)*8,b.r,0,TAU);x.fill();});
 }
 
-function fallPetals(t){
+const SNOW=P.get('snow')==='1';const flakes=[];
+if(SNOW){let q=4242;const r=()=>(q=(q*16807)%2147483647)/2147483647;for(let i=0;i<220;i++){const z=r();flakes.push({x:r()*W,p:r(),n:1+Math.floor(r()*2),r:1.2+z*z*5.5,a:.45+z*.5,amp:8+r()*26,ph:r()*TAU});}}
+function snowFall(t){x.save();flakes.forEach(f=>{const u=(f.p+f.n*t/T)%1,y=-20+u*(H+40),X=f.x+Math.sin(TAU*u*2+f.ph)*f.amp;
+  const g=x.createRadialGradient(X,y,0,X,y,f.r*1.8);g.addColorStop(0,'rgba(255,255,255,'+f.a+')');g.addColorStop(.5,'rgba(245,250,255,'+f.a*.6+')');g.addColorStop(1,'rgba(240,248,255,0)');
+  x.fillStyle=g;x.beginPath();x.arc(X,y,f.r*1.8,0,TAU);x.fill();});x.restore();}
+function fallPetals(t){if(SNOW)return snowFall(t);
   falls.forEach(f=>{const p=(f.p0+t/T*f.n)%1,y=-60+p*(H+120),X=f.x0+Math.sin(TAU*p*2+f.ph)*f.amp;
     x.save();x.translate(X,y);x.rotate(TAU*p*f.m+f.ph);x.scale(1,.55+.45*Math.cos(TAU*p*2+f.ph));
     const k=f.s*(KUZ?3.2:1.6)/45;x.scale(k,k);x.drawImage(KUZ?SP.pet[f.i%3===0?f.i%2:f.i%LC.length]:SP.pet[FP.indexOf(f.pal)],-45,-70);x.restore();});
