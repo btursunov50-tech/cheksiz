@@ -34,3 +34,4 @@ Musiqa (egasi, 2026-12-01): 4 — «Ethnic Tribal Jungle Music» (freemusicforvi
 | s9a | 0–7.9 s | shomda tuxum bilan yuradi ✅ |
 | s9b | 0–7.9 s | hovlida o'ylanadi, quti neon saqlangan ✅ |
 | s10 | 0–7.9 s | tuxum qutiga qo'yiladi, qo'llar chiqib ketadi, neon saqlangan ✅ |
+| s11_v2 | 0–7.9 s | Shodmon uyga kiradi, kamera osmonga, ikkinchi odam yo'q, neon saqlangan ✅ (s11 v1: 5 s dan ikkinchi Shodmon) |
