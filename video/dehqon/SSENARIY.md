@@ -6,3 +6,11 @@ Uslub: iliq qo'lda chizilgan ertak kitobi, yumshoq 3D-rasm ko'rinishi; har kadrd
 Bot: nasiya jami narxi (`bot/knowledge.js`).
 
 Sahnalar zanjiri va ovoz bloki: chatdagi 2026-12-01 xabarida (13 qator). Navbat: 1) ref_shodmon, ref_sobir → tasdiq; 2) 13 sahna boshlang'ich kadrlari (Artifact sahifa, refs bilan); 3) Veo promptlari.
+
+## Kliplar tekshiruvi (2026-12-01)
+| Klip | Ishlatiladigan qism | Izoh |
+|---|---|---|
+| s1a | 0–7.9 s | odam yo'q, karnay → tomlar ✅ (s1a_v1 eski: tomda 3D odamlar, faqat 0–1.2 s) |
+| s1b | 0–3.4 s | o'ng hovli fermaga aylanadi ✅; 3.5 s dan Shodmon va chap hovli yo'qoladi ❌ |
+| s2 | 0–7.9 s | neon savatlar saqlangan ✅; 6 s dan kulrang ro'molli o'tkinchi ayol (mayli) |
+| s3a | 0–6.4 s | neon quti saqlangan ✅; 6.5 s dan sotuvchi kiyimi o'zgaradi, quti ikkilanadi ❌ |
