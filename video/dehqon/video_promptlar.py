@@ -28,7 +28,7 @@ S = [
  ("5", "k5", "«Yillar o'tib, u katta parranda fermasi qurdi…»", "Sekin crane up (kamera yuqoriga ko'tariladi)",
   "Slow crane up from Sobir to a high view of the whole farm. Sobir keeps pointing and gives directions; the workers walk and load the egg trays into the white truck; the truck door closes and the truck starts to drive away along the road; the hens behind the wire move.", ""),
  ("6", "k6", "«Qishloq shivirlay boshladi: «U boyib ketdi. Bu adolatsizlik!»»", "Sekin push-in choyxonaga",
-  "Slow push-in toward the tapchan. The old man on the left whispers into his neighbour's ear behind his hand; the man in the middle nods; the old man on the right keeps pointing at the farm and says in Uzbek: \"U boyib ketdi. Bu adolatsizlik!\" (his lips move, the others listen). Shodmon looks toward the farm, slowly rubs his chin and frowns, thinking. Steam rises from the tea bowls.", ""),
+  "Slow push-in toward the tapchan. The old man on the left whispers into his neighbour's ear behind his hand; the man in the middle nods; the old man on the right keeps pointing at the farm and says in Uzbek: \"U boyib ketdi. Bu adolatsizlik!\" (his lips move, the others listen). Shodmon keeps his head turned in profile toward the farm the whole clip (he never turns his face to the camera), slowly rubs his chin and frowns, thinking; his face stays exactly as in the image: round, thick black mustache, no beard, natural painted face, not a cartoon. Steam rises from the tea bowls.", ""),
  ("7", "k7", "«Shodmon fermaga borib so'radi: «Biz bir xil boshlagan edik. Boylikning siri nimada?»»", "Orqadan kuzatuvchi kamera (tracking), Shodmon ketidan",
   "Tracking shot from behind: Shodmon keeps walking forward to the open gate and stops in front of Sobir (he never turns back). Sobir welcomes him with an open hand. Shodmon says in Uzbek: \"Biz bir xil boshlagan edik. Boylikning siri nimada?\" (we see his head and shoulders move as he talks); Sobir listens with a calm smile, mouth closed.", ""),
  ("8a", "k8a", "«Sobir jilmaydi: «Sen tuxumni faqat pulga aylantirding. Men esa uni yangi imkoniyatga aylantirdim…»»", "Juda sekin push-in Sobirning yuziga (close-up)",
@@ -48,7 +48,7 @@ S = [
 def prompt(p, neon, k=""):
     neg = VEO_NEG.replace("no text, no letters", "no other text, no other letters") if "NASIYA" in p else VEO_NEG
     return f"Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {neon} {STYLE} {"" if k in ("k1a", "k4b") else KEEP} {SIL}\n{neg}".replace("  ", " ")
-DONE = {"1a", "1b", "2", "3a", "3b", "4a", "4b"}  # klip tayyor
+DONE = {"1a", "1b", "2", "3a", "3b", "4a", "4b", "5"}  # klip tayyor
 cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/{k}.webp", shotcap=f"img/{k}.png — Veo'ga shuni yuklang (chatda)",
               whatlbl="Ovoz", what=v, cam=c, prompt=prompt(p, ne, k)) for n, k, v, c, p, ne in S if n not in DONE]
 page("Ikki dehqon sahnalari", "«Ikki dehqon» — <em>Veo promptlari</em>",

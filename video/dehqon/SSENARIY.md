@@ -17,3 +17,5 @@ Sahnalar zanjiri va ovoz bloki: chatdagi 2026-12-01 xabarida (13 qator). Navbat:
 | s3b | 0–7.9 s | fasllar almashadi (yoz → kuz → qish → bahor), «NASIYA» va neon oxirigacha saqlangan ✅ |
 | s4a | 0–7.9 s | Sobir tuxum qo'yadi, tovuq qutiga chiqadi, neon saqlangan ✅ |
 | s4b | 0–7.9 s | tuxumlar yoriladi, 2 ta jo'ja chiqadi, neon saqlangan ✅ |
+| s5 | 0–7.9 s | ishchilar tuxum ortadi, mashina ketadi, kamera yuqoriga ✅ |
+| s6 | 0–1.9 s | 2 s dan Shodmonning yuzi multfilmga aylanadi (katta mo'ylov, boshqa yuz) ❌ — qayta (profilda qoladi) |
