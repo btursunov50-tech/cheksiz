@@ -11,7 +11,7 @@ NEON = lambda obj: (f"NEON LINE: the {obj} is outlined by a thin bright electric
 SIL = "Only natural sounds, no music. Nobody speaks unless written below; everyone else keeps the mouth closed."
 S = [
  ("1a", "k1a", "1-qator boshi: «Diqqat, diqqat!…»", "Sekin crane down (kamera ustundan pastga tushadi)",
-  "Slow crane down: the camera starts on the old loudspeaker horn on the wooden pole and slowly moves down past the pole until the flat clay rooftops of the village fill the bottom of the frame; the horn vibrates slightly as if announcing; a few leaves of the tree move in the breeze; two sparrows fly off the roof.", ""),
+  "Slow crane down: the camera starts on the old loudspeaker horn on the wooden pole and slowly moves down past the pole until the flat clay rooftops of the village fill the bottom of the frame; the horn vibrates slightly as if announcing; a few leaves of the tree move in the breeze; two sparrows fly off the roof. NO people appear anywhere in this clip: no men, no figures on the roofs, only the pole, the horn, the roofs, the tree and the birds.", ""),
  ("1b", "k1b", "«…biri ferma egasi, biri esa hamon o'sha-o'sha.»", "Statik tepa plan, so'ng juda sekin push-in o'ng hovliga",
   "Static high wide shot, then a very slow push-in toward the right yard. Both men keep throwing grain and the hens peck. Then, step by step, the RIGHT yard grows: more hens appear, a long white barn with a red roof rises behind Sobir, then a second barn; Sobir's yard becomes a farm. The LEFT yard with Shodmon stays exactly the same small yard with four hens the whole time.", ""),
  ("2", "k2", "«Shodmon ham, Sobir ham tuxumni bozorda sotardi.»", "Sekin truck chapdan o'ngga (kamera yonlama siljiydi)",
