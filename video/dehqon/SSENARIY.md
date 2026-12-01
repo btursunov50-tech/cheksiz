@@ -14,3 +14,6 @@ Sahnalar zanjiri va ovoz bloki: chatdagi 2026-12-01 xabarida (13 qator). Navbat:
 | s1b | 0–3.4 s | o'ng hovli fermaga aylanadi ✅; 3.5 s dan Shodmon va chap hovli yo'qoladi ❌ |
 | s2 | 0–7.9 s | neon savatlar saqlangan ✅; 6 s dan kulrang ro'molli o'tkinchi ayol (mayli) |
 | s3a | 0–6.4 s | neon quti saqlangan ✅; 6.5 s dan sotuvchi kiyimi o'zgaradi, quti ikkilanadi ❌ |
+| s3b | 0–7.9 s | fasllar almashadi (yoz → kuz → qish → bahor), «NASIYA» va neon oxirigacha saqlangan ✅ |
+| s4a | 0–7.9 s | Sobir tuxum qo'yadi, tovuq qutiga chiqadi, neon saqlangan ✅ |
+| s4b | 0–7.9 s | tuxumlar yoriladi, 2 ta jo'ja chiqadi, neon saqlangan ✅ |
