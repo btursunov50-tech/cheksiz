@@ -27,3 +27,4 @@ Saboq: Veo Shodmon kameraga o'girilganda yuzini karikaturaga aylantiryapti (mo'y
 | s8a | 0–7.9 s | Sobir yaqin planda, tuxum bilan gapiradi, yuzi o'zgarmaydi ✅ |
 
 Saboq 2 (2026-12-01): Veo Shodmonning yuzini u kameraga o'girilganda yoki ifoda o'zgarganda karikaturaga aylantiradi; promptdagi «never a cartoon» yetmaydi. Yechim: Shodmon boshini pastga egib yoki profilda turadi, ifodasi o'zgarmaydi, yuzi kichik; kerak bo'lmasa uni kadrdan chiqarish (k6b).
+| s6 (v4, k6b) | 0–7.9 s | 3 chol shivirlashadi, Shodmon yo'q, yuzlar barqaror ✅ |
