@@ -1,0 +1,49 @@
+# «Sarafan radio» — boshlang'ich kadrlar (ChatGPT), 9:16 → rasm_sahifa.html
+import os, sys
+D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(D, "..", "..", ".claude", "skills", "promptlar")); from sahifa import page
+STYLE = ("Style: warm hand-painted storybook illustration with a soft painterly 3D look, exactly the same drawing style as the attached reference images, gentle warm light, "
+         "an Uzbek mahalla (neighbourhood) setting. Only 2–3 main colours in the frame: warm yellow, dark green and brick red. "
+         "No text, no letters, no numbers, no logos, no watermark, no ring or circle of light above or behind any head.")
+KA = "Karim aka (from the attached Karim reference: broad face, short grey-black beard, white doppi, dark green shirt with rolled sleeves, white apron with thin red stripes)"
+JA = "Jasur (from the attached Jasur reference: young, clean-shaven, short black hair, no hat, mustard-yellow knitted sweater over a white collar shirt, dark blue jeans)"
+G1 = "Gossip man: a thin middle-aged man with a black mustache, a grey jacket and a brown doppi"
+G2 = "his friend: a plump older man with a white beard in a dark blue chapan robe and a black-and-white doppi"
+OLD = ("1951 style: a plain classroom with a dark green chalkboard; the people wear 1950s suits and ties; muted warm colours. "
+       "Nobody in the frame is a real or famous person; the researcher is only seen from behind")
+RK, RJ = ("web/ref_karim.webp", "ref_karim.png — Karim aka"), ("web/ref_jasur.webp", "ref_jasur.png — Jasur")
+S = [
+ ("1", "1", "To'xtang! Bu xabarni ulashishdan oldin shuni ko'ring.", [RJ], "Jasur yaqin planda, telefonga qarab to'xtagan.",
+  f"Close-up of {JA} sitting on a bench in a mahalla street in the evening, looking down at his smartphone with a doubtful frown, his thumb stopped just above the screen. The screen faces him and glows softly; we do not see the screen."),
+ ("2", "2", "Bir kuni mahallada gap tarqaldi: «Karim akaning do'konidagi go'sht buzuq ekan».", [], "Choyxona so'risi: bir kishi ikkinchisining qulog'iga shivirlaydi; uzoqda Karim akaning do'koni.",
+  f"Medium shot of a wooden tapchan at a mahalla teahouse under a big tree. {G1} leans toward {G2} and whispers into his ear behind his hand; the friend's eyebrows go up in surprise. A teapot and two full tea bowls on the tapchan. Far in the background across the street: a small butcher shop with a green awning and an open door, no signs."),
+ ("3", "3", "Bir odam aytdi. Ikkinchisi ishondi. Uchinchisi boshqasiga yetkazdi…", [], "Mahalla ko'chasi: juft-juft odamlar bir-biriga shivirlaydi (zanjir).",
+  "Wide shot of a sunny mahalla street with clay walls and wooden gates: along the street, three separate pairs of people whisper to each other, one after another like a chain — two women in headscarves at a gate, two old men on a bench, two young men by a bicycle — each pair leaning in, one hand covering the mouth. Long warm shadows."),
+ ("3b", "3", "…Kechqurun gap butun mahallaga yoyildi.", [], "Kechqurun: derazalarda telefon chiroqlari, gap uydan uyga.",
+  "Wide shot of the same mahalla at dusk from a low rooftop: in many lit windows we see people holding glowing phones to their ears or reading them; thin warm light lines connect the windows like a spreading web. Deep blue sky, warm window light."),
+ ("4", "4", "Hech kim go'shtni ko'rmagan edi. Lekin hamma «hamma gapiryapti-ku» dedi.", [RK], "Odamlar do'kon yonidan o'tib, boshqa tomonga burilib ketadi; Karim aka peshtaxtada hayron.",
+  f"Medium-wide shot of a small clean butcher shop with a green awning, seen from the street: {KA} stands behind his counter with fresh red meat, looking surprised and a little hurt. In front of the shop, two women with shopping bags walk past and turn their heads away, heading the other way. No signs, no price tags."),
+ ("6", "6", "Nega odamlar ko'rmagan narsasiga ishonadi? 1951 yilda psixolog Solomon Ash buni tekshirgan.", [], "1951: tajriba xonasi, olim orqasi bilan doska oldida.",
+  f"{OLD}. Medium-wide shot: a researcher in a grey 1950s suit stands with his back to the camera at the chalkboard, holding a piece of chalk; seven young men in suits sit in a row at a long wooden table facing the board. The chalkboard is still empty."),
+ ("7", "7", "U odamlarga uchta chiziqni ko'rsatib… Javob juda oson edi.", [], "Doska yaqin planda: chapda bitta chiziq, o'ngda uchta chiziq (harflarni kodda qo'shaman).",
+  f"{OLD}. Close-up of the dark green chalkboard: on the left one single white vertical chalk line; on the right three white vertical chalk lines of clearly different heights, the middle one exactly as tall as the left line, the other two clearly shorter and longer. Nothing else written on the board, no letters, no numbers."),
+ ("8", "8", "Lekin xonadagi boshqalar ataylab noto'g'ri javob aytdi… O'z ko'zi bilan ko'rib turgan bo'lsa ham.", [], "Stol: 6 kishi bir tomonga qaraydi, chetdagi yigit ikkilanib, qo'shnilariga qaraydi.",
+  f"{OLD}. Medium shot along the table: six young men in suits sit in a row; the five on the left look confidently at the board with their mouths open as if answering together; the last young man on the right, with round glasses and neat brown hair, looks at the board, then sideways at the others, his eyebrows drawn together in doubt, biting his lip."),
+ ("9", "9", "Karim akaning mahallasida ham xuddi shunday bo'ldi: ko'pchilikning ovozi dalilning o'rnini egalladi.", [RK], "Do'kon bo'm-bo'sh, Karim aka yolg'iz peshtaxtada.",
+  f"Medium shot inside the small butcher shop: {KA} stands alone behind his counter with fresh meat, his hands resting on the counter, looking at the empty street through the open door with a sad tired face. The shop is clean and bright but empty; a fly-free glass case. No signs, no price tags."),
+ ("10", "10", "Bir hafta o'tib ma'lum bo'ldi: gapni raqib do'kon tarqatgan ekan. Go'sht toza edi. Lekin mijozlar qaytmadi.", [RK], "Sanitar shifokor oq xalatda qog'oz beradi (faqat yashil «✓» muhr), Karim aka uni oladi; do'kon baribir bo'sh.",
+  f"Medium shot in the butcher shop: a woman sanitary inspector in a white coat and a white cap hands {KA} a sheet of paper with only a big green check-mark stamp on it and a few faint grey lines (no readable text); Karim aka takes it with both hands, relieved but sad. Through the door the street is still empty."),
+ ("11", "11", "Alloh taolo ogohlantiradi: «Agar sizga bir xabar kelsa, uni aniqlab ko'ring…»", [], "Gap tarqatgan ikki kishi ko'chaning narigi tomonida, bo'sh do'konga uyalib qarab turibdi.",
+  f"Medium-wide shot from across the street: {G1} and {G2} stand side by side on the pavement, looking at the small empty butcher shop with the green awning; their heads are lowered, their shoulders slumped, ashamed. Evening light, long shadows."),
+ ("12", "12", "«Bilmagan narsangga ergashma»… uch savol bering: kim aytdi? O'zi ko'rganmi? Dalil qayerda?", [RJ], "Jasur skameykada telefonga qarab o'ylanadi (1-kadr davomi).",
+  f"Medium shot of {JA} on the same mahalla bench in the evening, holding his phone, looking up from it and thinking, one finger raised slightly as if counting. Warm street lamp light."),
+ ("13", "13", "Gapni tarqatish oson. Haqiqatni tekshirish esa mas'uliyat.", [RJ], "Qo'llar va telefon yaqin planda: ekranda ikki oddiy tugma (yashil strelka, qizil ✕), barmoq qizilga yaqinlashyapti.",
+  f"Close-up over the shoulder of {JA}: his hands hold the phone; the screen shows only two big plain round buttons, a green arrow button and a red cross button, nothing else on the screen; his thumb moves toward the red cross button. Warm evening light."),
+]
+cards = [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w,
+              prompt="Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style as the attached reference images", "")))
+         for n, ln, v, r, w, p in S]
+page("Sarafan radio rasmlari", "«Sarafan radio» — <em>boshlang'ich kadrlar</em>",
+     "13 ta kadr, har biri sahna BOSHLANADIGAN payt. ChatGPT'da 9:16 ni tanlang, chapdagi namunani (ref_karim.png / ref_jasur.png — chatda) biriktiring. 5, 14, 15-qatorlar (oyat, bot, avatar) kodda qilinadi.",
+     cards, os.path.join(D, "rasm_sahifa.html"))
+print(len(cards))
