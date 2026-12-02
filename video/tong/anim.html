@@ -275,7 +275,7 @@ function photo(t){const z=1.03+.035*(.5-.5*Math.cos(TAU*t/T));
   const sc=Math.max(W/bimg.width,H/bimg.height)*z,w=bimg.width*sc,h=bimg.height*sc;if(CLEAR)x.clearRect(0,0,W,H);else x.drawImage(bimg,(W-w)/2,(H-h)/2,w,h);
   // tepa va past yorug' parda (yozuv o'qilsin)
   let g=x.createLinearGradient(0,0,0,290);g.addColorStop(0,'rgba(255,248,232,.6)');g.addColorStop(.6,'rgba(255,248,232,.3)');g.addColorStop(1,'rgba(255,248,232,0)');x.fillStyle=g;x.fillRect(0,0,W,290);
-  if(CLEAR){let k=x.createLinearGradient(0,760,0,980);k.addColorStop(0,'rgba(10,25,45,0)');k.addColorStop(.35,'rgba(10,25,45,.42)');k.addColorStop(.75,'rgba(10,25,45,.42)');k.addColorStop(1,'rgba(10,25,45,0)');x.fillStyle=k;x.fillRect(0,760,W,220);}
+  if(CLEAR||SNOW){let k=x.createLinearGradient(0,760,0,980);k.addColorStop(0,'rgba(10,25,45,0)');k.addColorStop(.35,'rgba(10,25,45,.42)');k.addColorStop(.75,'rgba(10,25,45,.42)');k.addColorStop(1,'rgba(10,25,45,0)');x.fillStyle=k;x.fillRect(0,760,W,220);}
   g=x.createLinearGradient(0,H-300,0,H);g.addColorStop(0,'rgba(60,30,10,0)');g.addColorStop(.4,'rgba(60,30,10,.18)');g.addColorStop(1,'rgba(60,30,10,.3)');x.fillStyle=g;x.fillRect(0,H-300,W,300);}
 function drawPhoto(t){
   photo(t);if(!SP)build();

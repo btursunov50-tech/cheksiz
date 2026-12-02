@@ -32,3 +32,4 @@ Egasi yuborgan «Tabsirah» nashidi, 1:26.4–1:33.35 (6.95 s), past ovoz (−24
 ## Qish (2026-12-01)
 Egasi «Mürren» qishki videosini yubordi (`video/tong/qish/video/murren_manba.mp4`, 4:04, 1280×720; Shveytsariya, egasiga yuborilgan, muallifi boshqa odam — mualliflik huquqi xavfi egasiga aytildi). Undan 7 ta qorli bo'lak (162, 169, 178, 185, 193, 222, 232 s; 1:1 o'rtadan, «MÜRREN» yozuvi kesib tashlangan), ustida qor yog'adi (`snow=1`), yozuvlar shaffof qatlam (`clear=1`, `PNG=1`), shior ortida to'q yo'lak. `bash all_qish.sh`. `MEDIA_VER = "qish2026"`. Bahorda (1-mart) gullarga qaytiladi (`all.sh`).
 Kodda qishlatish ham bor: `qishla.py` (kuzgi rasmni qishga; Registon namunasi `qish/registon.jpg`), hozir ishlatilmayapti.
+- 2026-12-02: juma = egasining Shahrisabz Oqsaroy surati (`qish/oqsaroy_asl.jpg`), `qishla_yashil.py` bilan qishga aylantirildi (o't va daraxtlar qor, yo'lakda qor), qor yog'adi; shior ortida to'q yo'lak (snow=1). MEDIA_VER = qish2026b.

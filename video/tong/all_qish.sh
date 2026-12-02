@@ -13,7 +13,10 @@ r seshanba   169 "Seshanba"   "Kuningiz%20barakali%20o'tsin!"                   
 r chorshanba 178 "Chorshanba" "Ishlaringizga%20omad!"                           "Alp%20tog'lari" &
 r payshanba  185 "Payshanba"  "Niyatlaringiz%20ijobat%20bo'lsin!"               "Alp%20tog'lari" &
 wait
-r juma       193 "Juma%20ayyomingiz%20muborak%20bo'lsin!" ""                        "Alp%20tog'lari" &
+# juma: egasining Oqsaroy surati (2026-12-02), qishga aylantirilgan (qishla_yashil.py), rasm fon + qor
+j(){ F=fr_juma; rm -rf $F; DUR=6.96 node frames.js "mode=day&kuz=1&snow=1&theme=kuz1&day=Juma%20ayyomingiz%20muborak%20bo'lsin!&wish=&place=Shahrisabz,%20Oqsaroy&bg=qish/oqsaroy.jpg" $F 25
+  ffmpeg -v error -y -framerate 25 -i $F/f%04d.jpg -i audio/nashid.m4a -map 0:v -map 1:a -c:a aac -b:a 128k -shortest -c:v libx264 -preset slow -crf 22 -pix_fmt yuv420p -movflags +faststart $OUT/juma.mp4; rm -rf $F; echo done juma; }
+j &
 r shanba     222 "Shanba"     "Kuningiz%20hamisha%20Alloh%20panohida%20o'tsin!" "Alp%20tog'lari,%20Shilthorn" &
 r yakshanba  232 "Yakshanba"  "Oilangiz%20bilan%20xayrli%20dam%20oling!"        "Alp%20tog'lari,%20Shilthorn" &
 wait; ls -la $OUT
