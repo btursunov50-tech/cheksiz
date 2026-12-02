@@ -6,14 +6,14 @@ STYLE = ("Style: warm hand-painted storybook illustration with a soft painterly 
          "an Uzbek mahalla (neighbourhood) setting. Only 2–3 main colours in the frame: warm yellow, dark green and brick red. "
          "No text, no letters, no numbers, no logos, no watermark, no ring or circle of light above or behind any head.")
 KA = "Karim aka (from the attached Karim reference: broad face, short grey-black beard, white doppi, dark green shirt with rolled sleeves, white apron with thin red stripes)"
-JA = "Jasur (from the attached Jasur reference: young, clean-shaven, short black hair, no hat, mustard-yellow knitted sweater over a white collar shirt, dark blue jeans)"
+JA = "Usta (from the attached Usta reference: a man of about 40 with a short dark beard and mustache, a black-and-white Chust doppi, a long dark chapan robe with a gold ornamental border over a light shirt, a brick-red sash; no lantern in this scene)"
 G1 = "Gossip man: a thin middle-aged man with a black mustache, a grey jacket and a brown doppi"
 G2 = "his friend: a plump older man with a white beard in a dark blue chapan robe and a black-and-white doppi"
 OLD = ("1951 style: a plain classroom with a dark green chalkboard; the people wear 1950s suits and ties; muted warm colours. "
        "Nobody in the frame is a real or famous person; the researcher is only seen from behind")
-RK, RJ = ("web/ref_karim.webp", "ref_karim.png — Karim aka"), ("web/ref_jasur.webp", "ref_jasur.png — Jasur")
+RK, RJ = ("web/ref_karim.webp", "ref_karim.png — Karim aka"), ("web/ref_usta.webp", "ref_usta.png — Usta")
 S = [
- ("1", "1", "To'xtang! Bu xabarni ulashishdan oldin shuni ko'ring.", [RJ], "Jasur yaqin planda, telefonga qarab to'xtagan.",
+ ("1", "1", "To'xtang! Bu xabarni ulashishdan oldin shuni ko'ring.", [RJ], "Usta yaqin planda, telefonga qarab to'xtagan.",
   f"Close-up of {JA} sitting on a bench in a mahalla street in the evening, looking down at his smartphone, about to share a message: his thumb is moving down toward the screen, his face still relaxed. The screen faces him and glows softly; we do not see the screen."),
  ("2", "2", "Bir kuni mahallada gap tarqaldi: «Karim akaning do'konidagi go'sht buzuq ekan».", [], "Choyxona so'risi: bir kishi ikkinchisining qulog'iga shivirlaydi; uzoqda Karim akaning do'koni.",
   f"Medium shot of a wooden tapchan at a mahalla teahouse under a big tree. {G1} has just leaned toward {G2} and starts whispering into his ear behind his hand; the friend still holds his tea bowl and listens with a calm face. A teapot and two full tea bowls on the tapchan. Far in the background across the street: a small butcher shop with a green awning and an open door, no signs."),
@@ -35,7 +35,7 @@ S = [
   f"Medium shot in the butcher shop: a woman sanitary inspector in a white coat and a white cap holds out a sheet of paper toward {KA} with only a big green check-mark stamp on it and a few faint grey lines (no readable text); Karim aka's hands are just reaching for it. Through the door the street is still empty."),
  ("11", "11", "Alloh taolo ogohlantiradi: «Agar sizga bir xabar kelsa, uni aniqlab ko'ring…»", [], "Gap tarqatgan ikki kishi ko'chaning narigi tomonida, bo'sh do'konga uyalib qarab turibdi.",
   f"Medium-wide shot from across the street: {G1} and {G2} stand side by side on the pavement, looking at the small empty butcher shop with the green awning; they have just stopped and look at the shop, their faces turning serious. Evening light, long shadows."),
- ("12", "12", "«Bilmagan narsangga ergashma»… uch savol bering: kim aytdi? O'zi ko'rganmi? Dalil qayerda?", [RJ], "Jasur skameykada telefonga qarab o'ylanadi (1-kadr davomi).",
+ ("12", "12", "«Bilmagan narsangga ergashma»… uch savol bering: kim aytdi? O'zi ko'rganmi? Dalil qayerda?", [RJ], "Usta skameykada telefonga qarab o'ylanadi (1-kadr davomi).",
   f"Medium shot of {JA} on the same mahalla bench in the evening, holding his phone, has just lifted his eyes from the phone and looks ahead, thinking, his free hand resting on his knee. Warm street lamp light."),
  ("13", "13", "Gapni tarqatish oson. Haqiqatni tekshirish esa mas'uliyat.", [RJ], "Qo'llar va telefon yaqin planda: ekranda ikki oddiy tugma (yashil strelka, qizil ✕), barmoq qizilga yaqinlashyapti.",
   f"Close-up over the shoulder of {JA}: his hands hold the phone; the screen shows only two big plain round buttons, a green arrow button and a red cross button, nothing else on the screen; his thumb hovers between the two buttons, not touching either yet. Warm evening light."),
@@ -47,6 +47,6 @@ cards = [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, w
               prompt="Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style as the attached reference images", "")))
          for n, ln, v, r, w, p in S]
 page("Sarafan radio rasmlari", "«Sarafan radio» — <em>boshlang'ich kadrlar</em>",
-     "13 ta kadr, har biri sahna BOSHLANADIGAN payt. ChatGPT'da 9:16 ni tanlang, chapdagi namunani (ref_karim.png / ref_jasur.png — chatda) biriktiring. 5, 14, 15-qatorlar (oyat, bot, avatar) kodda qilinadi.",
+     "13 ta kadr, har biri sahna BOSHLANADIGAN payt. ChatGPT'da 9:16 ni tanlang, chapdagi namunani (ref_karim.png / ref_usta.png — chatda) biriktiring. 5, 14, 15-qatorlar (oyat, bot, avatar) kodda qilinadi.",
      cards, os.path.join(D, "rasm_sahifa.html"))
 print(len(cards))
