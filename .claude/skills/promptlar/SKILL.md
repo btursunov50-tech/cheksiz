@@ -20,6 +20,7 @@ Namuna loyiha: `video/qora/` (`rasm_promptlar.py`, `video_promptlar.py`). Sahifa
 10. **Mantiq**: sahna haqiqatga mos (muzlatkichdan issiq somsa chiqmaydi, varaq g'oyib bo'lmaydi, og'izdan tutun yo'q).
 
 ## Ish tartibi
+0. **AVVAL VEO PROMPTI, KEYIN RASM PROMPTI** (egasi, 2026-12-02, «har bir video va rasm uchun saqla»): rasm promptini yozishdan oldin shu sahnaning Veo promptini to'liq yozing (`video_promptlar.py`), keyin rasmni aynan o'sha harakat BOSHLANADIGAN payt qilib yozing (barmoq ekranga ketyapti, ayollar do'konga yaqinlashyapti — o'tib ketgan emas; qog'oz uzatilyapti — olingan emas; zanjirda faqat birinchi juft shivirlaydi). Rasm sahifasida har kartada «→ VIDEODA: …» (Veo promptidagi harakat) ko'rsatilsin (`rasm_promptlar.py` `video_promptlar.py` dagi `S` ni o'qiydi, «Sarafan radio» namunasi). Yo'nalish, rekvizit holati va keyingi sahnaga ulanish shu bosqichda tekshiriladi.
 1. Loyihada `rasm_promptlar.py` / `video_promptlar.py` yozing (ro'yxat `S`, `prompt()` funksiyasi) — `sahifa.page()` bilan HTML, `.txt` bilan matn.
 2. Sahifani bitta Artifact sifatida chop eting (birinchi marta `Artifact quickstart` → publish, `files` bilan `web/*.webp`); keyin har o'zgarishda **o'sha fayl yo'li** bilan qayta publish (URL o'zgarmaydi). Rasmlar tasdiqlangach sahifa video bosqichiga o'tadi: faqat tasdiqlangan rasm, nima bo'ladi, kamera, Veo prompt.
 3. Chatda: image promptlar — har biri alohida kod blokida (to'liq); Veo promptlar — faqat sahifada (chatda havola va qaysi sahnalar qo'shilgani), lekin tuzatilgan bitta prompt chatda ham berilishi mumkin.
