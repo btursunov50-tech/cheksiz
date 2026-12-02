@@ -28,7 +28,7 @@ S = [
  ("7", "7", "U odamlarga uchta chiziqni ko'rsatib… Javob juda oson edi.", [], "Doska yaqin planda: chapda bitta chiziq, o'ngda uchta chiziq (harflarni kodda qo'shaman).",
   f"{OLD}. Close-up of the dark green chalkboard: on the left one single white vertical chalk line; on the right three white vertical chalk lines of clearly different heights, the middle one exactly as tall as the left line, the other two clearly shorter and longer. Nothing else written on the board, no letters, no numbers."),
  ("8", "8", "Lekin xonadagi boshqalar ataylab noto'g'ri javob aytdi… O'z ko'zi bilan ko'rib turgan bo'lsa ham.", [], "Stol: 6 kishi bir tomonga qaraydi, chetdagi yigit ikkilanib, qo'shnilariga qaraydi.",
-  f"{OLD}. Medium shot along the table: six young men in suits sit in a row; the five on the left look confidently at the board with their mouths open as if answering together; the last young man on the right, with round glasses and neat brown hair, looks at the board, then sideways at the others, his eyebrows drawn together in doubt, biting his lip."),
+  f"{OLD}. Medium shot along the table: six young men in suits sit in a row, and EVERY man has a clearly different face and look: one is blond with a thin face, one is plump with short black hair, one has red hair and freckles, one is bald-headed with a small mustache, one has wavy brown hair and a long nose — no two faces are alike; on the left side of the board there is one white chalk line and on the right three lines of different heights; the five men on the left look confidently at the board with their mouths open as if answering together; the last young man on the right, with round glasses and neat brown hair, looks at the board, then sideways at the others, his eyebrows drawn together in doubt, biting his lip."),
  ("9", "9", "Karim akaning mahallasida ham xuddi shunday bo'ldi: ko'pchilikning ovozi dalilning o'rnini egalladi.", [RK], "Do'kon bo'm-bo'sh, Karim aka yolg'iz peshtaxtada.",
   f"Medium shot inside the small butcher shop: {KA} stands alone behind his counter with fresh meat, his hands resting on the counter, looking at the empty street through the open door with a sad tired face. The shop is clean and bright but empty; a fly-free glass case. No signs, no price tags."),
  ("10", "10", "Bir hafta o'tib ma'lum bo'ldi: gapni raqib do'kon tarqatgan ekan. Go'sht toza edi. Lekin mijozlar qaytmadi.", [RK], "Sanitar shifokor oq xalatda qog'oz beradi (faqat yashil «✓» muhr), Karim aka uni oladi; do'kon baribir bo'sh.",
@@ -43,12 +43,12 @@ S = [
 import importlib.util
 _sp = importlib.util.spec_from_file_location("vp", os.path.join(D, "video_promptlar.py")); _v = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_v)
 VID = {n: p for n, c, p in _v.S}
-DONE = {"1", "2", "3", "3b"}  # tasdiqlangan, faqat 9:16 ga kengaytiriladi
+DONE = {"1", "2", "3", "3b", "4", "6", "7"}  # tasdiqlangan, faqat 9:16 ga kengaytiriladi
 EXT = ("Extend this exact image to a tall vertical 9:16 format. Keep everything that is already in the picture exactly the same: the same people, faces, clothes, poses, "
        "colours and painting style, nothing moved or redrawn. Only add more of the same scene: more sky and tree leaves at the top and more ground at the bottom, so the image becomes tall. "
        "No text, no letters, no logos, no watermark, no new people, no ring or circle of light above or behind any head.")
 ext_cards = [dict(num=n, title=f"{n}-kadr — 9:16 ga kengaytirish (ChatGPT)", shot=f"web/k{n}_3x4.webp", shotcap=f"k{n}_3x4.png — shu rasmni ChatGPT'ga yuklang (chatda)",
-                  whatlbl="Nima qilinadi", what="Rasm tasdiqlandi, lekin 3:4 chiqqan. Shu rasmni yuklab, tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT) for n in ("1", "2", "3", "3b")]
+                  whatlbl="Nima qilinadi", what="Rasm tasdiqlandi, lekin 3:4 chiqqan. Shu rasmni yuklab, tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT) for n in ("1", "2", "3", "3b", "4")]
 cards = ext_cards + [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w + "  →  VIDEODA: " + VID.get(n, "").split(". ", 1)[-1],
               prompt="Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style as the attached reference images", "")))
          for n, ln, v, r, w, p in S if n not in DONE]
