@@ -1,0 +1,9 @@
+# «Sarafan radio» — mish-mish qanday haqiqatdek qabul qilinadi (2026-12-02)
+
+Asos: egasining ssenariysi (`sarafan_radio_scenariy.txt`), Claude bitta voqeaga birlashtirdi (Karim akaning do'koni, o'ylab topilgan masal).
+Hikoyachi: Usta ovozi, 9:16, ~1:55. Hook (en) «Stop. Before you forward that message, watch this.» — 87.0.
+Fakt: Solomon Ash, 1951 tajribasi, «Studies of Independence and Conformity», 1956 (Psychological Monographs 70(9)); tanqidiy sinovlarda ~32% javob ko'pchilikka ergashgan — «har uch javobdan biri».
+Oyat ma'nolari (egasi so'radi): Hujurot 12 (gumon, g'iybat), Hujurot 6 (xabarni aniqlash), Isro 36 (bilmagan narsaga ergashmaslik) — videodan oldin ishonchli tarjima bilan solishtiriladi.
+Bot: shubhali xabarni tekshirishni o'rgatadi (`bot/knowledge.js` Scams; «mish-mish / soxta yangilik» mavzusi qo'shiladi).
+Tajriba sahnasi: doskada namuna chiziq + A, B, C; 5 yordamchi «A!» deydi, 6-ishtirokchi B ni ko'rib turib ham «A…» deydi; «har uch javobdan biri» — 3 belgi, biri qizil.
+Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (boshqalar 89–154) — egasidan eshitib ko'rish so'raladi.
