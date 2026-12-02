@@ -6,7 +6,7 @@ const W=1080,H=1080,T=6,TAU=Math.PI*2;
 const c=document.getElementById('c');let x=c.getContext('2d');
 const P=new URLSearchParams(location.search);
 const MODE=P.get('mode')||'sat';           // sat = shior o'rtada, day = shior pastda
-const DAY=P.get('day')||'Shanba, 10-oktyabr';
+const DAY=P.has('day')?P.get('day'):'Shanba, 10-oktyabr';
 const WISH=P.get('wish')??'Yakshanba muborak!';
 const mark=new Image();mark.src='../mark.png';
 // Rasm fon (kuzgi O'zbekiston obidalari): ?bg=kuz/registon.jpg — gullar o'rniga rasm, sekin yaqinlashadi
@@ -283,7 +283,8 @@ function drawPhoto(t){
   fallPetals(t);
   goldText('XAYRLI TONG',540,95,100,'bold Spx "DejaVu Serif"',t,.5,1);
   x.font='bold 40px "DejaVu Serif"';
-  if(!WISH){if(x.measureText(DAY+' · '+PLACE).width<=1000)plainText(DAY+' · '+PLACE,540,185,'bold 40px "DejaVu Serif"','#0b5d2a');
+  if(!DAY){plainText(PLACE,540,185,'bold 42px "DejaVu Serif"','#0b5d2a');}
+  else if(!WISH){if(x.measureText(DAY+' · '+PLACE).width<=1000)plainText(DAY+' · '+PLACE,540,185,'bold 40px "DejaVu Serif"','#0b5d2a');
     else{plainText(DAY,540,185,'bold 40px "DejaVu Serif"','#0b5d2a');plainText(PLACE,540,240,'bold italic 34px "Liberation Serif"','#8a1c3c');}}else{
   const one=DAY+' · '+WISH,long=x.measureText(one).width>1000;
   if(!long){plainText(one,540,185,'bold 40px "DejaVu Serif"','#0b5d2a');if(PLACE)plainText(PLACE,540,240,'bold italic 34px "Liberation Serif"','#8a1c3c');}

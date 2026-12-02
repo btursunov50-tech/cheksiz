@@ -5,7 +5,24 @@
 const MEDIA_URL = "https://cheksiz-one.vercel.app/infinite/media/tong/";
 const CHANNEL = "@infinite_ai_and_me";
 // Bump when the videos change: Telegram caches a file by its URL, so a new query string makes it fetch the new video.
-const MEDIA_VER = "qish2026b";
+const MEDIA_VER = "qish2026c";
+
+// Winter (owner, 2026-12-02): Dec 1 – Feb 28/29. Friday is always Shahrisabz (juma.mp4); the other 6 days rotate through
+// 12 videos (city, mountain, city, ...), so the whole set repeats every 2 weeks. Videos carry no weekday text.
+const QISH = Array.from({ length: 12 }, (_, i) => `qish${String(i + 1).padStart(2, "0")}`);
+const QISH_START = "2026-12-01";
+function winterFile(t) {
+  if (!(t.month === 11 || t.month <= 1)) return null; // dekabr, yanvar, fevral
+  if (t.weekday === 5) return "juma";
+  // count non-Friday days since the start, so the 12 videos go in order without gaps
+  const days = Math.round((Date.parse(t.iso) - Date.parse(QISH_START)) / 86400000);
+  const weeks = Math.floor(days / 7), rest = days % 7;
+  const startDow = new Date(QISH_START + "T00:00:00Z").getUTCDay();
+  let extra = 0;
+  for (let k = 0; k < rest; k++) if ((startDow + k) % 7 !== 5) extra++;
+  const idx = weeks * 6 + extra;
+  return QISH[((idx % QISH.length) + QISH.length) % QISH.length];
+}
 
 // Index = JS getUTCDay() of the Tashkent date (0 = Sunday).
 const DAYS = [
@@ -72,7 +89,7 @@ function buildPost(now = new Date()) {
   // Tip 1 on the first post day (2026-10-10), then one new tip per day in order.
   const n = Math.round((Date.parse(t.iso) - Date.parse("2026-10-10")) / 86400000);
   const tip = TIPS[((n % TIPS.length) + TIPS.length) % TIPS.length];
-  const file = SPECIAL.includes(t.iso) ? t.iso : day.file;
+  const file = SPECIAL.includes(t.iso) ? t.iso : winterFile(t) || day.file;
   const born = BIRTHDAYS[t.iso.slice(5)] || [];
   // HTML caption (parse_mode HTML): escape every text, then bold the greeting and the date (owner, 2026-11-06).
   const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -123,4 +140,4 @@ const CLIP = {
   ].join("\n"),
 };
 
-module.exports = { buildPost, CHANNEL, SUBS_KEY, CLIP, TIPS, DAYS };
+module.exports = { winterFile, buildPost, CHANNEL, SUBS_KEY, CLIP, TIPS, DAYS };
