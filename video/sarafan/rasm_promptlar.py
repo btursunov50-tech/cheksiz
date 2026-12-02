@@ -43,12 +43,12 @@ S = [
 import importlib.util
 _sp = importlib.util.spec_from_file_location("vp", os.path.join(D, "video_promptlar.py")); _v = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_v)
 VID = {n: p for n, c, p in _v.S}
-DONE = {"1", "2", "3", "3b", "4", "6", "7"}  # tasdiqlangan, faqat 9:16 ga kengaytiriladi
+DONE = {"1", "2", "3", "3b", "4", "6", "7", "9", "10", "11", "12", "13"}  # tasdiqlangan, faqat 9:16 ga kengaytiriladi
 EXT = ("Extend this exact image to a tall vertical 9:16 format. Keep everything that is already in the picture exactly the same: the same people, faces, clothes, poses, "
        "colours and painting style, nothing moved or redrawn. Only add more of the same scene: more sky and tree leaves at the top and more ground at the bottom, so the image becomes tall. "
        "No text, no letters, no logos, no watermark, no new people, no ring or circle of light above or behind any head.")
 ext_cards = [dict(num=n, title=f"{n}-kadr — 9:16 ga kengaytirish (ChatGPT)", shot=f"web/k{n}_3x4.webp", shotcap=f"k{n}_3x4.png — shu rasmni ChatGPT'ga yuklang (chatda)",
-                  whatlbl="Nima qilinadi", what="Rasm tasdiqlandi, lekin 3:4 chiqqan. Shu rasmni yuklab, tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT) for n in ("1", "2", "3", "3b", "4")]
+                  whatlbl="Nima qilinadi", what="Rasm tasdiqlandi, lekin 3:4 chiqqan. Shu rasmni yuklab, tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT) for n in ("1", "2", "3", "3b", "4", "10")]
 cards = ext_cards + [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w + "  →  VIDEODA: " + VID.get(n, "").split(". ", 1)[-1],
               prompt="Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style as the attached reference images", "")))
          for n, ln, v, r, w, p in S if n not in DONE]
