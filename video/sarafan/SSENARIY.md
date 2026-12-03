@@ -15,3 +15,4 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s3 | 0–7.9 s | choyxona: chol choy ichadi, hayron bo'ladi, piyolani qo'yib do'konga qaraydi ✅ |
 | s2 | 0–2.6 s | ayollar shivirlaydi, tinglovchi ayol o'ngga yuradi ✅; 2.7–3.6 s kadr eriydi (sakrash), 3.6 s dan sahna yaqinroq, ikkinchi ayol klonlanadi — kesiladi |
 | s3b | 0–2.8 s | derazalar, mahalla ✅; 2.8 s dan osmonda qurilish krani paydo bo'ladi — kesiladi yoki qayta |
+| s2_v2 | 0–2.4 s | ayollar shivirlaydi ✅; 2.5 s dan yangi odamlar paydo bo'ladi, ayol ikkilanadi, sahna o'zgaradi — kesiladi |
