@@ -48,11 +48,11 @@ EXT = ("Extend this exact image to a tall vertical 9:16 format. Keep everything 
        "colours and painting style, nothing moved or redrawn. Only add more of the same scene: more sky and tree leaves at the top and more ground at the bottom, so the image becomes tall. "
        "No text, no letters, no logos, no watermark, no new people, no ring or circle of light above or behind any head.")
 ext_cards = [dict(num=n, title=f"{n}-kadr — 9:16 ga kengaytirish (ChatGPT)", shot=f"web/k{n}_3x4.webp", shotcap=f"k{n}_3x4.png — shu rasmni ChatGPT'ga yuklang (chatda)",
-                  whatlbl="Nima qilinadi", what="Rasm tasdiqlandi, lekin 3:4 chiqqan. Shu rasmni yuklab, tepasi va pastini qo'shib 9:16 qilishni so'rang.", prompt=EXT) for n in ("1", "2", "3", "3b", "4", "10")]
+                  whatlbl="Nima qilinadi", what="Rasmni yuklang va promptni bering.", prompt=EXT) for n in ("1", "2", "3", "3b", "4", "10")]
 cards = ext_cards + [dict(num=n, title=f"{n}-kadr — rasm (ChatGPT), 9:16 (tik)", refs=r, whatlbl=f"Ovoz ({ln}-qator): {v}", what=w + "  →  VIDEODA: " + VID.get(n, "").split(". ", 1)[-1],
               prompt="Vertical 9:16 image. " + ("Use the attached reference images for the faces and clothes. " if r else "") + f"{p} " + (STYLE if r else STYLE.replace(", exactly the same drawing style as the attached reference images", "")))
          for n, ln, v, r, w, p in S if n not in DONE]
-page("Sarafan radio rasmlari", "«Sarafan radio» — <em>boshlang'ich kadrlar</em>",
-     "13 ta kadr, har biri sahna BOSHLANADIGAN payt. ChatGPT'da 9:16 ni tanlang, chapdagi namunani (ref_karim.png / ref_usta.png — chatda) biriktiring. 5, 14, 15-qatorlar (oyat, bot, avatar) kodda qilinadi.",
+page("Sarafan radio rasmlari", "«Sarafan radio» — <em>9:16 ga kengaytirish</em>",
+     "Faqat shu 6 ta rasm qoldi. Har birini ChatGPT'ga alohida yuklang (asl fayl chatda), «Nusxa olish» bilan promptni qo'ying, natijani menga yuboring.",
      cards, os.path.join(D, "rasm_sahifa.html"))
 print(len(cards))
