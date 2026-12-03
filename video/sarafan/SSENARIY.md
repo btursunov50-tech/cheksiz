@@ -25,3 +25,5 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s7 | 0–0.8 s | 1 s dan doskada ortiqcha chiziqlar va tuman paydo bo'ladi ❌ → 7-sahna kodda chiziladi (bo'r chiziqlar, A/B/C, to'g'ri javob B) |
 | s6 (v2) | 0–5.5 s | statik, bitta tik chiziq ✅; 6 s dan olim yonlama buriladi — kesiladi |
 | s8 | 0–7.9 s | hamma javob beradi, kamera ko'zoynakli yigitga, xavotir ✅ |
+| s9 | 0–2.8 s | 3 s dan Karim aka eshikni ochadi, ko'chada zamonaviy do'kon va soxta yozuv («KAGK EHMTIA») ❌ → qayta (eshik qimirlamaydi) |
+| s8 takror | — | egasi 8-klipni ikkinchi marta yubordi (md5 bir xil) |
