@@ -19,3 +19,5 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s2_ulangan | 0–4.6 s | s2_v2 0–2.4 + s2 0–2.6 (yumshoq o'tish): shivirlash, keyin ayol o'ngga yuradi ✅ |
 | s3b_v2 | 0–7.9 s | kran yo'q, derazalar birin-ketin yonadi, kamera osmonga ✅ |
 | s2 ulangan | — | egasiga yoqmadi (2026-12-03); s2 0–2.6 va s2_v2 0–2.4 bo'laklari zaxirada, keyingi videoda ishlatiladi; 2-klip yangi prompt bilan qayta |
+| s2_v3 | 0–7.9 s | faqat ikki ayol: shivirlash, hayron bo'lib og'zini yopadi, ko'chaga qaraydi ✅ |
+| s4 | 0–7.9 s | ayollar do'kondan o'tib ketadi ✅; 0–2.8 s soyabonda soxta «Karim» yozuvi — toza kadrdan yamoq bilan o'chirildi (asli s4_asl.mp4) |

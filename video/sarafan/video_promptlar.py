@@ -20,7 +20,7 @@ S = [
  ("12", "Statik, so'ng juda sekin push-in Ustaga", "Static, then a very slow push-in to Usta. He keeps looking ahead, thinking, and slowly counts on his fingers: one finger, two fingers, three fingers, his lips closed, then he nods to himself once, calm and sure."),
  ("13", "Makro push-in telefonga", "Macro push-in on the phone. Usta's thumb moves to the red cross button and presses it; the red button glows softly for a moment and the whole screen becomes plain light grey with nothing on it. Then he slowly lowers the phone out of the frame, and we see a calm small smile on the lower half of his face."),
 ]
-DONE = {"1", "3", "3b"}
+DONE = {"1", "2", "3", "3b", "4"}
 def prompt(p): return f"Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {SIL}\n{VEO_NEG}"
 cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/k{n}.webp" if os.path.exists(os.path.join(D, "web", f"k{n}.webp")) else None,
               whatlbl="Videoda", what=p.split(". ", 1)[1] if ". " in p else p, cam=c, prompt=prompt(p)) for n, c, p in S if n not in DONE]
