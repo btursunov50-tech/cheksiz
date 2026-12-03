@@ -12,3 +12,4 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | Klip | Ishlatiladi | Izoh |
 |---|---|---|
 | s1 | 0–4.5 s | Usta to'xtaydi, shubhalanadi ✅; 5 s dan bosh barmog'ini ko'tarib «layk» qiladi — ma'noga zid, kesiladi |
+| s3 | 0–7.9 s | choyxona: chol choy ichadi, hayron bo'ladi, piyolani qo'yib do'konga qaraydi ✅ |
