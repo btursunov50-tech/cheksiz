@@ -23,3 +23,5 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s4 | 0–7.9 s | ayollar do'kondan o'tib ketadi ✅; 0–2.8 s soyabonda soxta «Karim» yozuvi — toza kadrdan yamoq bilan o'chirildi (asli s4_asl.mp4) |
 | s6 | 0–2.4 s | 2.5 s dan sahna eriydi, stol yo'qoladi, qiyshiq chiziqlar ❌ → qayta (statik kamera) |
 | s7 | 0–0.8 s | 1 s dan doskada ortiqcha chiziqlar va tuman paydo bo'ladi ❌ → 7-sahna kodda chiziladi (bo'r chiziqlar, A/B/C, to'g'ri javob B) |
+| s6 (v2) | 0–5.5 s | statik, bitta tik chiziq ✅; 6 s dan olim yonlama buriladi — kesiladi |
+| s8 | 0–7.9 s | hamma javob beradi, kamera ko'zoynakli yigitga, xavotir ✅ |
