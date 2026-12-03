@@ -58,7 +58,7 @@ def frame(bg, t, mode, dur):
     im = Image.composite(white, im, layer)
     # yashil doira B atrofida, qizil doira A atrofida
     def ring(cx, cy, r, col, p, seed):
-        if p <= 0: return
+        if p <= 0: return im
         m = chalk_mask((W, H), lambda d: d.arc([cx - r[0], cy - r[1], cx + r[0], cy + r[1]], -90, -90 + 360 * p, fill=255, width=16), seed)
         return Image.composite(Image.new("RGB", (W, H), col), im, m)
     gx, gh = LINES["B"]
