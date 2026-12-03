@@ -16,3 +16,4 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s2 | 0–2.6 s | ayollar shivirlaydi, tinglovchi ayol o'ngga yuradi ✅; 2.7–3.6 s kadr eriydi (sakrash), 3.6 s dan sahna yaqinroq, ikkinchi ayol klonlanadi — kesiladi |
 | s3b | 0–2.8 s | derazalar, mahalla ✅; 2.8 s dan osmonda qurilish krani paydo bo'ladi — kesiladi yoki qayta |
 | s2_v2 | 0–2.4 s | ayollar shivirlaydi ✅; 2.5 s dan yangi odamlar paydo bo'ladi, ayol ikkilanadi, sahna o'zgaradi — kesiladi |
+| s2_ulangan | 0–4.6 s | s2_v2 0–2.4 + s2 0–2.6 (yumshoq o'tish): shivirlash, keyin ayol o'ngga yuradi ✅ |
