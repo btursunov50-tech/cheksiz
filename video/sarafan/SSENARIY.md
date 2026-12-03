@@ -7,3 +7,8 @@ Oyat ma'nolari (egasi so'radi): Hujurot 12 (gumon, g'iybat), Hujurot 6 (xabarni 
 Bot: shubhali xabarni tekshirishni o'rgatadi (`bot/knowledge.js` Scams; «mish-mish / soxta yangilik» mavzusi qo'shiladi).
 Tajriba sahnasi: doskada namuna chiziq + A, B, C; 5 yordamchi «A!» deydi, 6-ishtirokchi B ni ko'rib turib ham «A…» deydi; «har uch javobdan biri» — 3 belgi, biri qizil.
 Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (boshqalar 89–154) — egasidan eshitib ko'rish so'raladi.
+
+## Kliplar
+| Klip | Ishlatiladi | Izoh |
+|---|---|---|
+| s1 | 0–4.5 s | Usta to'xtaydi, shubhalanadi ✅; 5 s dan bosh barmog'ini ko'tarib «layk» qiladi — ma'noga zid, kesiladi |
