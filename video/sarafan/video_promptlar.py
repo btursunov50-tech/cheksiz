@@ -20,10 +20,11 @@ S = [
  ("12", "Statik, so'ng juda sekin push-in Ustaga", "Static, then a very slow push-in to Usta. He keeps looking ahead, thinking, and slowly counts on his fingers: one finger, two fingers, three fingers, his lips closed, then he nods to himself once, calm and sure."),
  ("13", "Makro push-in telefonga", "Macro push-in on the phone. Usta's thumb moves to the red cross button and presses it; the red button glows softly for a moment and the whole screen becomes plain light grey with nothing on it. Then he slowly lowers the phone out of the frame, and we see a calm small smile on the lower half of his face."),
 ]
+DONE = {"1", "2", "3", "3b"}
 def prompt(p): return f"Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {SIL}\n{VEO_NEG}"
 cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/k{n}.webp" if os.path.exists(os.path.join(D, "web", f"k{n}.webp")) else None,
-              whatlbl="Videoda", what=p.split(". ", 1)[1] if ". " in p else p, cam=c, prompt=prompt(p)) for n, c, p in S]
+              whatlbl="Videoda", what=p.split(". ", 1)[1] if ". " in p else p, cam=c, prompt=prompt(p)) for n, c, p in S if n not in DONE]
 page("Sarafan radio sahnalari", "«Sarafan radio» — <em>Veo promptlari</em>",
-     "Har prompt rasm sahifasidagi shu raqamli kadrning DAVOMI: rasm — harakat boshlanadigan payt. Rasmlar tasdiqlangach shu yerga qo'yiladi.",
+     "Faqat qolgan sahnalar (tayyor kliplar olib tashlandi). Chapdagi kadrni Veo'ga yuklang — asl fayllar (k1…k13) chatda.",
      cards, os.path.join(D, "sahnalar.html"))
 print(len(cards))
