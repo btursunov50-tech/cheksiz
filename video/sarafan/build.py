@@ -152,7 +152,7 @@ CL = {1: [("s1", 0, 3.0, None)], 2: [("s2_v3", 0, 7.9, None)], 3: [("s3", 0, 3.7
       11: [("s11", 0, 7.9, 7.9), ("BLUR:s3b_v2", 0, 4.4, None)], 12: [("BLUR:s3b_v2", 4.4, 7.9, 3.6), ("s12", 0, 7.9, None)],
       13: [("s13", 0, 6.8, None)], 14: [("BOT", 0, 0, None)]}
 FIX = {13: 6.8}            # 13-qator: tugma bosiladi, ekran bo'shaydi, Usta jilmayadi — ovozdan keyin jim pauza
-FIT = {2: 1, 4: 1}          # klipni qator uzunligigacha qirqish (sekinlashtirmasdan)
+FIT = {2: 1, 4: 1, 12: 1}          # klipni qator uzunligigacha qirqish (sekinlashtirmasdan)
 segs, voice, t, subs, starts = [], [], 0.0, [], {}
 for ln in range(1, 15):
     vf = f"{W0}/v{ln}.wav"; run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/voice/{ln:02}_usta.wav", "-af", f"atempo={SP}", "-ar", "48000", vf])
@@ -216,6 +216,7 @@ for i, (a, b, txt) in enumerate(subs):
     for x, y, p in chunks(a, b, txt):
         if ln == 5 and x > a + 1.0: continue
         if ln == 11 and x > a + 3.4: continue
+        if ln == 11: y = min(y, a + 3.6)
         if ln == 12 and (x < a + 3.0 or x > a + q1 - 0.3): continue
         SUBV.append((x, y, p))
 ass = """[Script Info]
