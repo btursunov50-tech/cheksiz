@@ -29,3 +29,6 @@ Ovoz: narration.mp3 (2:26), 15 qator, voice/01..15_usta.wav. 2-qator 195 Hz (bos
 | s8 takror | — | egasi 8-klipni ikkinchi marta yubordi (md5 bir xil) |
 | s10 | 0–4.5 s | qog'ozni oladi, o'qiydi ✅; 4.6 s dan kesib yaqin planga o'tadi va Karim aka yosh, boshqa yuzga aylanadi ❌ → qayta (yoki 0–4.5 s 1.7x sekin) |
 | s11 | 0–7.9 s | g'iybatchilar boshini egadi, birin-ketin ketadi ✅ |
+| s9_v2 | 0–5.4 s | Karim aka peshtaxtada qoladi, patnisni to'g'rilaydi, eshikka qaraydi, eshik qimirlamaydi, ko'chada faqat eski mahalla ✅; 5.5 s dan og'zini katta ochib «esnaydi» (karikatura) — kesiladi, 1.4x sekin |
+| s10_v2 | 0–7.9 s | qog'ozni oladi, o'qiydi, yengil tortadi, ko'chaga qaraydi; yuzi oxirigacha Karim aka (keksa, soqolli) ✅; oxirida tabassum so'nmaydi — ma'noga xalaqit bermaydi |
+| s12 | 0–7.9 s | Usta telefonni qo'yib, barmoqda 1-2-3 sanaydi, bosh irg'aydi; yuz ref_usta bilan bir xil ✅; oxirida lablari qimirlaydi (hikoyachi, ovozimiz ustidan) |
