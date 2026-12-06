@@ -43,7 +43,7 @@ S = [  # (raqam, ovoz qatori, namunalar, sahna (uz), rasm prompti — harakat BO
  ("11b", "15", [], "Qadimiy gumbazli hammom ichi, bug', yorug'lik", "Wide shot inside an old Central Asian domed bathhouse: brick and stone walls, a big dome with small round light holes, warm beams of light coming down through light steam onto a stone floor and a small pool. No people.", NEW),
  ("12", "16", [], "Zamonaviy oshxona: bola qo'lini sovunlay boshlagan, onasi yonida", "Medium shot of a modern bright Uzbek family kitchen: a little boy of about 7 stands on a small stool at the sink, water running from the tap, and has just started rubbing soap on his hands; his mother of about 35 in a simple house dress stands beside him, smiling and watching. Two hands with five fingers each.", NEW),
 ]
-DONE = {"1", "3"}
+DONE = {"1", "2", "3", "5a", "6a", "6b"}
 def ref_imgs(keys): return [R[k] for k in keys if os.path.exists(os.path.join(D, R[k][0]))]
 def body(p, keys, st):
     att = ("Attach the reference image(s) for " + ", ".join({"sem": "the doctor", "ona": "the mother", "doya": "the midwife"}[k] for k in keys) + " and keep the characters exactly as in them. ") if keys else ""
