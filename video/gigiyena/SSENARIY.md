@@ -1,0 +1,8 @@
+# «Qo'lingizni yuving» — Semmelvays va gigiyena (2026-12-06)
+
+Hikoyachi: Usta ovozi (Manus; namuna `namuna_usta_20s.mp3` — «Ikki dehqon» 1–2-qatorlar), 9:16, ~1:50. Hook (en) «Stop. One doctor said 'wash your hands'. They locked him away.» — 83.0.
+Zanjir: matn → rasm (harakat boshlanadigan lahza) → Veo. Haqiqiy shaxslar yuzi yo'q (Semmelvays faqat orqadan/yondan; Paster, Lister, Ibn Sino ko'rsatilmaydi; Payg'ambar alayhissalom hech qachon tasvirlanmaydi). Murda ko'rsatilmaydi. Joy nomlari va yillar kodda.
+Faktlar (videodan oldin qayta tekshiriladi): Vena umumiy kasalxonasi 1847; 1-bo'lim (shifokorlar) o'limi 2-bo'limdan (doyalar) bir necha baravar ko'p; Kolleschka 1847; xlorli suv, o'lim keskin kamaydi; 1865 jinnixona, ~2 hafta, sepsis; «Poklik imonning yarmidir» (Muslim, 223); Ibn Sino «Tib qonunlari»da hammom; CDC: sovun bilan kamida 20 s.
+Bot: faqat umumiy gigiyena va qachon shifokorga borish (tashxis/dori yo'q) — `bot/knowledge.js` ga qo'shiladi.
+
+Ovoz qatorlari: 1 hook · 2 1847 · 3 onalar · 4 Semmelvays · 5–6 do'sti (5a/5b) · 7–8 shifokor/doya (6a/6b) · 9 qo'l yuvish · 10 kulishdi · 11–12 jinnixona (9a/9b) · 13 mikroblar · 14–15 hadis/hammom (11a/11b) · 16 qoida · 17 bot · 18 avatar.
