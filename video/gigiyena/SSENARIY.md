@@ -6,3 +6,5 @@ Faktlar (videodan oldin qayta tekshiriladi): Vena umumiy kasalxonasi 1847; 1-bo'
 Bot: faqat umumiy gigiyena va qachon shifokorga borish (tashxis/dori yo'q) — `bot/knowledge.js` ga qo'shiladi.
 
 Ovoz qatorlari: 1 hook · 2 1847 · 3 onalar · 4 Semmelvays · 5–6 do'sti (5a/5b) · 7–8 shifokor/doya (6a/6b) · 9 qo'l yuvish · 10 kulishdi · 11–12 jinnixona (9a/9b) · 13 mikroblar · 14–15 hadis/hammom (11a/11b) · 16 qoida · 17 bot · 18 avatar.
+
+Ovoz (Manus, 2026-12-06): `audio/ovoz.wav` (2:41, 18 qator, BIP bilan) → `voice/01..18` (`video/bip_ajrat.py`). Uzunliklar (s): 6.5, 7.7, 7.7, 8.7, 3.4, 8.8, 9.3, 4.4, 6.9, 5.5, 8.8, 11.1, 6.4, 8.3, 6.8, 9.3, 9.1, 4.1. 1.1x tezlikda 12-qator ~10 s → 9b klipi ~1.3x sekinlashtiriladi.
