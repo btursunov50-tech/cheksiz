@@ -47,9 +47,9 @@ DONE = set()
 def ref_imgs(keys): return [R[k] for k in keys if os.path.exists(os.path.join(D, R[k][0]))]
 def body(p, keys, st):
     att = ("Attach the reference image(s) for " + ", ".join({"sem": "the doctor", "ona": "the mother", "doya": "the midwife"}[k] for k in keys) + " and keep the characters exactly as in them. ") if keys else ""
-    return "Vertical 9:16 image. " + att + p + " " + (st if keys else st.replace(", exactly the same drawing style as the attached reference images", ""))
+    return "Tall vertical 9:16 image (like a phone screen, 1080×1920), NOT 3:4 and NOT square. " + att + p + " " + (st if keys else st.replace(", exactly the same drawing style as the attached reference images", ""))
 if __name__ == "__main__":
-    cards = [dict(num=n, title=f"{t} — rasm, 9:16 (tik)", whatlbl="Nima chiziladi", what=t, prompt=p.replace(", exactly the same drawing style as the attached reference images", "")) for n, t, p in REFS]
+    cards = [] if os.path.exists(os.path.join(D, "img", "ref_doya.png")) else [dict(num=n, title=f"{t} — rasm, 9:16 (tik)", whatlbl="Nima chiziladi", what=t, prompt=p.replace(", exactly the same drawing style as the attached reference images", "")) for n, t, p in REFS]
     cards += [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", refs=ref_imgs(k), whatlbl=f"Ovoz {ln}-qator",
                    what=w + "  →  VIDEODA: " + VID.get(n, ""), prompt=body(p, k, st)) for n, ln, k, w, p, st in S if n not in DONE]
     page("Qo'lingizni yuving rasmlari", "«Qo'lingizni yuving» — <em>rasm promptlari</em>",
