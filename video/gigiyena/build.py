@@ -33,11 +33,22 @@ CL = {1: ("s1", 0, 7.9, True), 2: ("s2", 0, 7.9, True), 3: ("s3", 0, 7.9, True),
       13: ("s10", 1.5, 7.9, True), 14: ("s11a", 0, 7.9, False), 15: ("s11b", 0, 7.9, False), 16: ("s12", 0, 7.9, False)}
 
 if len(sys.argv) > 2 and sys.argv[2] == "mix":
+    # mix <work> mix mus1 start1 out [mus2 start2 qator]  — mus2 shu qatordan boshlanadi (2 s o'tish)
+    import json
     mus, ms, out = sys.argv[3], float(sys.argv[4]), sys.argv[5]; TT = dur(f"{W0}/base.mp4")
-    fc = (f"[1:a]aresample=48000,asplit=2[vo][sc];[2:a]atrim=0:{TT},asetpts=PTS-STARTPTS,volume=0.32,afade=t=in:d=1.5,afade=t=out:st={TT-2.5:.2f}:d=2.5[mu];"
+    ins = ["-i", f"{W0}/base.mp4", "-i", f"{W0}/voice.wav", "-ss", str(ms), "-stream_loop", "1", "-i", mus]
+    if len(sys.argv) > 6:
+        mus2, ms2, ln2 = sys.argv[6], float(sys.argv[7]), int(sys.argv[8]); T2 = json.load(open(f"{W0}/starts.json"))[str(ln2)]
+        ins += ["-ss", str(ms2), "-stream_loop", "1", "-i", mus2]
+        m1 = f"[2:a]atrim=0:{T2+1:.2f},asetpts=PTS-STARTPTS,volume=0.32,afade=t=in:d=1.5,afade=t=out:st={T2-1:.2f}:d=2[m1];"
+        m2 = (f"[3:a]atrim=0:{TT-T2+1:.2f},asetpts=PTS-STARTPTS,volume=0.32,afade=t=in:d=2,afade=t=out:st={TT-T2-1.5:.2f}:d=2.5,"
+              f"adelay={int((T2-1)*1000)}:all=1[m2];[m1][m2]amix=inputs=2:duration=longest:normalize=0,apad=whole_dur={TT:.2f}[mu];")
+        mfc = m1 + m2
+    else:
+        mfc = f"[2:a]atrim=0:{TT},asetpts=PTS-STARTPTS,volume=0.32,afade=t=in:d=1.5,afade=t=out:st={TT-2.5:.2f}:d=2.5[mu];"
+    fc = (f"[1:a]aresample=48000,asplit=2[vo][sc];" + mfc +
           f"[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[vo][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.2[au]")
-    run(["ffmpeg", "-v", "error", "-y", "-i", f"{W0}/base.mp4", "-i", f"{W0}/voice.wav", "-ss", str(ms), "-stream_loop", "1", "-i", mus,
-         "-filter_complex", fc, "-map", "0:v", "-map", "[au]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{TT:.2f}", "-movflags", "+faststart", out])
+    run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[au]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{TT:.2f}", "-movflags", "+faststart", out])
     sys.exit()
 
 N = int(sys.argv[2]) if len(sys.argv) > 2 else 13
@@ -52,6 +63,7 @@ for ln in range(1, N + 1):
            f"tpad=stop_mode=clone:stop_duration=0.5,trim=0:{L},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p")
     if not (os.path.exists(o) and os.path.getsize(o) > 0 and abs(dur(o) - L) < 0.2): run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/clips/{c}.mp4", "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", o])
     print(ln, c, f"{f:.2f}x", round(L, 2), flush=True); segs.append(o); t += L
+import json; json.dump({str(i + 1): x for i, x in enumerate(cuts)}, open(f"{W0}/starts.json", "w"))
 TT = t + 1.5  # oxirida 1.5 s jim (keyingi qism hali yo'q)
 open(f"{W0}/list.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
 run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W0}/list.txt", "-vf", "tpad=stop_mode=clone:stop_duration=1.5", "-c:v", "libx264", "-crf", "17", "-preset", "fast", f"{W0}/v.mp4"])
