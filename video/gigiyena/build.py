@@ -30,7 +30,7 @@ LY = ["To'xtang. Bir shifokor «qo'lingizni yuving» dedi. Uni jinnixonaga qamas
 CL = {1: ("s1", 0, 7.9, True), 2: ("s2", 0, 7.9, True), 3: ("s3", 0, 7.9, True), 4: ("s4", 0, 7.9, False),
       5: ("s5a", 0, 3.53, False), 6: ("s5b", 0, 7.9, False), 7: ("s6a", 0, 8.2, False), 8: ("s6b", 1.2, 7.9, True),
       9: ("s7", 0, 7.9, True), 10: ("s8", 0, 7.9, True), 11: ("s9a", 0, 7.9, False), 12: ("s9b", 0, 7.9, False),
-      13: ("s10", 1.5, 7.9, True), 14: ("s11a", 0, 7.9, False), 15: ("s11b", 0, 7.9, False), 16: ("s12", 0, 7.9, False)}
+      13: ("s10", 1.5, 7.9, True), 14: ("s11a", 0, 7.9, False), 15: ("s11b", 0, 7.9, True), 16: ("s12", 0, 7.9, False)}
 
 if len(sys.argv) > 2 and sys.argv[2] == "mix":
     # mix <work> mix mus1 start1 out [mus2 start2 qator]  — mus2 shu qatordan boshlanadi (2 s o'tish)
@@ -52,11 +52,35 @@ if len(sys.argv) > 2 and sys.argv[2] == "mix":
     sys.exit()
 
 N = int(sys.argv[2]) if len(sys.argv) > 2 else 13
+FULL = N >= 18; STORYN = 17 if FULL else N
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+FB = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"; FR = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"; GOLD = (255, 214, 120)
+def ctext(d, y, t_, f, col, sw=3): d.text(((1080 - d.textlength(t_, font=f)) / 2, y), t_, font=f, fill=col, stroke_width=sw, stroke_fill=(0, 0, 0))
+def bot_png(path):
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    ctext(d, 250, "Savolingiz bormi?", ImageFont.truetype(FB, 76), GOLD)
+    d.rounded_rectangle([120, 400, 960, 1000], 44, fill=(16, 20, 32, 230), outline=(60, 170, 255), width=5)
+    d.text((180, 450), "Bot bosqichma-bosqich tushuntiradi:", font=ImageFont.truetype(FR, 40), fill=(150, 200, 255))
+    for k, q in enumerate(["Qo'lni to'g'ri yuvish", "Uyni tozalash", "Qachon shifokorga borish"]):
+        y = 560 + k * 130; d.ellipse([180, y + 6, 240, y + 66], fill=(60, 200, 120)); d.text((193, y + 6), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 46), fill="white")
+        d.text((270, y), q, font=ImageFont.truetype(FB, 56), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+    ctext(d, 1060, "Yozing:", ImageFont.truetype(FR, 56), "white")
+    m = Image.new("L", (1080, 1920), 0); dm = ImageDraw.Draw(m); f = ImageFont.truetype(FB, 92); t_ = "@sahiychishopbot"
+    dm.text(((1080 - dm.textlength(t_, font=f)) / 2, 1140), t_, font=f, fill=255)
+    glow = m.filter(ImageFilter.GaussianBlur(14)); blue = Image.new("RGBA", (1080, 1920), (40, 140, 255, 0)); blue.putalpha(glow)
+    im = Image.alpha_composite(im, blue); im = Image.alpha_composite(im, blue)
+    core = Image.new("RGBA", (1080, 1920), (225, 245, 255, 0)); core.putalpha(m); im = Image.alpha_composite(im, core); im.save(path)
 segs, voice, t, subs, cuts = [], [], 0.0, [], []
-for ln in range(1, N + 1):
+for ln in range(1, STORYN + 1):
     vf = f"{W0}/v{ln}.wav"; run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/voice/{ln:02}_usta.wav", "-af", f"atempo={SP}", "-ar", "48000", vf])
-    vd = dur(vf); L = round(vd + GAP, 3); voice.append((vf, t)); subs.append((t, t + vd, LY[ln - 1])); cuts.append(t)
-    c, a, b, fit = CL[ln]; o = f"{W0}/seg{ln}.mp4"
+    vd = dur(vf); L = round(vd + GAP, 3); voice.append((vf, t)); subs.append((t, t + vd, LY[ln - 1])); cuts.append(t); o = f"{W0}/seg{ln}.mp4"
+    if ln == 17:  # bot kartasi: xira 12-klip ustida
+        bot_png(f"{W0}/bot.png"); f = L / 7.9
+        run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/clips/s12.mp4", "-loop", "1", "-i", f"{W0}/bot.png", "-filter_complex",
+             f"[0:v]setpts={f:.4f}*(PTS-STARTPTS),fps=30,scale=1080:1920,setsar=1,boxblur=18:2,eq=brightness=-0.30,tpad=stop_mode=clone:stop_duration=1,trim=0:{L},setpts=PTS-STARTPTS[bg];"
+             f"[bg][1:v]overlay=0:0:shortest=1,fade=t=in:d=0.3,format=yuv420p[v]", "-map", "[v]", "-t", str(L), "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", o])
+        print(ln, "BOT", round(L, 2), flush=True); segs.append(o); t += L; continue
+    c, a, b, fit = CL[ln]
     if fit and b - a > L: b = a + L
     f = L / (b - a)
     flt = (f"trim={a}:{b},setpts={f:.4f}*(PTS-STARTPTS)," + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir," if f > 1.04 else "fps=30,") +
@@ -64,16 +88,27 @@ for ln in range(1, N + 1):
     if not (os.path.exists(o) and os.path.getsize(o) > 0 and abs(dur(o) - L) < 0.2): run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/clips/{c}.mp4", "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", o])
     print(ln, c, f"{f:.2f}x", round(L, 2), flush=True); segs.append(o); t += L
 import json; json.dump({str(i + 1): x for i, x in enumerate(cuts)}, open(f"{W0}/starts.json", "w"))
-TT = t + 1.5  # oxirida 1.5 s jim (keyingi qism hali yo'q)
+STORY = t; TAIL = 0.0 if FULL else 1.5
 open(f"{W0}/list.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
-run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W0}/list.txt", "-vf", "tpad=stop_mode=clone:stop_duration=1.5", "-c:v", "libx264", "-crf", "17", "-preset", "fast", f"{W0}/v.mp4"])
+run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W0}/list.txt", "-vf", f"tpad=stop_mode=clone:stop_duration={TAIL}", "-c:v", "libx264", "-crf", "17", "-preset", "fast", f"{W0}/v.mp4"])
 run(["bash", f"{D}/../cine.sh", f"{W0}/v.mp4", f"{W0}/cine.mp4", " ".join(f"{x:.2f}" for x in cuts[1:])])
+if FULL:  # avatar (18-qator savoli) + yakuniy karta
+    sys.path.insert(0, os.path.join(D, "..", "..", ".claude", "skills", "video-yig")); from yig import avq_plate
+    v18 = f"{W0}/v18.wav"; run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/voice/18_usta.wav", "-af", f"atempo={SP}", "-ar", "48000", v18])
+    AV = max(3.0, dur(v18) + 0.6); voice.append((v18, STORY + 0.3)); avq_plate("Siz-chi?|Uyga kirib birinchi nima qilasiz?|Izohga yozing!", f"{W0}/avq.png")
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/../avatar.mp4", "-i", f"{W0}/avq.png", "-filter_complex",
+         f"[0:v]split[p][q];[q]reverse[r];[p][r]concat=n=2:v=1,trim=0:{AV},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,fps=30,setsar=1[a];[a][1:v]overlay=0:1200:enable='gte(t,0.3)',format=yuv420p[v]",
+         "-map", "[v]", "-c:v", "libx264", "-crf", "18", "-r", "30", f"{W0}/av.mp4"])
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/../end/end_uz.mp4", "-vf", "fps=30,scale=1080:1920,setsar=1,format=yuv420p", "-an", "-c:v", "libx264", "-crf", "18", f"{W0}/end.mp4"])
+    TT = STORY + AV + dur(f"{W0}/end.mp4")
+else:
+    TT = STORY + TAIL
 # ovoz
 ins = []; fc = []
 for i, (vf, st) in enumerate(voice): ins += ["-i", vf]; fc.append(f"[{i}:a]adelay={int(st*1000)}|{int(st*1000)}[a{i}]")
 fc.append("".join(f"[a{i}]" for i in range(len(voice))) + f"amix=inputs={len(voice)}:normalize=0,apad=whole_dur={TT:.2f}[v]")
 run(["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(fc), "-map", "[v]", "-ar", "48000", "-ac", "2", f"{W0}/voice0.wav"])
-run(["bash", f"{D}/../sfx.sh", f"{W0}/voice0.wav", f"{W0}/voice.wav", " ".join(f"{x:.2f}" for x in cuts[1:])])
+run(["bash", f"{D}/../sfx.sh", f"{W0}/voice0.wav", f"{W0}/voice.wav", " ".join(f"{x:.2f}" for x in cuts[1:] + ([STORY] if FULL else []))])
 # subtitr
 def a_(x): return f"0:{int(x // 60):02}:{x % 60:05.2f}"
 def chunks(a, b, txt):
@@ -102,7 +137,13 @@ allsub = [c for a, b, txt in subs for c in chunks(a, b, txt)]
 for x, y, p in allsub: ass += f"Dialogue: 0,{a_(x)},{a_(y - .05)},S,,0,0,0,,{p}\n"
 open(f"{W0}/sub.ass", "w").write(ass)
 def s_(x): ms = int(round(x * 1000)); return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
-open(f"{W0}/gigiyena-uz.srt", "w").write("".join(f"{i + 1}\n{s_(a)} --> {s_(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(allsub)))
-run(["ffmpeg", "-v", "error", "-y", "-i", f"{W0}/cine.mp4", "-vf", f"subtitles={W0}/sub.ass,fade=t=out:st={TT-1.2:.2f}:d=1.2", "-t", f"{TT:.2f}",
-     "-c:v", "libx264", "-crf", "21", "-preset", "medium", "-pix_fmt", "yuv420p", f"{W0}/base.mp4"])
-print("ok", round(TT, 1))
+srt = allsub + ([(STORY + 0.3, STORY + AV, LY[17])] if FULL else [])
+open(f"{W0}/gigiyena-uz.srt", "w").write("".join(f"{i + 1}\n{s_(a)} --> {s_(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))
+if FULL:
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{W0}/cine.mp4", "-vf", f"subtitles={W0}/sub.ass,fps=30,format=yuv420p", "-t", f"{STORY:.2f}", "-c:v", "libx264", "-crf", "18", "-preset", "medium", f"{W0}/story.mp4"])
+    open(f"{W0}/list2.txt", "w").write("".join(f"file '{W0}/{x}.mp4'\n" for x in ("story", "av", "end")))
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W0}/list2.txt", "-c:v", "libx264", "-crf", "21", "-preset", "medium", "-pix_fmt", "yuv420p", f"{W0}/base.mp4"])
+else:
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{W0}/cine.mp4", "-vf", f"subtitles={W0}/sub.ass,fade=t=out:st={TT-1.2:.2f}:d=1.2", "-t", f"{TT:.2f}",
+         "-c:v", "libx264", "-crf", "21", "-preset", "medium", "-pix_fmt", "yuv420p", f"{W0}/base.mp4"])
+print("ok", round(TT, 1), "story", round(STORY, 1))
