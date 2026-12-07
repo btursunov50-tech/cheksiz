@@ -23,9 +23,9 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
  ("11b", "15", "Sekin dolly oldinga, hovuz tomon", "Slow dolly forward toward the steaming pool inside the old domed bathhouse. Warm steam rises slowly from the stone floor and the pool; soft beams of light from the round holes in the dome move gently through the steam; the water surface ripples softly. There are no people in the frame and nobody enters."),
  ("12", "16", "Statik, so'ng sekin push-in", "Static, then a slow push-in. The little boy at the kitchen sink keeps rubbing his soapy hands under the running water, clearly between the fingers and over the nails, making white foam, and smiles; his mother beside him watches, smiles and nods. Natural, clear hand movements, five fingers on each hand."),
 ]
-DONE = {"1", "2", "3", "4", "5a", "5b", "6a", "6b", "7", "8"}  # kliplar qabul qilindi (2026-12-07); 5a = 2-klipdan 0–0.9 + 2.55–4.3 s, 1.36x
+DONE = {"1", "2", "3", "4", "5a", "5b", "6a", "6b", "7", "8", "9a", "9b", "10"}  # kliplar qabul qilindi (2026-12-07); 5a = 2-klipdan 0–0.9 + 2.55–4.3 s, 1.36x
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {SIL}\n{VEO_NEG}"
 if __name__ == "__main__":
     cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/k{n}.webp" if os.path.exists(os.path.join(D, "web", f"k{n}.webp")) else None,
                   whatlbl="Videoda", what=p, cam=c, prompt=prompt(p)) for n, ln, c, p in S if n not in DONE]
-    page("Qo'lingizni yuving sahnalari", "«Qo'lingizni yuving» — <em>Veo promptlari</em>", "Har prompt «Make this video with Veo Lite» bilan boshlanadi. Tayyor kliplar (1–8) olib tashlandi.", cards, os.path.join(D, "sahnalar.html"))
+    page("Qo'lingizni yuving sahnalari", "«Qo'lingizni yuving» — <em>Veo promptlari</em>", "Har prompt «Make this video with Veo Lite» bilan boshlanadi. Tayyor kliplar (1–10) olib tashlandi. Qoldi: 11a, 11b, 12.", cards, os.path.join(D, "sahnalar.html"))
