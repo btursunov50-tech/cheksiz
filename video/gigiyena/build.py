@@ -59,13 +59,13 @@ def ctext(d, y, t_, f, col, sw=3): d.text(((1080 - d.textlength(t_, font=f)) / 2
 def bot_png(path):
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     ctext(d, 250, "Savolingiz bormi?", ImageFont.truetype(FB, 76), GOLD)
-    d.rounded_rectangle([120, 400, 960, 1000], 44, fill=(16, 20, 32, 230), outline=(60, 170, 255), width=5)
-    d.text((180, 450), "Bot bosqichma-bosqich tushuntiradi:", font=ImageFont.truetype(FR, 40), fill=(150, 200, 255))
+    d.rounded_rectangle([130, 400, 950, 980], 44, fill=(16, 20, 32, 230), outline=(60, 170, 255), width=5)
+    d.text((200, 450), "Bot bosqichma-bosqich tushuntiradi:", font=ImageFont.truetype(FR, 36), fill=(150, 200, 255))
     for k, q in enumerate(["Qo'lni to'g'ri yuvish", "Uyni tozalash", "Qachon shifokorga borish"]):
-        y = 560 + k * 130; d.ellipse([180, y + 6, 240, y + 66], fill=(60, 200, 120)); d.text((193, y + 6), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 46), fill="white")
-        d.text((270, y), q, font=ImageFont.truetype(FB, 56), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+        y = 555 + k * 125; d.ellipse([200, y + 4, 256, y + 60], fill=(60, 200, 120)); d.text((211, y + 4), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 46), fill="white")
+        d.text((280, y), q, font=ImageFont.truetype(FB, 50), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
     ctext(d, 1060, "Yozing:", ImageFont.truetype(FR, 56), "white")
-    m = Image.new("L", (1080, 1920), 0); dm = ImageDraw.Draw(m); f = ImageFont.truetype(FB, 92); t_ = "@sahiychishopbot"
+    m = Image.new("L", (1080, 1920), 0); dm = ImageDraw.Draw(m); f = ImageFont.truetype(FB, 80); t_ = "@sahiychishopbot"
     dm.text(((1080 - dm.textlength(t_, font=f)) / 2, 1140), t_, font=f, fill=255)
     glow = m.filter(ImageFilter.GaussianBlur(14)); blue = Image.new("RGBA", (1080, 1920), (40, 140, 255, 0)); blue.putalpha(glow)
     im = Image.alpha_composite(im, blue); im = Image.alpha_composite(im, blue)
