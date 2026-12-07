@@ -50,7 +50,7 @@ for ln in range(1, N + 1):
     f = L / (b - a)
     flt = (f"trim={a}:{b},setpts={f:.4f}*(PTS-STARTPTS)," + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir," if f > 1.04 else "fps=30,") +
            f"tpad=stop_mode=clone:stop_duration=0.5,trim=0:{L},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p")
-    run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/clips/{c}.mp4", "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", o])
+    if not (os.path.exists(o) and os.path.getsize(o) > 0 and abs(dur(o) - L) < 0.2): run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/clips/{c}.mp4", "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", o])
     print(ln, c, f"{f:.2f}x", round(L, 2), flush=True); segs.append(o); t += L
 TT = t + 1.5  # oxirida 1.5 s jim (keyingi qism hali yo'q)
 open(f"{W0}/list.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
