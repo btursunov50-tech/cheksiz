@@ -26,6 +26,9 @@ LY = ["To'xtang. Bir shifokor «qo'lingizni yuving» dedi. Uni jinnixonaga qamas
       "Qoida oddiy: ovqatdan oldin, ko'chadan va hojatxonadan keyin sovun bilan yigirma soniya yuving. Barmoq orasi va tirnoq ostini unutmang.",
       "Qo'lni to'g'ri yuvish, uyni tozalash yoki qachon shifokorga borishni bilmoqchimisiz? @sahiychishopbot ga yozing, bosqichma-bosqich tushuntiradi.",
       "Siz-chi? Uyga kirib birinchi nima qilasiz? Izohga yozing!"]
+sys.path.insert(0, D); from tarjima import T
+LANG = os.environ.get("GIG_LANG", "uz"); TX = T[LANG]
+if LANG != "uz": LY = TX["LY"]
 # qator → (klip, boshi, oxiri, FIT: True = sekinlashtirmay qirqish)
 CL = {1: ("s1", 0, 7.9, True), 2: ("s2", 0, 7.9, True), 3: ("s3", 0, 7.9, True), 4: ("s4", 0, 7.9, False),
       5: ("s5a", 0, 3.53, False), 6: ("s5b", 0, 7.9, False), 7: ("s6a", 0, 8.2, False), 8: ("s6b", 1.2, 7.9, True),
@@ -58,13 +61,15 @@ FB = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"; FR = "/usr/share/fonts/op
 def ctext(d, y, t_, f, col, sw=3): d.text(((1080 - d.textlength(t_, font=f)) / 2, y), t_, font=f, fill=col, stroke_width=sw, stroke_fill=(0, 0, 0))
 def bot_png(path):
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    ctext(d, 250, "Savolingiz bormi?", ImageFont.truetype(FB, 76), GOLD)
+    ctext(d, 250, TX["bot"][0], ImageFont.truetype(FB, 76), GOLD)
     d.rounded_rectangle([130, 400, 950, 980], 44, fill=(16, 20, 32, 230), outline=(60, 170, 255), width=5)
-    d.text((200, 450), "Bot bosqichma-bosqich tushuntiradi:", font=ImageFont.truetype(FR, 36), fill=(150, 200, 255))
-    for k, q in enumerate(["Qo'lni to'g'ri yuvish", "Uyni tozalash", "Qachon shifokorga borish"]):
+    d.text((200, 450), TX["bot"][1], font=ImageFont.truetype(FR, 36), fill=(150, 200, 255))
+    for k, q in enumerate(TX["bot"][2]):
         y = 555 + k * 125; d.ellipse([200, y + 4, 256, y + 60], fill=(60, 200, 120)); d.text((211, y + 4), "✓", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 46), fill="white")
-        d.text((280, y), q, font=ImageFont.truetype(FB, 50), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
-    ctext(d, 1060, "Yozing:", ImageFont.truetype(FR, 56), "white")
+        fs = 50
+        while d.textlength(q, font=ImageFont.truetype(FB, fs)) > 620: fs -= 2
+        d.text((280, y + (50 - fs) // 2), q, font=ImageFont.truetype(FB, fs), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+    ctext(d, 1060, TX["bot"][3], ImageFont.truetype(FR, 56), "white")
     m = Image.new("L", (1080, 1920), 0); dm = ImageDraw.Draw(m); f = ImageFont.truetype(FB, 80); t_ = "@sahiychishopbot"
     dm.text(((1080 - dm.textlength(t_, font=f)) / 2, 1140), t_, font=f, fill=255)
     glow = m.filter(ImageFilter.GaussianBlur(14)); blue = Image.new("RGBA", (1080, 1920), (40, 140, 255, 0)); blue.putalpha(glow)
@@ -95,11 +100,11 @@ run(["bash", f"{D}/../cine.sh", f"{W0}/v.mp4", f"{W0}/cine.mp4", " ".join(f"{x:.
 if FULL:  # avatar (18-qator savoli) + yakuniy karta
     sys.path.insert(0, os.path.join(D, "..", "..", ".claude", "skills", "video-yig")); from yig import avq_plate
     v18 = f"{W0}/v18.wav"; run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/voice/18_usta.wav", "-af", f"atempo={SP}", "-ar", "48000", v18])
-    AV = max(3.0, dur(v18) + 0.6); voice.append((v18, STORY + 0.3)); avq_plate("Siz-chi?|Uyga kirib birinchi nima qilasiz?|Izohga yozing!", f"{W0}/avq.png")
+    AV = max(3.0, dur(v18) + 0.6); voice.append((v18, STORY + 0.3)); avq_plate(TX["avq"], f"{W0}/avq.png")
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/../avatar.mp4", "-i", f"{W0}/avq.png", "-filter_complex",
          f"[0:v]split[p][q];[q]reverse[r];[p][r]concat=n=2:v=1,trim=0:{AV},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,fps=30,setsar=1[a];[a][1:v]overlay=0:1200:enable='gte(t,0.3)',format=yuv420p[v]",
          "-map", "[v]", "-c:v", "libx264", "-crf", "18", "-r", "30", f"{W0}/av.mp4"])
-    run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/../end/end_uz.mp4", "-vf", "fps=30,scale=1080:1920,setsar=1,format=yuv420p", "-an", "-c:v", "libx264", "-crf", "18", f"{W0}/end.mp4"])
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{D}/../end/end_{LANG}.mp4", "-vf", "fps=30,scale=1080:1920,setsar=1,format=yuv420p", "-an", "-c:v", "libx264", "-crf", "18", f"{W0}/end.mp4"])
     TT = STORY + AV + dur(f"{W0}/end.mp4")
 else:
     TT = STORY + TAIL
@@ -132,13 +137,13 @@ Style: H,Inter,96,&H0000D7FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-ass += f"Dialogue: 1,{a_(0.2)},{a_(3.0)},H,,0,0,0,,{{\\fad(150,300)}}TO'XTANG!\\NQO'LINGIZNI YUVING\n"
+ass += f"Dialogue: 1,{a_(0.2)},{a_(3.0)},H,,0,0,0,,{{\\fad(150,300)}}" + TX["hook"] + "\n"
 allsub = [c for a, b, txt in subs for c in chunks(a, b, txt)]
 for x, y, p in allsub: ass += f"Dialogue: 0,{a_(x)},{a_(y - .05)},S,,0,0,0,,{p}\n"
 open(f"{W0}/sub.ass", "w").write(ass)
 def s_(x): ms = int(round(x * 1000)); return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 srt = allsub + ([(STORY + 0.3, STORY + AV, LY[17])] if FULL else [])
-open(f"{W0}/gigiyena-uz.srt", "w").write("".join(f"{i + 1}\n{s_(a)} --> {s_(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))
+open(f"{W0}/gigiyena-{LANG}.srt", "w").write("".join(f"{i + 1}\n{s_(a)} --> {s_(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))
 if FULL:
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{W0}/cine.mp4", "-vf", f"subtitles={W0}/sub.ass,fps=30,format=yuv420p", "-t", f"{STORY:.2f}", "-c:v", "libx264", "-crf", "18", "-preset", "medium", f"{W0}/story.mp4"])
     open(f"{W0}/list2.txt", "w").write("".join(f"file '{W0}/{x}.mp4'\n" for x in ("story", "av", "end")))
