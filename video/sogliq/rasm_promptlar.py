@@ -110,7 +110,7 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "9a", "9b"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
+    DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "9b", "10"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
     RF = {"b": "ref_bobo", "j": "ref_jasur", "s": "ref_sardor", "k": "ref_karta", "h": "ref_karta_halqa"}
     def refs(n, r):
         out = [(f"web/{RF[x]}.webp", f"{RF[x]}.png") for x in r]
