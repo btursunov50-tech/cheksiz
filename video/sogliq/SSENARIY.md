@@ -38,3 +38,22 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 | 5 | clips/s05.mp4 | ✅ 0–5.0 s olinadi (5.0 s dan keyin burilganda yuzi yoshroq bolaga o'zgaradi, 6 s dan bo'sh ko'cha). 1.75→2.0 s da karta qo'lidan yo'qoladi (mayda). |
 | 6a | (qayta) | ❌ Tanga ko'payadi: 1.1 s da bitta tanga tushadi, lekin barmog'ida yana tanga qoladi, 2.3 s da yana tashlaydi, 3 s da yana qo'lida tanga. Tanga ko'rsatib qo'lini ko'taradi. 6.75 s dan chiroq qalpoqchasi yo'qoladi. Prompt kuchaytirildi. |
 | 6b | clips/s06b.mp4 | ✅ 0–6.6 s olinadi (6.75 s dan yerga suv sachraydi). |
+
+## Ovoz (Manus, 2026-12-08): audio/ovoz.wav, 135.9 s, 48 kHz mono, 13 BIP = 14 qator
+`python3 video/sogliq/audio/bol.py` → audio/q01..q14.wav (ichki pauzalar 0.45 s gacha qisqartirilgan). Cho'qqi 0 dB, 1826 namuna kesilgan (clipping) — yig'ishda −1 dBTP ga tushiriladi.
+| Qator | Ovoz uzunligi | Klip(lar) | Moslik |
+|---|---|---|---|
+| 1 | 4.5 s | 1 (7.9) | ✅ |
+| 2 | 6.6 s | 2 (7.9) | ✅ |
+| 3 | 10.8 s | 3a 7.9 + 3b 3.4 | ✅ |
+| 4 | 10.6 s | 4 (8) | 1.33× sekin ✅ |
+| 5 | 10.3 s | 5 (0–5.0) | ❌ 2.1× kerak; qo'shimcha klip 5b yoki 5.6 s gacha olib 1.8× |
+| 6 | 9.2 s | 6a 8 + 6b 6.6 | ✅ |
+| 7 | 2.9 s | 7 | ✅ |
+| 8 | 4.1 s | 8 | ✅ |
+| 9 | 12.7 s | 9a + 9b (16) | ✅ |
+| 10 | 7.2 s | 10 | ✅ |
+| 11 | 7.0 s | 11 | ✅ |
+| 12 | 8.0 s | 12 | ✅ |
+| 13 | 7.3 s | bot kartasi (kod) | ✅ |
+| 14 | 3.9 s | avatar | ✅ |
