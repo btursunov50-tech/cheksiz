@@ -23,14 +23,14 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
  ("4", "4", "Sekin push-in kartaga",
   "Slow push-in. In soft golden light against a dark background, the single green card with the dark-red border and the large light-red heart slowly floats straight down and lands gently flat in the "
   "two open young palms below; the card always faces the camera, front side up, the heart fully visible and steady in the centre of the frame; it never turns, never flips and never leaves the palms. "
-  "The heart starts to glow softly. The inside of the heart stays plain and empty."),
+  "The heart keeps exactly the same bright saturated red colour as in the image for the whole clip, it never turns pale, pink, peach or white; only a soft golden glow shines AROUND the card. The small gold chip stays a small rectangular chip, never round. The card keeps its thin flat shape and sharp red border. The inside of the heart stays plain and empty."),
  ("5", "5", "Handheld, kiosk oldida",
   "Slightly handheld camera at a small night street kiosk lit by warm lamps. Jasur, yawning, taps the green card with the concentric red-gold-green heart rings on the plain grey payment terminal, the terminal "
   "light blinks green, then he slips the card into his hoodie pocket, picks up the wrapped burger with that same hand and walks away to the left out of the frame, still yawning, his phone glowing in his other hand; the two cans stay on the counter. "
   "He does not speak. The terminal screen shows only a plain green light, no digits."),
  ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
-  "Slow push-in toward the glass jar on the wooden desk in Sardor's room at night. Sardor drops the single gold coin into the jar: the coin falls in slow motion and lands on the few coins at the bottom "
-  "with a soft clink, then normal speed. Sardor smiles calmly, then reaches to the desk lamp and switches it off; the room turns soft night blue. He does not speak."),
+  "Slow push-in toward the glass jar on the wooden desk in Sardor's room at night. Sardor holds exactly ONE gold coin between two fingers above the jar opening. He lets go once: that one coin falls in slow motion and lands on the few coins at the bottom "
+  "with a soft clink, then normal speed; after that his fingers are empty and no other coin ever appears in his hand. He does not raise his hand or show the coin to the camera. Sardor smiles calmly, then reaches to the desk lamp and switches it off; the room turns soft night blue. He does not speak."),
  ("6b", "6", "Tracking yon tomondan",
   "Side tracking shot moving right with Sardor. Early morning in the quiet mahalla street, soft pink sunrise. Sardor jogs steadily to the right, drinks from the plain water bottle while running, "
   "and keeps running right until he leaves the frame on the right; he never turns back. He does not speak."),
@@ -59,7 +59,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, first looks at Bobo, then slowly looks down at the energy-drink can in his hands, "
   "puts it down on the carpet beside him and looks back up at Bobo, thoughtful; the can stays down and he never picks it up again. The two tea bowls on the table stay where they are."),
 ]
-DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b"}  # tayyor kliplar (clips/sNN.mp4)
+DONE = {"1", "2", "3a", "3b", "5", "6b"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
 VID = {n: p for n, ln, c, p in S}
 if __name__ == "__main__":
