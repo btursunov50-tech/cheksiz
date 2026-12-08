@@ -42,10 +42,76 @@ S = [
  ("4", "Sog'liq kartasi — namuna", "Yashil karta, chetlari to'q qizil, o'rtada och qizil yurak. Yurak ichi BO'SH: «الله» so'zini 4-qatorda montajda qo'yaman (AI arabcha harfni buzadi).",
   CARD),
 ]
+
+# --- Sahna rasmlari (har biri Veo harakatining BOSHI; video_promptlar.py dan «→ VIDEODA») ---
+from video_promptlar import VID
+TAPCHAN = ("a mahalla courtyard: a wide wooden tapchan (so'ri) covered with a red-patterned carpet and cushions, under a grapevine trellis, a low table with a teapot and white tea bowls, "
+           "one warm hanging lamp")
+NAMES = {"b": "Bobo", "j": "Jasur", "s": "Sardor", "k": "the health card"}
+def att(r):
+    if not r: return "No reference image is needed. "
+    who = ", ".join(NAMES[x] for x in r)
+    return (f"Attach the reference image(s) of {who}. Keep every character exactly as in the reference images: the same face, age, hair, clothes and colours. " +
+            ("Jasur and Sardor are two clearly different men with different faces. " if "j" in r and "s" in r else ""))
+def scene(r, cols, body):
+    return (f"Vertical 9:16 image. {att(r)}{body} {HANDS} Style: exactly the same warm hand-painted semi-realistic cartoon illustration style as the attached reference images "
+            f"(painterly, visible soft brush texture), expressive faces. Colour rule: only 3 main colours in the whole frame: {cols}; everything else is soft neutral shadow. {NOTXT}")
+SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
+ ("1", "1", "bj", "Kechasi so'rida Jasur energetikni og'ziga olib boryapti, telefon yuzini yoritadi; Bobo o'ng chetda piyola bilan.",
+  scene("bj", "deep night navy, bright red and warm lamp gold", f"Medium shot at night, {TAPCHAN}. Jasur sits cross-legged on the tapchan in the centre-left, lifting the plain energy-drink can to his lips, "
+        "his phone glowing in his other hand and lighting his face from below; a cocky relaxed look. Bobo sits at the right edge of the frame, partly visible, holding a white tea bowl, looking at Jasur.")),
+ ("2", "2", "b", "Bobo piyolani labiga olib kelgan, ko'zi qiya Jasurga qarab hazil bilan kulimsiraydi.",
+  scene("b", "deep night navy, royal blue and warm lamp gold", f"Medium close-up of Bobo at night on the tapchan ({TAPCHAN}, softly blurred behind). He raises the white tea bowl to his lips, "
+        "his eyes glancing sideways to the left toward Jasur (off frame) with a playful twinkle, one corner of the mouth already smiling under the white moustache.")),
+ ("3a", "3", "bj", "Old planda Jasurning qo'lidagi energetik (aniq), orqada Bobo barmog'ini bankaga cho'zyapti.",
+  scene("bj", "deep night navy, bright red and warm lamp gold", "Over-the-shoulder close shot at night on the tapchan: in the sharp foreground Jasur's hand in a red hoodie sleeve holds the plain unlabelled "
+        "energy-drink can; behind it, slightly out of focus, Bobo leans forward and reaches one finger toward the can, looking at it with a knowing half-smile.")),
+ ("3b", "3", "j", "Jasurning yuzi yaqin planda, hali kulib turibdi (keyin hayron bo'ladi).",
+  scene("j", "deep night navy, bright red and warm lamp gold", "Close-up of Jasur's face at night, lit by the warm lamp from the side; he still wears a cocky grin, eyes half-lidded and tired, "
+        "the tapchan and grapevine softly blurred behind. Eye-level camera.")),
+ ("4", "4", "k", "Karta yuqorida, ikki yosh kaftning ustida turibdi, endi tushadi. Yurak ichi bo'sh («الله» montajda).",
+  scene("k", "emerald green, deep dark red and warm gold light", "In soft golden light against a dark background, the health card (exactly as in the reference: emerald green, thick deep dark-red border, "
+        "large light-red heart in the centre, a small gold chip) hovers in the air, facing the camera, a little above two open young palms cupped together at the bottom of the frame "
+        "(red hoodie cuffs at the wrists). The inside of the heart is completely empty and smooth, nothing drawn on it.")),
+ ("5", "5", "jk", "Kechki kioskda Jasur kartani terminalga yaqinlashtiryapti, peshtaxtada burger va 2 ta energetik.",
+  scene("jk", "deep night navy, bright red and warm lamp gold", "Medium shot at night at a small street kiosk counter lit by warm lamps (no signs). Jasur, yawning with tired eyes, holds the green "
+        "health card (empty heart, nothing inside) just above a plain grey payment terminal; on the counter a wrapped burger and two plain unlabelled energy-drink cans; his phone glows in his other hand.")),
+ ("6a", "6", "s", "Sardorning xonasi, kecha: tangani ko'za ustida ushlab turibdi, stol chirog'i yoniq.",
+  scene("s", "night blue, emerald green and warm gold", "Medium close shot at night in Sardor's tidy small room: on the windowsill a clear glass jar with only a few gold coins at the bottom; "
+        "Sardor holds one plain gold coin (no symbols) between two fingers just above the jar's opening, calm smile; a small desk lamp beside him is on.")),
+ ("6b", "6", "s", "Tong, mahalla ko'chasi: Sardor kadrning chap qismida o'ngga yugurmoqda, qo'lida suv.",
+  scene("s", "soft sunrise pink, emerald green and warm gold", "Side view, early morning in a quiet mahalla street with low houses, wooden gates and a few trees, soft pink sunrise. "
+        "Sardor jogs in the left third of the frame heading to the right, mid-stride, the plain water bottle in one hand; the street ahead on the right is empty.")),
+ ("7", "7", "bj", "So'rida Jasur kulib orqaga suyanmoqda, energetik bilan ko'chaning narigi tomonidagi yoniq derazaga ishora qila boshlaydi.",
+  scene("bj", "deep night navy, bright red and warm lamp gold", f"Medium shot at night, {TAPCHAN}. Jasur leans back laughing and starts to point with the energy-drink can toward a house across "
+        "the street in the background where one small window is still lit warm yellow. Bobo sits beside him with his tea bowl, calm, a small smile.")),
+ ("8", "8", "", "Deraza tokchasida ko'za, chorak qismi tangaga to'lgan, kunduz.",
+  scene("", "daylight sky blue, emerald green curtain and warm gold", "Static close shot of the clear glass jar on a simple windowsill, about a quarter full of plain gold coins (no symbols), "
+        "a green curtain at the side, soft daylight outside the window. No people.")),
+ ("9a", "9", "k", "Karta qora yog'och stolda, yurak hali och qizil va yorqin.",
+  scene("k", "dark wood brown, emerald green and light coral red", "Close shot of the health card (empty heart, nothing inside) lying flat on a dark wooden table, seen from slightly above, "
+        "the light-red heart still bright and healthy, soft dim light.")),
+ ("9b", "9", "js", "Zinapoyada 35 yoshli Jasur belini ushlab chiqyapti; pastda 35 yoshli Sardor endi yugurib chiqa boshlaydi.",
+  scene("js", "dim stairwell grey-blue, faded red and emerald green", "Static shot from the bottom of a flight of stairs in an apartment stairwell. Jasur at 35 years old (the same round face, "
+        "now heavier, stubble, a faded red hoodie) climbs slowly in the middle of the flight, one hand on the rail, the other pressed to his lower back, panting. Sardor at 35 (still fit, the same "
+        "face, emerald-green track jacket) is at the bottom step, just starting to jog up.")),
+ ("10", "10", "j", "35 yoshli Jasur fitnes-klub eshigi oldida uzun chek ushlab turibdi, chek endi yoyilyapti.",
+  scene("j", "cool glass blue, faded red and white paper", "Medium shot: Jasur at 35 (the same round face, heavier, stubble, faded red hoodie) stands at the glass door of a fitness club "
+        "(dumbbell racks visible inside, no signs) holding a paper receipt that is starting to unroll downward; he looks down at it, worried. The receipt shows only faint grey lines, no readable text.")),
+ ("11", "11", "bjs", "Kunduz, mahalla hovlisi: Bobo to'pni oyog'ida olib boryapti, 2 nevara va Sardor atrofida; Jasur chetdan yugura boshlaydi.",
+  scene("bjs", "sunny sky blue, royal blue and emerald green", "Wide shot, daytime in a sunny mahalla yard with a grapevine and a low wall. Bobo in his blue chapan and do'ppi dribbles a plain white football "
+        "with quick light steps, grinning; around him two small laughing grandchildren (a boy about 7 and a girl about 5 in a simple atlas-pattern dress) and Sardor in his green track jacket ready to receive the ball; "
+        "Jasur (20, red hoodie) at the left edge just starting to run after them.")),
+ ("12", "12", "bj", "Kechqurun so'rida Bobo qo'lini Jasurning yelkasiga qo'ymoqchi, Jasur qo'lida energetik.",
+  scene("bj", "warm evening amber, bright red and royal blue", f"Close two-shot in the warm evening light, {TAPCHAN}. Bobo turns toward Jasur and raises his hand toward Jasur's shoulder, "
+        "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
+]
 if __name__ == "__main__":
-    cards = [dict(num=n, title=f"{t} — rasm, 9:16 (tik)", shot=None, refs=[], what=w, cam="ChatGPT'da 9:16 tanlang. Namuna rasm kerak emas (bu birinchi rasmlar).", prompt=p)
+    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=None, refs=[], what=w, cam="ChatGPT'da 9:16 tanlang. Namuna rasm kerak emas (bu birinchi rasmlar).", prompt=p)
              for n, t, w, p in S]
+    cards += [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=[], whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
+                   cam="Namuna: " + (", ".join(NAMES[x] for x in r) if r else "kerak emas") + " (tasdiqlangan namunalarni biriktiring)", prompt=p) for n, q, r, w, p in SC]
     page("Sog'liq kartasi namunalari", "«Sog'liq kartasi» <em>namunalari</em>",
-         "Avval 4 ta namuna: Bobo, Jasur, Sardor va karta. Har birini ChatGPT'da 9:16 formatda chizdiring va menga yuboring: tekshiraman, keyin sahna rasmlari shu namunalar bilan chiziladi.",
+         "Avval 4 ta namuna (N1–N4), keyin 15 ta sahna rasmi. Sahna rasmlarini chizishda tasdiqlangan namunalarni biriktiring.",
          cards, os.path.join(D, "rasmlar.html"))
-    open(os.path.join(D, "rasm_promptlar.txt"), "w").write("\n\n".join(f"## {n}. {t} — 9:16\n{p}" for n, t, w, p in S))
+    open(os.path.join(D, "rasm_promptlar.txt"), "w").write("\n\n".join([f"## N{n}. {t} — 9:16\n{p}" for n, t, w, p in S] + [f"## {n}-sahna — 9:16\n{p}" for n, q, r, w, p in SC]))
