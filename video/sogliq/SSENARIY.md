@@ -32,3 +32,5 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 |---|---|---|
 | 1 | clips/s01.mp4 | ✅ Jasur gapiradi, yuz o'zgarmaydi. 1.5 s da bankani kadr tashqarisiga (yoniga) qo'yadi, 2.5 s da telefonni tizzasiga qo'yadi; push-in tufayli Bobo 3 s dan keyin kadr chetidan chiqadi. 3a da banka yana qo'lida (olib qo'ygan deb qabul qilinadi). |
 | 2 | clips/s02.mp4 | ✅ Bobo choy ho'playdi, ~2 s da piyolani stolga qo'yadi, barmoq silkitib gapiradi, ko'zlari kulib turadi. Yuz namunaga mos. |
+| 3a | clips/s03a.mp4 | ✅ Bobo bankaga barmog'ini tegizib gapiradi, banka Jasur qo'lida qoladi. |
+| 3b | (qayta) | ❌ Jasur butun klip davomida lab qimirlatib gapiradi; ustiga Boboning ovozi tushsa, Jasur gapirayotgandek ko'rinadi. Prompt kuchaytirildi (lab yopiq), qayta qilinadi. |
