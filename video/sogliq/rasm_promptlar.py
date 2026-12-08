@@ -12,8 +12,10 @@ BOBO = ("BOBO, an Uzbek grandfather about 70 years old: lean and energetic, stra
 JASUR = ("JASUR, an Uzbek guy about 20 years old: a round boyish young face, black messy straight hair, dark brown eyes with slightly tired eyelids and faint shadows "
          "under the eyes, a careless cheeky half-smile; a bright red hoodie, grey jogger trousers and white sneakers; he holds a plain dark metal energy-drink can "
          "with no label, no logo and no print")
-SARDOR = ("SARDOR, an Uzbek guy about 20 years old (the same age as Jasur): fit and slim, an oval young face with clear fresh skin, short neat black hair, "
-          "calm bright eyes and a friendly confident smile; a zipped emerald-green track jacket, dark green track trousers and grey running shoes; "
+SARDOR = ("SARDOR, an Uzbek guy about 20 years old (the same age as Jasur) who must look like a clearly DIFFERENT person from Jasur (the attached image of Jasur is only to show "
+          "who he must NOT look like): a longer narrow face with a strong square jaw and high cheekbones, darker sun-tanned olive skin, narrower calm almond-shaped eyes, "
+          "straight thin eyebrows, a slightly longer straight nose, very short neat buzz-cut black hair with a clean fade on the sides, fit athletic build with broader shoulders; "
+          "a calm, polite closed-mouth smile; a zipped emerald-green track jacket, dark green track trousers and grey running shoes; "
           "he holds a clear plastic bottle of plain water with no label")
 HANDS = "Every person has exactly two arms and two hands with five fingers on each hand."
 NOTXT = "No text, no letters, no numbers, no logos, no brand names, no watermark, no subtitles. No ring above any head, no circle of light behind any head."
@@ -107,7 +109,8 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=None, refs=[], what=w, cam="ChatGPT'da 9:16 tanlang. Namuna rasm kerak emas (bu birinchi rasmlar).", prompt=p)
+    RW = {"1": "web/ref_bobo.webp", "2": "web/ref_jasur.webp", "4": "web/ref_karta.webp"}
+    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=RW.get(n), refs=[("web/ref_jasur.webp", "ref_jasur.png — biriktiring")] if n == "3" else [], what=w, cam=("TASDIQLANDI ✅" if n in RW else "QAYTA: Jasurning namunasini biriktiring (yuzi Jasurnikidan boshqacha chiqishi uchun)"), prompt=p)
              for n, t, w, p in S]
     cards += [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=[], whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
                    cam="Namuna: " + (", ".join(NAMES[x] for x in r) if r else "kerak emas") + " (tasdiqlangan namunalarni biriktiring)", prompt=p) for n, q, r, w, p in SC]
