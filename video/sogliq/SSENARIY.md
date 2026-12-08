@@ -21,4 +21,4 @@ Namuna: ruscha multfilm «sog'liq kreditkartasi» (faqat format olindi). Ilmoq (
 
 Keyingi video (seriya): «Energetik» — bobo 3-qatorda va'da qilgan suhbat.
 
-Karta dizayni (egasi, 2026-12-08): yashil, chetlari to'q qizil, o'rtada och qizil yurak, yurak ichida neon ko'k arabcha «الله». Arabcha yozuvni AI chizmaydi (harflarni buzadi): rasm/klipda yurak bo'sh, «الله» kodda aniq shrift bilan qo'yiladi. Muqaddas so'z bor karta energetik/fast-fud bilan to'lov va «bloklanish» kadrlarida ko'rsatilmaydi.
+Karta dizayni (egasi, 2026-12-08): yashil, chetlari to'q qizil, o'rtada och qizil yurak, yurak ichida neon ko'k arabcha «الله». Arabcha yozuvni AI chizmaydi (harflarni buzadi): rasm/klipda yurak bo'sh, «الله» kodda aniq shrift bilan qo'yiladi. «الله» faqat 4-qatorda qo'yiladi (egasi tasdiqladi). 5 va 9a da o'sha yashil karta yozuvsiz, yurak ichi bo'sh holda ko'rsatiladi.
