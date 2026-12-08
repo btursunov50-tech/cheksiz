@@ -18,8 +18,8 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Rack focus: the shot starts sharp on the plain energy-drink can in Jasur's hand in the foreground, then the focus slowly moves to Bobo's face behind it. Bobo looks at the can, lightly taps it once "
   "with one finger and says in Uzbek: \"Bolam, ichib turgan energetiging haqida keyinroq aytib beraman.\" His lips move naturally. Jasur's hand keeps holding the can still; the can stays closed in his hand."),
  ("3b", "3", "Push-in Jasurning yuziga (close-up)",
-  "Slow push-in to a close-up of Jasur's face, lit by the warm lamp. Jasur does not speak, his mouth stays closed; he only listens to Bobo (off screen). His cocky grin slowly fades: "
-  "his eyebrows draw together, he blinks twice, tilts his head slightly and looks puzzled, as if hearing something new for the first time."),
+  "Slow push-in to a close-up of Jasur's face, lit by the warm lamp. Jasur is SILENT for the whole clip: his lips stay pressed together and never open, his jaw does not move, he does not talk, laugh or whisper; he only listens to Bobo (off screen). His cocky closed-mouth smile slowly fades: "
+  "his eyebrows draw together, he blinks twice, tilts his head slightly and looks puzzled, as if hearing something new for the first time. Only his eyes, eyebrows and head move; the mouth stays closed until the last frame."),
  ("4", "4", "Sekin push-in kartaga",
   "Slow push-in. In soft golden light against a dark background, the single green card with the dark-red border and the large light-red heart slowly floats straight down and lands gently flat in the "
   "two open young palms below; the card always faces the camera, front side up, the heart fully visible and steady in the centre of the frame; it never turns, never flips and never leaves the palms. "
