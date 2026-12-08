@@ -1,0 +1,68 @@
+# «Sog'liq kartasi» — Veo promptlari (rasm → video), 9:16, 8 s. AVVAL shu yoziladi; rasm_promptlar.py shu harakatning BOSHINI chizadi.
+import os, sys
+D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(D, "..", "..", ".claude", "skills", "promptlar")); from sahifa import page, VEO_NEG
+STYLE = ("Keep exactly the same warm hand-painted semi-realistic cartoon look as the attached image for the whole clip; it never turns into a photo or a different style and never cuts to another scene. "
+         "Keep every character exactly as in the image for the whole clip: the same face, age, hair, clothes and colours (Bobo: black do'ppi, royal-blue striped chapan, white beard; "
+         "Jasur: bright red hoodie; Sardor: emerald-green track jacket). Every person has exactly two hands with five fingers.")
+QUIET = "Only quiet natural sounds, no music."
+S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
+ ("1", "1", "Sekin push-in Jasurga",
+  "Slow push-in toward Jasur. Night, the wooden tapchan (so'ri) under the grapevine. Jasur, sitting cross-legged, takes a quick sip from the plain energy-drink can, lowers it, "
+  "then spreads both arms wide with a cocky grin and says in Uzbek: \"Bobo, bir marta yashaymiz-ku! Yigirma yoshda soat o'nda uxlaymanmi?\" His lips and jaw move naturally for the whole line. "
+  "Bobo at the right edge of the frame only listens, holding his tea bowl, mouth closed."),
+ ("2", "2", "Statik o'rta yaqin plan, Bobo",
+  "Static medium close-up on Bobo, the camera does not move. Bobo slowly sips tea from the white piyola, lowers it, raises one bushy white eyebrow, wags one finger gently and says in Uzbek "
+  "with a sly smile: \"Hamma kechasi uchda uxlasa, sen ham uchda uxlaysanmi? Hamma quduqqa sakrasa-chi?\" His lips, beard and jaw move naturally for the whole line; his eyes twinkle with humour."),
+ ("3a", "3", "Rack focus: bankadan Boboning yuziga",
+  "Rack focus: the shot starts sharp on the plain energy-drink can in Jasur's hand in the foreground, then the focus slowly moves to Bobo's face behind it. Bobo looks at the can, lightly taps it once "
+  "with one finger and says in Uzbek: \"Bolam, ichib turgan energetiging haqida keyinroq aytib beraman.\" His lips move naturally. Jasur's hand keeps holding the can still; the can stays closed in his hand."),
+ ("3b", "3", "Push-in Jasurning yuziga (close-up)",
+  "Slow push-in to a close-up of Jasur's face, lit by the warm lamp. Jasur does not speak, his mouth stays closed; he only listens to Bobo (off screen). His cocky grin slowly fades: "
+  "his eyebrows draw together, he blinks twice, tilts his head slightly and looks puzzled, as if hearing something new for the first time."),
+ ("4", "4", "Sekin push-in kartaga",
+  "Slow push-in. In soft golden light against a dark background, the single green card with the dark-red border and the large light-red heart slowly floats straight down and lands gently flat in the "
+  "two open young palms below; the card always faces the camera, front side up, the heart fully visible and steady in the centre of the frame; it never turns, never flips and never leaves the palms. "
+  "The heart starts to glow softly. The inside of the heart stays plain and empty."),
+ ("5", "5", "Handheld, kiosk oldida",
+  "Slightly handheld camera at a small night street kiosk lit by warm lamps. Jasur, yawning, taps the same green card (empty heart, nothing inside) on the plain grey payment terminal, the terminal "
+  "light blinks green, then he grabs the burger and the two plain energy-drink cans from the counter and walks away to the left out of the frame, his phone glowing in his other hand. "
+  "He does not speak. The terminal screen shows only a plain green light, no digits."),
+ ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
+  "Slow push-in toward the glass jar on the windowsill in Sardor's room at night. Sardor drops the single gold coin into the jar: the coin falls in slow motion and lands on the few coins at the bottom "
+  "with a soft clink, then normal speed. Sardor smiles calmly, then reaches to the desk lamp and switches it off; the room turns soft night blue. He does not speak."),
+ ("6b", "6", "Tracking yon tomondan",
+  "Side tracking shot moving right with Sardor. Early morning in the quiet mahalla street, soft pink sunrise. Sardor jogs steadily to the right, drinks from the plain water bottle while running, "
+  "and keeps running right until he leaves the frame on the right; he never turns back. He does not speak."),
+ ("7", "7", "Statik o'rta plan",
+  "Static medium shot at night on the tapchan. Jasur laughs and points with the energy-drink can across the street toward the house where one window light just went out, and says in Uzbek: "
+  "\"Ular rosa zerikarli-ku!\" His lips move naturally; he leans back laughing. Bobo beside him only shakes his head with a calm smile, mouth closed."),
+ ("8", "8", "Statik, time-lapse",
+  "Static camera, time-lapse. The glass jar on the windowsill: daylight and night quickly change outside the window again and again, and each time one more gold coin drops into the jar; "
+  "the jar slowly fills up with gold coins to the top. Only the light outside changes and the coins rise; nothing else moves."),
+ ("9a", "9", "Juda sekin push-in kartaga",
+  "Very slow push-in. The same green card (empty heart, nothing inside) lies flat on a dark wooden table. The bright light-red heart slowly loses its colour and turns dull grey, and a thin crack "
+  "runs across the heart from top to bottom. The card itself never moves; only the heart fades and cracks."),
+ ("9b", "9", "Past burchakdan statik, zinapoya",
+  "Static camera from the bottom of the stairs. In an apartment stairwell, Jasur at 35 (heavier, the same round face, stubble, a faded red hoodie) climbs slowly, one hand on the rail and the other "
+  "pressed to his lower back, panting and wincing, and stops on the landing. Sardor at 35 (still fit, the same face, emerald-green track jacket) jogs lightly up past him, gives a friendly nod "
+  "and keeps going up out of the frame at the top; he never comes back. Nobody speaks."),
+ ("10", "10", "Pull-back (orqaga)",
+  "Slow pull-back. Jasur at 35 stands at the glass door of a fitness club (dumbbell racks visible inside, no signs) holding a long paper receipt; the receipt keeps unrolling down to the floor "
+  "and he stares at it in shock: eyes wide, eyebrows high, mouth open, then he slaps his forehead. The receipt shows only faint grey lines, no readable text. He does not speak."),
+ ("11", "11", "Keng plan, sekin truck chapga",
+  "Wide shot, slow truck to the left, daytime in the mahalla yard. Bobo dribbles the football with quick light steps among two small laughing grandchildren and Sardor, kicks the ball to Sardor, "
+  "and says in Uzbek with a big grin: \"«Zerikarli»lar esa keshbekini sarflaydi. Mana men, yetmishda ham nevaralarim bilan to'p tepaman!\" His lips move naturally. Jasur (20) tries to run after them, stops after a few steps, "
+  "bends over with his hands on his knees, panting. The ball moves only by kicks, never by itself."),
+ ("12", "12", "Sekin push-in, yaqin plan",
+  "Slow push-in to a close two-shot on the tapchan in the warm evening light. Bobo puts his hand gently on Jasur's shoulder and says softly in Uzbek: \"Sog'lik — tuman boylik. Hayot va sog'likni "
+  "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, looks down at the energy-drink can in his hand, then slowly "
+  "puts it down on the tapchan and looks up at Bobo, thoughtful."),
+]
+DONE = set()
+def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
+VID = {n: p for n, ln, c, p in S}
+if __name__ == "__main__":
+    cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/k{n}.webp" if os.path.exists(os.path.join(D, "web", f"k{n}.webp")) else None,
+                  whatlbl="Videoda", what=p, cam=c, prompt=prompt(p)) for n, ln, c, p in S if n not in DONE]
+    page("Sog'liq kartasi sahnalari", "«Sog'liq kartasi» — <em>Veo promptlari</em>", "Har prompt «Make this video with Veo Lite» bilan boshlanadi.", cards, os.path.join(D, "sahnalar.html"))
