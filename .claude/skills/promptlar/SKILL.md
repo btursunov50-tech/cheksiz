@@ -25,3 +25,7 @@ Namuna loyiha: `video/qora/` (`rasm_promptlar.py`, `video_promptlar.py`). Sahifa
 2. Sahifani bitta Artifact sifatida chop eting (birinchi marta `Artifact quickstart` → publish, `files` bilan `web/*.webp`); keyin har o'zgarishda **o'sha fayl yo'li** bilan qayta publish (URL o'zgarmaydi). Rasmlar tasdiqlangach sahifa video bosqichiga o'tadi: faqat tasdiqlangan rasm, nima bo'ladi, kamera, Veo prompt.
 3. Chatda: image promptlar — har biri alohida kod blokida (to'liq); Veo promptlar — faqat sahifada (chatda havola va qaysi sahnalar qo'shilgani), lekin tuzatilgan bitta prompt chatda ham berilishi mumkin.
 4. Commit, PR, squash-merge.
+
+
+## Faqat qolganlar (egasi, 2026-12-08)
+Sahifada FAQAT hali qilinmagan sahnalar turadi. Rasm yoki klip tasdiqlanishi bilan sahnani `DONE` ga qo'shing, sahifani qayta chiqaring va qolganlarini ayting. So'ramasa ham, har safar.
