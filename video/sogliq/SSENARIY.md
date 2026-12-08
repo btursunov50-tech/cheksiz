@@ -26,3 +26,9 @@ Karta dizayni (egasi, 2026-12-08): yashil, chetlari to'q qizil, o'rtada och qizi
 Nevaraning ismi: Jasur (qizil). Sardor (yashil), Bobo (ko'k). Kadrlar: 1, 2, 3a, 3b, 4, 5, 6a, 6b, 7, 8, 9a, 9b, 10, 11, 12 (15 ta Veo klipi); 13 bot kartasi (kodda), 14 avatar.
 
 Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «الله» montajda; ref_karta_halqa.png (halqali yurak) — 5 va 9a, Alloh yozuvisiz. Namunalar tasdiqlandi: Bobo, Jasur, Sardor (2-urinish), ikki karta.
+
+## Kliplar (Veo Lite, 720×1280, 7.9 s)
+| Sahna | Fayl | Holat |
+|---|---|---|
+| 1 | clips/s01.mp4 | ✅ Jasur gapiradi, yuz o'zgarmaydi. 1.5 s da bankani kadr tashqarisiga (yoniga) qo'yadi, 2.5 s da telefonni tizzasiga qo'yadi; push-in tufayli Bobo 3 s dan keyin kadr chetidan chiqadi. 3a da banka yana qo'lida (olib qo'ygan deb qabul qilinadi). |
+| 2 | clips/s02.mp4 | ✅ Bobo choy ho'playdi, ~2 s da piyolani stolga qo'yadi, barmoq silkitib gapiradi, ko'zlari kulib turadi. Yuz namunaga mos. |
