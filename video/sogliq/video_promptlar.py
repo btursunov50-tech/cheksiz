@@ -29,7 +29,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "light blinks green, then he grabs the burger and the two plain energy-drink cans from the counter and walks away to the left out of the frame, his phone glowing in his other hand. "
   "He does not speak. The terminal screen shows only a plain green light, no digits."),
  ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
-  "Slow push-in toward the glass jar on the windowsill in Sardor's room at night. Sardor drops the single gold coin into the jar: the coin falls in slow motion and lands on the few coins at the bottom "
+  "Slow push-in toward the glass jar on the wooden desk in Sardor's room at night. Sardor drops the single gold coin into the jar: the coin falls in slow motion and lands on the few coins at the bottom "
   "with a soft clink, then normal speed. Sardor smiles calmly, then reaches to the desk lamp and switches it off; the room turns soft night blue. He does not speak."),
  ("6b", "6", "Tracking yon tomondan",
   "Side tracking shot moving right with Sardor. Early morning in the quiet mahalla street, soft pink sunrise. Sardor jogs steadily to the right, drinks from the plain water bottle while running, "
@@ -38,7 +38,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Static medium shot at night on the tapchan. Jasur laughs and points with the energy-drink can across the street toward the house where one window light just went out, and says in Uzbek: "
   "\"Ular rosa zerikarli-ku!\" His lips move naturally; he leans back laughing. Bobo beside him only shakes his head with a calm smile, mouth closed."),
  ("8", "8", "Statik, time-lapse",
-  "Static camera, time-lapse. The glass jar on the windowsill: daylight and night quickly change outside the window again and again, and each time one more gold coin drops into the jar; "
+  "Static camera, time-lapse. The same glass jar on Sardor's wooden desk by the window, next to the brass desk lamp: daylight and night quickly change outside the window again and again, and each time one more gold coin drops into the jar; "
   "the jar slowly fills up with gold coins to the top. Only the light outside changes and the coins rise; nothing else moves."),
  ("9a", "9", "Juda sekin push-in kartaga",
   "Very slow push-in. The green card with the concentric red-gold-green heart rings lies flat on a dark wooden table. The heart rings slowly lose their colour one by one from the outside in and turn dull grey, "
