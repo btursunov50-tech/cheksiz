@@ -24,3 +24,5 @@ Keyingi video (seriya): «Energetik» — bobo 3-qatorda va'da qilgan suhbat.
 Karta dizayni (egasi, 2026-12-08): yashil, chetlari to'q qizil, o'rtada och qizil yurak, yurak ichida neon ko'k arabcha «الله». Arabcha yozuvni AI chizmaydi (harflarni buzadi): rasm/klipda yurak bo'sh, «الله» kodda aniq shrift bilan qo'yiladi. «الله» faqat 4-qatorda qo'yiladi (egasi tasdiqladi). 5 va 9a da o'sha yashil karta yozuvsiz, yurak ichi bo'sh holda ko'rsatiladi.
 
 Nevaraning ismi: Jasur (qizil). Sardor (yashil), Bobo (ko'k). Kadrlar: 1, 2, 3a, 3b, 4, 5, 6a, 6b, 7, 8, 9a, 9b, 10, 11, 12 (15 ta Veo klipi); 13 bot kartasi (kodda), 14 avatar.
+
+Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «الله» montajda; ref_karta_halqa.png (halqali yurak) — 5 va 9a, Alloh yozuvisiz. Namunalar tasdiqlandi: Bobo, Jasur, Sardor (2-urinish), ikki karta.
