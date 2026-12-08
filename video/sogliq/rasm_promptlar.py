@@ -52,7 +52,7 @@ TAPCHAN = ("a mahalla courtyard: a wide wooden tapchan (so'ri) covered with a re
            "one warm hanging lamp")
 NAMES = {"b": "Bobo", "j": "Jasur", "s": "Sardor", "k": "the health card", "h": "the second health card (concentric heart rings)"}
 def att(r):
-    if not r: return "No reference image is needed. "
+    if not r: return "Attach the reference image only as an example of the drawing style; do not draw the person from it, there are no people in this image. "
     who = ", ".join(NAMES[x] for x in r)
     return (f"Attach the reference image(s) of {who}. Keep every character exactly as in the reference images: the same face, age, hair, clothes and colours. " +
             ("Jasur and Sardor are two clearly different men with different faces. " if "j" in r and "s" in r else ""))
@@ -110,12 +110,15 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    RW = {"1": "web/ref_bobo.webp", "2": "web/ref_jasur.webp", "3": "web/ref_sardor.webp", "4": "web/ref_karta.webp"}
-    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=RW.get(n), refs=[("web/ref_karta_halqa.webp", "ref_karta_halqa.png — 2-karta: 5 va 9a sahnalar (Alloh yozuvisiz)")] if n == "4" else [], what=w, cam=("TASDIQLANDI ✅" if n in RW else "QAYTA: Jasurning namunasini biriktiring (yuzi Jasurnikidan boshqacha chiqishi uchun)"), prompt=p)
-             for n, t, w, p in S]
-    cards += [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=[], whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
-                   cam="Namuna: " + (", ".join(NAMES[x] for x in r) if r else "kerak emas") + " (tasdiqlangan namunalarni biriktiring)", prompt=p) for n, q, r, w, p in SC]
-    page("Sog'liq kartasi namunalari", "«Sog'liq kartasi» <em>namunalari</em>",
-         "Avval 4 ta namuna (N1–N4), keyin 15 ta sahna rasmi. Sahna rasmlarini chizishda tasdiqlangan namunalarni biriktiring.",
+    DONE = {"1", "9a"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
+    RF = {"b": "ref_bobo", "j": "ref_jasur", "s": "ref_sardor", "k": "ref_karta", "h": "ref_karta_halqa"}
+    def refs(n, r):
+        out = [(f"web/{RF[x]}.webp", f"{RF[x]}.png") for x in r]
+        if n == "8": out = [("web/ref_sardor.webp", "ref_sardor.png (faqat uslub uchun)")]
+        return out
+    cards = [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=refs(n, r), whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
+                  cam="ChatGPT'da o'lchamni 9:16 (tik) tanlang va chapdagi namunalarni biriktiring.", prompt=p) for n, q, r, w, p in SC if n not in DONE]
+    page("Sog'liq kartasi rasmlari", "«Sog'liq kartasi» — <em>qolgan rasmlar</em>",
+         f"Namunalar va {len(DONE)} ta sahna tasdiqlandi ({', '.join(sorted(DONE))}). Qoldi: {len(cards)} ta sahna rasmi. Har biriga chapdagi namunalarni biriktiring, o'lcham 9:16.",
          cards, os.path.join(D, "rasmlar.html"))
-    open(os.path.join(D, "rasm_promptlar.txt"), "w").write("\n\n".join([f"## N{n}. {t} — 9:16\n{p}" for n, t, w, p in S] + [f"## {n}-sahna — 9:16\n{p}" for n, q, r, w, p in SC]))
+    open(os.path.join(D, "rasm_promptlar.txt"), "w").write("\n\n".join(f"## {n}-sahna — 9:16\n{p}" for n, q, r, w, p in SC if n not in DONE))
