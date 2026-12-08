@@ -30,11 +30,11 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 ## Kliplar (Veo Lite, 720×1280, 7.9 s)
 | Sahna | Fayl | Holat |
 |---|---|---|
-| 1 | clips/s01.mp4 | ✅ Jasur gapiradi, yuz o'zgarmaydi. 1.5 s da bankani kadr tashqarisiga (yoniga) qo'yadi, 2.5 s da telefonni tizzasiga qo'yadi; push-in tufayli Bobo 3 s dan keyin kadr chetidan chiqadi. 3a da banka yana qo'lida (olib qo'ygan deb qabul qilinadi). |
-| 2 | clips/s02.mp4 | ✅ Bobo choy ho'playdi, ~2 s da piyolani stolga qo'yadi, barmoq silkitib gapiradi, ko'zlari kulib turadi. Yuz namunaga mos. |
+| 1 | clips/s01.mp4 | ✅ (2 s da bankani stolga qo'yadi, 2.5 s da telefonni yashiradi.) Jasur gapiradi, yuz o'zgarmaydi. 1.5 s da bankani kadr tashqarisiga (yoniga) qo'yadi, 2.5 s da telefonni tizzasiga qo'yadi; push-in tufayli Bobo 3 s dan keyin kadr chetidan chiqadi. 3a da banka yana qo'lida (olib qo'ygan deb qabul qilinadi). |
+| 2 | clips/s02.mp4 | ✅ (2.75–5 s va 6.25 s da ko'zlari haddan tashqari katta ochiladi — karikatura.) Bobo choy ho'playdi, ~2 s da piyolani stolga qo'yadi, barmoq silkitib gapiradi, ko'zlari kulib turadi. Yuz namunaga mos. |
 | 3a | clips/s03a.mp4 | ✅ Bobo bankaga barmog'ini tegizib gapiradi, banka Jasur qo'lida qoladi. |
-| 3b | clips/s03b.mp4 | ⚠️ 2-urinish ham 0.5–5.5 s da gapiradi. Faqat 6.0–7.9 s olinadi (lab yopiq, hayron yuz), 1.8× gacha sekinlashadi (~3.4 s); qatorning qolgan qismi 3a ustida. |
-| 4 | clips/s04.mp4 | ✅ Karta 3.5 s da kaftlarga qo'nadi, 4–7.9 s yurak tinch turadi (shu yerga «الله» qo'yiladi). Chip dumaloqlashadi (mayda). |
-| 5 | clips/s05.mp4 | ✅ 0–5.6 s olinadi (keyin bo'sh ko'cha, 7.3 s da qotadi). 2 s da karta qo'lidan bilinmay yo'qoladi (mayda). |
-| 6a | clips/s06a.mp4 | ✅ Tanga 4.5 s da ko'zaga tushadi, keyin chiroqni o'chiradi, xona ko'kimtir. |
-| 6b | clips/s06b.mp4 | ✅ Sardor o'ngga qarab yuguradi, suv ichadi, kamera yonidan kuzatadi. |
+| 3b | clips/s03b.mp4 | ⚠️ 1.5 s da yuz «arvoh» bo'lib ikkilanadi (olinmaydigan qismda). 2-urinish ham 0.5–5.5 s da gapiradi. Faqat 6.0–7.9 s olinadi (lab yopiq, hayron yuz), 1.8× gacha sekinlashadi (~3.4 s); qatorning qolgan qismi 3a ustida. |
+| 4 | (qayta) | ❌ Qo'ngach yurak och shaftoli rangga oqarib ketadi (namunada yorqin qizil), chip dumaloq tangaga aylanadi. Prompt kuchaytirildi. Zaxira: clips/s04.mp4 |
+| 5 | clips/s05.mp4 | ✅ 0–5.0 s olinadi (5.0 s dan keyin burilganda yuzi yoshroq bolaga o'zgaradi, 6 s dan bo'sh ko'cha). 1.75→2.0 s da karta qo'lidan yo'qoladi (mayda). |
+| 6a | (qayta) | ❌ Tanga ko'payadi: 1.1 s da bitta tanga tushadi, lekin barmog'ida yana tanga qoladi, 2.3 s da yana tashlaydi, 3 s da yana qo'lida tanga. Tanga ko'rsatib qo'lini ko'taradi. 6.75 s dan chiroq qalpoqchasi yo'qoladi. Prompt kuchaytirildi. |
+| 6b | clips/s06b.mp4 | ✅ 0–6.6 s olinadi (6.75 s dan yerga suv sachraydi). |
