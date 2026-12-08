@@ -43,10 +43,10 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
  ("9a", "9", "Juda sekin push-in kartaga",
   "Very slow push-in. The green card with the concentric red-gold-green heart rings lies flat on a dark wooden table. The heart rings slowly lose their colour one by one from the outside in and turn dull grey, "
   "and a thin crack runs across the heart from top to bottom. The card itself never moves; only the heart fades and cracks."),
- ("9b", "9", "Past burchakdan statik, zinapoya",
-  "Static camera from the bottom of the stairs. In an apartment stairwell, Jasur at 35 (heavier, the same round face, stubble, a faded red hoodie) climbs slowly, one hand on the rail and the other "
-  "pressed to his lower back, panting and wincing, and stops on the landing. Sardor at 35 (still fit, the same face, emerald-green track jacket) jogs lightly up past him, gives a friendly nod "
-  "and keeps going up out of the frame at the top; he never comes back. Nobody speaks."),
+ ("9b", "9", "Statik, zinapoya (kamera tepada)",
+  "Static camera at the top of the stairs looking down. In an apartment stairwell, Jasur at 35 (the same face, stubble, sweaty, red hoodie) climbs toward the camera very slowly, one hand on the rail "
+  "and the other pressed to his lower back, panting with his mouth open and wincing. Sardor at 35 (still fit, the same face, emerald-green track jacket) jogs up lightly behind him, passes him on the "
+  "left side with a friendly nod and keeps running up past the camera, leaving the frame at the left edge; he never comes back. Jasur keeps climbing slowly. Nobody speaks."),
  ("10", "10", "Pull-back (orqaga)",
   "Slow pull-back. Jasur at 35 stands at the glass door of a fitness club (dumbbell racks visible inside, no signs) holding a long paper receipt; the receipt keeps unrolling down to the floor "
   "and he stares at it in shock: eyes wide, eyebrows high, mouth open, then he slaps his forehead. The receipt shows only faint grey lines, no readable text. He does not speak."),
