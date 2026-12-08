@@ -45,11 +45,12 @@ S = [
   CARD),
 ]
 
+HR = "the second health card (exactly as in the second card reference: emerald green, thick deep dark-red border, a heart made of concentric red, gold and green heart rings, a small gold chip)"
 # --- Sahna rasmlari (har biri Veo harakatining BOSHI; video_promptlar.py dan «→ VIDEODA») ---
 from video_promptlar import VID
 TAPCHAN = ("a mahalla courtyard: a wide wooden tapchan (so'ri) covered with a red-patterned carpet and cushions, under a grapevine trellis, a low table with a teapot and white tea bowls, "
            "one warm hanging lamp")
-NAMES = {"b": "Bobo", "j": "Jasur", "s": "Sardor", "k": "the health card"}
+NAMES = {"b": "Bobo", "j": "Jasur", "s": "Sardor", "k": "the health card", "h": "the second health card (concentric heart rings)"}
 def att(r):
     if not r: return "No reference image is needed. "
     who = ", ".join(NAMES[x] for x in r)
@@ -75,9 +76,9 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
   scene("k", "emerald green, deep dark red and warm gold light", "In soft golden light against a dark background, the health card (exactly as in the reference: emerald green, thick deep dark-red border, "
         "large light-red heart in the centre, a small gold chip) hovers in the air, facing the camera, a little above two open young palms cupped together at the bottom of the frame "
         "(red hoodie cuffs at the wrists). The inside of the heart is completely empty and smooth, nothing drawn on it.")),
- ("5", "5", "jk", "Kechki kioskda Jasur kartani terminalga yaqinlashtiryapti, peshtaxtada burger va 2 ta energetik.",
-  scene("jk", "deep night navy, bright red and warm lamp gold", "Medium shot at night at a small street kiosk counter lit by warm lamps (no signs). Jasur, yawning with tired eyes, holds the green "
-        "health card (empty heart, nothing inside) just above a plain grey payment terminal; on the counter a wrapped burger and two plain unlabelled energy-drink cans; his phone glows in his other hand.")),
+ ("5", "5", "jh", "Kechki kioskda Jasur kartani terminalga yaqinlashtiryapti, peshtaxtada burger va 2 ta energetik.",
+  scene("jh", "deep night navy, bright red and warm lamp gold", "Medium shot at night at a small street kiosk counter lit by warm lamps (no signs). Jasur, yawning with tired eyes, holds "
+        f"{HR} just above a plain grey payment terminal; on the counter a wrapped burger and two plain unlabelled energy-drink cans; his phone glows in his other hand.")),
  ("6a", "6", "s", "Sardorning xonasi, kecha: tangani ko'za ustida ushlab turibdi, stol chirog'i yoniq.",
   scene("s", "night blue, emerald green and warm gold", "Medium close shot at night in Sardor's tidy small room: on the windowsill a clear glass jar with only a few gold coins at the bottom; "
         "Sardor holds one plain gold coin (no symbols) between two fingers just above the jar's opening, calm smile; a small desk lamp beside him is on.")),
@@ -90,9 +91,9 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
  ("8", "8", "", "Deraza tokchasida ko'za, chorak qismi tangaga to'lgan, kunduz.",
   scene("", "daylight sky blue, emerald green curtain and warm gold", "Static close shot of the clear glass jar on a simple windowsill, about a quarter full of plain gold coins (no symbols), "
         "a green curtain at the side, soft daylight outside the window. No people.")),
- ("9a", "9", "k", "Karta qora yog'och stolda, yurak hali och qizil va yorqin.",
-  scene("k", "dark wood brown, emerald green and light coral red", "Close shot of the health card (empty heart, nothing inside) lying flat on a dark wooden table, seen from slightly above, "
-        "the light-red heart still bright and healthy, soft dim light.")),
+ ("9a", "9", "h", "Halqali karta (Alloh yozuvisiz) qora yog'och stolda, halqalar hali yorqin.",
+  scene("h", "dark wood brown, emerald green and bright red", f"Close shot of {HR} lying flat on a dark wooden table, seen from slightly above, "
+        "the heart rings still bright and glowing, soft dim light.")),
  ("9b", "9", "js", "Zinapoyada 35 yoshli Jasur belini ushlab chiqyapti; pastda 35 yoshli Sardor endi yugurib chiqa boshlaydi.",
   scene("js", "dim stairwell grey-blue, faded red and emerald green", "Static shot from the bottom of a flight of stairs in an apartment stairwell. Jasur at 35 years old (the same round face, "
         "now heavier, stubble, a faded red hoodie) climbs slowly in the middle of the flight, one hand on the rail, the other pressed to his lower back, panting. Sardor at 35 (still fit, the same "
@@ -109,8 +110,8 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    RW = {"1": "web/ref_bobo.webp", "2": "web/ref_jasur.webp", "4": "web/ref_karta.webp"}
-    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=RW.get(n), refs=[("web/ref_jasur.webp", "ref_jasur.png — biriktiring")] if n == "3" else [], what=w, cam=("TASDIQLANDI ✅" if n in RW else "QAYTA: Jasurning namunasini biriktiring (yuzi Jasurnikidan boshqacha chiqishi uchun)"), prompt=p)
+    RW = {"1": "web/ref_bobo.webp", "2": "web/ref_jasur.webp", "3": "web/ref_sardor.webp", "4": "web/ref_karta.webp"}
+    cards = [dict(num=f"N{n}", title=f"{t} — rasm, 9:16 (tik)", shot=RW.get(n), refs=[("web/ref_karta_halqa.webp", "ref_karta_halqa.png — 2-karta: 5 va 9a sahnalar (Alloh yozuvisiz)")] if n == "4" else [], what=w, cam=("TASDIQLANDI ✅" if n in RW else "QAYTA: Jasurning namunasini biriktiring (yuzi Jasurnikidan boshqacha chiqishi uchun)"), prompt=p)
              for n, t, w, p in S]
     cards += [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=[], whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
                    cam="Namuna: " + (", ".join(NAMES[x] for x in r) if r else "kerak emas") + " (tasdiqlangan namunalarni biriktiring)", prompt=p) for n, q, r, w, p in SC]

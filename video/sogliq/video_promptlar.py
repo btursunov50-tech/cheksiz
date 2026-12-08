@@ -25,7 +25,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "two open young palms below; the card always faces the camera, front side up, the heart fully visible and steady in the centre of the frame; it never turns, never flips and never leaves the palms. "
   "The heart starts to glow softly. The inside of the heart stays plain and empty."),
  ("5", "5", "Handheld, kiosk oldida",
-  "Slightly handheld camera at a small night street kiosk lit by warm lamps. Jasur, yawning, taps the same green card (empty heart, nothing inside) on the plain grey payment terminal, the terminal "
+  "Slightly handheld camera at a small night street kiosk lit by warm lamps. Jasur, yawning, taps the green card with the concentric red-gold-green heart rings on the plain grey payment terminal, the terminal "
   "light blinks green, then he grabs the burger and the two plain energy-drink cans from the counter and walks away to the left out of the frame, his phone glowing in his other hand. "
   "He does not speak. The terminal screen shows only a plain green light, no digits."),
  ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
@@ -41,8 +41,8 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Static camera, time-lapse. The glass jar on the windowsill: daylight and night quickly change outside the window again and again, and each time one more gold coin drops into the jar; "
   "the jar slowly fills up with gold coins to the top. Only the light outside changes and the coins rise; nothing else moves."),
  ("9a", "9", "Juda sekin push-in kartaga",
-  "Very slow push-in. The same green card (empty heart, nothing inside) lies flat on a dark wooden table. The bright light-red heart slowly loses its colour and turns dull grey, and a thin crack "
-  "runs across the heart from top to bottom. The card itself never moves; only the heart fades and cracks."),
+  "Very slow push-in. The green card with the concentric red-gold-green heart rings lies flat on a dark wooden table. The heart rings slowly lose their colour one by one from the outside in and turn dull grey, "
+  "and a thin crack runs across the heart from top to bottom. The card itself never moves; only the heart fades and cracks."),
  ("9b", "9", "Past burchakdan statik, zinapoya",
   "Static camera from the bottom of the stairs. In an apartment stairwell, Jasur at 35 (heavier, the same round face, stubble, a faded red hoodie) climbs slowly, one hand on the rail and the other "
   "pressed to his lower back, panting and wincing, and stops on the landing. Sardor at 35 (still fit, the same face, emerald-green track jacket) jogs lightly up past him, gives a friendly nod "
