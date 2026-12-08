@@ -7,7 +7,7 @@ Namuna: ruscha multfilm «sog'liq kreditkartasi» (faqat format olindi). Ilmoq (
 | 1 | Nevara | Bobo, bir marta yashaymiz-ku! Yigirma yoshda soat o'nda uxlaymanmi? | Kechasi so'rida, energetik, telefon nuri |
 | 2 | Bobo | Hamma kechasi uchda uxlasa, sen ham uchda uxlaysanmi? Hamma quduqqa sakrasa-chi? | Bobo choy ho'playdi, qoshini ko'taradi |
 | 3 | Bobo | Bolam, ichib turgan energetiging haqida keyinroq aytib beraman. Sen hozir qarz olyapsan. Juda qimmat foizga. Shuni bilasanmi? | Bobo energetikka bir qarab qo'yadi; nevara hayron |
-| 4 | Bobo | O'n sakkiz yoshda hammaga jimgina bitta karta beriladi: sog'liq kartasi. Limiti katta, foizi yo'qdek. | Qora karta, yurak chizig'i |
+| 4 | Bobo | O'n sakkiz yoshda hammaga jimgina bitta karta beriladi: sog'liq kartasi. Limiti katta, foizi yo'qdek. | Sog'liq kartasi: yashil karta, chetlari to'q qizil, o'rtasida och qizil yurak, yurak ichida neon ko'k «الله» (yozuv montajda qo'yiladi, AI chizmaydi) |
 | 5 | Bobo | Uyqusiz kechalar, shirin ichimlik, kechki fast-fud: hammasi shu kartadan. Tana hozircha kechiradi. | Energetik bankalari, burger, telefon nuri |
 | 6 | Bobo | Boshqalar esa «xasis»: har kuni bir tanga tashlaydi. Yetti-sakkiz soat uyqu, bir litr suv, ertalabki yugurish. | Qo'shni yigit Sardor (nevaraning tengdoshi) kechasi derazada ko'zaga tanga tashlaydi, keyin chiroqni o'chirib yotadi |
 | 7 | Nevara | Ular rosa zerikarli-ku! | Nevara kuladi; ortda Sardor ertalab yugurib o'tadi, qo'lida suv |
@@ -20,3 +20,5 @@ Namuna: ruscha multfilm «sog'liq kreditkartasi» (faqat format olindi). Ilmoq (
 | 14 | Avatar | Siz-chi? Kechasi soat nechada uxlaysiz? Izohga yozing! | Avatar + yakuniy karta |
 
 Keyingi video (seriya): «Energetik» — bobo 3-qatorda va'da qilgan suhbat.
+
+Karta dizayni (egasi, 2026-12-08): yashil, chetlari to'q qizil, o'rtada och qizil yurak, yurak ichida neon ko'k arabcha «الله». Arabcha yozuvni AI chizmaydi (harflarni buzadi): rasm/klipda yurak bo'sh, «الله» kodda aniq shrift bilan qo'yiladi. Muqaddas so'z bor karta energetik/fast-fud bilan to'lov va «bloklanish» kadrlarida ko'rsatilmaydi.
