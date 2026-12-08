@@ -52,7 +52,7 @@ TAPCHAN = ("a mahalla courtyard: a wide wooden tapchan (so'ri) covered with a re
            "one warm hanging lamp")
 NAMES = {"b": "Bobo", "j": "Jasur", "s": "Sardor", "k": "the health card", "h": "the second health card (concentric heart rings)"}
 def att(r):
-    if not r: return "Attach the reference image only as an example of the drawing style; do not draw the person from it, there are no people in this image. "
+    if not r: return "Attach the approved scene 6a image: draw the same jar, desk, lamp and window in the same style, but WITHOUT the person; there are no people in this image. "
     who = ", ".join(NAMES[x] for x in r)
     return (f"Attach the reference image(s) of {who}. Keep every character exactly as in the reference images: the same face, age, hair, clothes and colours. " +
             ("Jasur and Sardor are two clearly different men with different faces. " if "j" in r and "s" in r else ""))
@@ -89,8 +89,8 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
   scene("bj", "deep night navy, bright red and warm lamp gold", f"Medium shot at night, {TAPCHAN}. Jasur leans back laughing and starts to point with the energy-drink can toward a house across "
         "the street in the background where one small window is still lit warm yellow. Bobo sits beside him with his tea bowl, calm, a small smile.")),
  ("8", "8", "", "Deraza tokchasida ko'za, chorak qismi tangaga to'lgan, kunduz.",
-  scene("", "daylight sky blue, emerald green curtain and warm gold", "Static close shot of the clear glass jar on a simple windowsill, about a quarter full of plain gold coins (no symbols), "
-        "a green curtain at the side, soft daylight outside the window. No people.")),
+  scene("", "daylight sky blue, emerald green and warm gold", "Static close shot of the same clear glass jar as in the attached scene image, standing on Sardor's wooden desk by the window "
+        "next to the brass desk lamp (switched off) and a green book; the jar is about a quarter full of plain gold coins (no symbols); soft daylight outside the window. No people.")),
  ("9a", "9", "h", "Halqali karta (Alloh yozuvisiz) qora yog'och stolda, halqalar hali yorqin.",
   scene("h", "dark wood brown, emerald green and bright red", f"Close shot of {HR} lying flat on a dark wooden table, seen from slightly above, "
         "the heart rings still bright and glowing, soft dim light.")),
@@ -110,11 +110,11 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    DONE = {"1", "2", "3a", "3b", "5", "9a"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
+    DONE = {"1", "2", "3a", "3b", "5", "6a", "6b", "9a"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
     RF = {"b": "ref_bobo", "j": "ref_jasur", "s": "ref_sardor", "k": "ref_karta", "h": "ref_karta_halqa"}
     def refs(n, r):
         out = [(f"web/{RF[x]}.webp", f"{RF[x]}.png") for x in r]
-        if n == "8": out = [("web/ref_sardor.webp", "ref_sardor.png (faqat uslub uchun)")]
+        if n == "8": out = [("web/s06a.webp", "s06a.png (o'sha ko'za va stol)")]
         return out
     cards = [dict(num=n, title=f"{n}-sahna — rasm, 9:16 (tik)", shot=None, refs=refs(n, r), whatlbl=f"{q}-qator", what=w + "  →  VIDEODA: " + VID[n],
                   cam="ChatGPT'da o'lchamni 9:16 (tik) tanlang va chapdagi namunalarni biriktiring.", prompt=p) for n, q, r, w, p in SC if n not in DONE]
