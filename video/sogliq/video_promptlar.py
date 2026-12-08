@@ -59,7 +59,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, first looks at Bobo, then slowly looks down at the energy-drink can in his hands, "
   "puts it down on the carpet beside him and looks back up at Bobo, thoughtful; the can stays down and he never picks it up again. The two tea bowls on the table stay where they are."),
 ]
-DONE = set()
+DONE = {"1", "2", "3a"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
 VID = {n: p for n, ln, c, p in S}
 if __name__ == "__main__":
