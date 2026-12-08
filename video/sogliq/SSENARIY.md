@@ -1,0 +1,20 @@
+# «Sog'liq kartasi» — 9:16, ~70 s (bobo va nevara, mahalla, kechqurun)
+
+Namuna: ruscha multfilm «sog'liq kreditkartasi» (faqat format olindi). Ilmoq (1-qator, en): 80.8 STRONG. Ovozni egasi o'zi o'qiydi (Bobo va Nevara ikki ohangda), bitta WAV, BIP formatida.
+
+| № | Kim | Matn | Kadr |
+|---|---|---|---|
+| 1 | Nevara | Bobo, bir marta yashaymiz-ku! Yigirma yoshda soat o'nda uxlaymanmi? | Kechasi so'rida, energetik, telefon nuri |
+| 2 | Bobo | Hamma kechasi uchda uxlasa, sen ham uchda uxlaysanmi? Hamma quduqqa sakrasa-chi? | Bobo choy ho'playdi, qoshini ko'taradi |
+| 3 | Bobo | Bolam, sen hozir qarz olyapsan. Juda qimmat foizga. | Nevara hayron |
+| 4 | Bobo | O'n sakkiz yoshda hammaga jimgina bitta karta beriladi: sog'liq kartasi. Limiti katta, foizi yo'qdek. | Qora karta, yurak chizig'i |
+| 5 | Bobo | Uyqusiz kechalar, shirin ichimlik, kechki fast-fud: hammasi shu kartadan. Tana hozircha kechiradi. | Energetik bankalari, burger, telefon nuri |
+| 6 | Bobo | Boshqalar esa «xasis»: har kuni bir tanga tashlaydi. Yetti-sakkiz soat uyqu, bir litr suv, ertalabki yugurish. | Boshqa yigit ko'zaga tanga tashlaydi |
+| 7 | Nevara | Ular rosa zerikarli-ku! | Nevara kuladi |
+| 8 | Bobo | Tomchi-tomchi ko'l bo'lur, bolam. | Ko'za tangaga to'ladi |
+| 9 | Bobo | O'ttiz beshda imtiyozli davr tugaydi. Kollektorlar keladi: bel og'rig'i, uchinchi qavatda hansirash, nonushta o'rniga dori. | Nevara 35 yoshda, zinada hansiraydi |
+| 10 | Bobo | Keyin zal, parhez sotib oladi. Lekin kech: faqat foizini to'laydi. | Zal eshigi, qo'lida chek |
+| 11 | Bobo | «Zerikarli»lar esa keshbekini sarflaydi. Mana men, yetmishda ham nevaralarim bilan to'p tepaman! | Bobo to'p bilan yuguradi, nevara ortda hansiraydi |
+| 12 | Bobo | Sog'lik — tuman boylik. Hayot va sog'likni senga Yaratguvchi va ota-onang omonat qilib bergan. | Bobo nevaraning yelkasiga qo'l qo'yadi |
+| 13 | Bot | Kun tartibini tuzolmayapsizmi? @sahiychishopbot ga yozing: uyqu, suv va harakat uchun oddiy reja tuzib beradi. | Bot kartasi (knowledge.js ga mavzu qo'shiladi) |
+| 14 | Avatar | Siz-chi? Kechasi soat nechada uxlaysiz? Izohga yozing! | Avatar + yakuniy karta |
