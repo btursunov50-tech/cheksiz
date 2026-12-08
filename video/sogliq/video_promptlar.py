@@ -55,9 +55,9 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "and says in Uzbek with a big grin: \"«Zerikarli»lar esa keshbekini sarflaydi. Mana men, yetmishda ham nevaralarim bilan to'p tepaman!\" His lips move naturally. Jasur (20) tries to run after them, stops after a few steps, "
   "bends over with his hands on his knees, panting. The ball moves only by kicks, never by itself."),
  ("12", "12", "Sekin push-in, yaqin plan",
-  "Slow push-in to a close two-shot on the tapchan in the warm evening light. Bobo puts his hand gently on Jasur's shoulder and says softly in Uzbek: \"Sog'lik — tuman boylik. Hayot va sog'likni "
-  "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, looks down at the energy-drink can in his hand, then slowly "
-  "puts it down on the tapchan and looks up at Bobo, thoughtful."),
+  "Slow push-in to a close two-shot on the tapchan in the warm evening light. Bobo keeps his left hand resting gently on Jasur's shoulder, gestures softly with his open right hand and says softly in Uzbek: \"Sog'lik — tuman boylik. Hayot va sog'likni "
+  "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, first looks at Bobo, then slowly looks down at the energy-drink can in his hands, "
+  "puts it down on the carpet beside him and looks back up at Bobo, thoughtful; the can stays down and he never picks it up again. The two tea bowls on the table stay where they are."),
 ]
 DONE = set()
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"

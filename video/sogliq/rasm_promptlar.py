@@ -104,13 +104,13 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
  ("11", "11", "bjs", "Kunduz, mahalla hovlisi: Bobo to'pni oyog'ida olib boryapti, 2 nevara va Sardor atrofida; Jasur chetdan yugura boshlaydi.",
   scene("bjs", "sunny sky blue, royal blue and emerald green", "Wide shot, daytime in a sunny mahalla yard with a grapevine and a low wall. Bobo in his blue chapan and do'ppi dribbles a plain white football "
         "with quick light steps, grinning; around him two small laughing grandchildren (a boy about 7 and a girl about 5 in a simple atlas-pattern dress) and Sardor in his green track jacket ready to receive the ball; "
-        "Jasur (20, red hoodie) at the left edge just starting to run after them.")),
+        "Jasur (20, red hoodie, exactly the face from the Jasur reference: messy black hair, NO glasses, nothing on his face) at the left edge just starting to run after them, smiling. Nobody in the picture wears glasses.")),
  ("12", "12", "bj", "Kechqurun so'rida Bobo qo'lini Jasurning yelkasiga qo'ymoqchi, Jasur qo'lida energetik.",
   scene("bj", "warm evening amber, bright red and royal blue", f"Close two-shot in the warm evening light, {TAPCHAN}. Bobo turns toward Jasur and raises his hand toward Jasur's shoulder, "
         "his face warm and serious; Jasur sits beside him holding the energy-drink can on his knee, quiet, listening.")),
 ]
 if __name__ == "__main__":
-    DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "9b", "10"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
+    DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "9b", "10", "12"}  # tasdiqlangan sahna rasmlari (img/sNN.png); namunalar N1–N4 ham tasdiqlangan
     RF = {"b": "ref_bobo", "j": "ref_jasur", "s": "ref_sardor", "k": "ref_karta", "h": "ref_karta_halqa"}
     def refs(n, r):
         out = [(f"web/{RF[x]}.webp", f"{RF[x]}.png") for x in r]
