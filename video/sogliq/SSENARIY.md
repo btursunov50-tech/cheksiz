@@ -36,7 +36,8 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 | 3b | clips/s03b.mp4 | ⚠️ 1.5 s da yuz «arvoh» bo'lib ikkilanadi (olinmaydigan qismda). 2-urinish ham 0.5–5.5 s da gapiradi. Faqat 6.0–7.9 s olinadi (lab yopiq, hayron yuz), 1.8× gacha sekinlashadi (~3.4 s); qatorning qolgan qismi 3a ustida. |
 | 4 | clips/s04.mp4 | ✅ 2-urinish: yurak oxirigacha yorqin qizil, chip to'rtburchak. 3.75 s da kaftga qo'nadi. 0–7.5 s olinadi (7.75 s da karta shaffof bo'lib eriydi). 2.5–4.25 s da karta orqasida olov tillariga o'xshash nur. 10.6 s ovozga 1.4× sekin. |
 | 5 | clips/s05.mp4 | ✅ 0–5.0 s olinadi (5.0 s dan keyin burilganda yuzi yoshroq bolaga o'zgaradi, 6 s dan bo'sh ko'cha). 1.75→2.0 s da karta qo'lidan yo'qoladi (mayda). |
-| 6a | (qayta) | ❌ Tanga ko'payadi: 1.1 s da bitta tanga tushadi, lekin barmog'ida yana tanga qoladi, 2.3 s da yana tashlaydi, 3 s da yana qo'lida tanga. Tanga ko'rsatib qo'lini ko'taradi. 6.75 s dan chiroq qalpoqchasi yo'qoladi. Prompt kuchaytirildi. |
+| 6a | clips/s06a.mp4 | ⚠️ 2-urinishda ham Veo tangani ko'paytirdi (0.5, 1.5, 2.2 s da tushadi, barmog'ida 2.9 s gacha tanga). Montaj: 0–1.2 s (tangani ushlab turibdi) → faqat ko'za kesimi crop=300:300:170:780, 1.3–1.95 s, 2× sekin + «chink» (qo'l ko'rinmaydi) → 6.0–7.2 s chiroqni o'chiradi. 5.25 s dan yengida och chiziq paydo bo'ladi (mayda). |
+| 5b | — | Rasm tasdiqlandi (img/s05b.png, 2-urinish: yosh, to'liq yuz). Klip kutilmoqda. |
 | 6b | clips/s06b.mp4 | ✅ 0–6.6 s olinadi (6.75 s dan yerga suv sachraydi). |
 
 ## Ovoz (Manus, 2026-12-08): audio/ovoz.wav, 135.9 s, 48 kHz mono, 13 BIP = 14 qator
