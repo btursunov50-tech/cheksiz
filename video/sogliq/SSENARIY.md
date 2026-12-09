@@ -39,6 +39,9 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 | 6a | clips/s06a.mp4 | ⚠️ 2-urinishda ham Veo tangani ko'paytirdi (0.5, 1.5, 2.2 s da tushadi, barmog'ida 2.9 s gacha tanga). Montaj: 0–1.2 s (tangani ushlab turibdi) → faqat ko'za kesimi crop=300:300:170:780, 1.3–1.95 s, 2× sekin + «chink» (qo'l ko'rinmaydi) → 6.0–7.2 s chiroqni o'chiradi. 5.25 s dan yengida och chiziq paydo bo'ladi (mayda). |
 | 5b | — | Rasm tasdiqlandi (img/s05b.png, 2-urinish: yosh, to'liq yuz). Klip kutilmoqda. |
 | 6b | clips/s06b.mp4 | ✅ 0–6.6 s olinadi (6.75 s dan yerga suv sachraydi). |
+| 7 | clips/s07.mp4 | ✅ 0–3.0 s olinadi (Jasur chap qo'lda ko'rsatib kuladi, banka o'ngda). 3.25 s dan qo'lini tushirib Boboga buriladi, 4.75 s dan yuzi yoshroq bo'lib o'zgaradi — olinmaydi. Deraza o'chmadi (aksincha 3.25 s dan ko'proq yonadi) — mayda. Bobo bosh chayqamaydi, jilmayadi (og'zi biroz ochiq, gapirmaydi). |
+| 8 | clips/s08.mp4 | ✅ Time-lapse: kun→tun→kun, ko'za to'ladi. 0–6.5 s, 1.6× tezlashtiriladi (=4.1 s). Tangalar yuqoridan yog'adi, stolda bir nechta tanga sochilib qoladi (mayda, ertakka mos). 6.25 s dan ko'zadan toshadi — olinmaydi. |
+| 9a | clips/s09a.mp4 | ⚠️ 1.25–2.25 s da Veo karta atrofida kulrang shisha parchalarini uchirdi (so'ralmagan). 2.6–7.4 s olinadi (~4.8 s): rang o'chadi, yuqoridan pastga yoriq. 6 s dan kamera kartaga yaqinlashadi, 7.75 s da pastda barmoq paydo bo'ladi — 7.4 s da kesiladi. Halqalar kumush yurakka aylanadi. |
 
 ## Ovoz (Manus, 2026-12-08): audio/ovoz.wav, 135.9 s, 48 kHz mono, 13 BIP = 14 qator
 `python3 video/sogliq/audio/bol.py` → audio/q01..q14.wav (ichki pauzalar 0.45 s gacha qisqartirilgan). Cho'qqi 0 dB, 1826 namuna kesilgan (clipping) — yig'ishda −1 dBTP ga tushiriladi.
