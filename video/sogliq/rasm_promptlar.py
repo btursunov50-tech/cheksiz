@@ -79,6 +79,11 @@ SC = [  # (raqam, qator, namunalar, nima (uz), prompt matni)
  ("5", "5", "jh", "Kechki kioskda Jasur kartani terminalga yaqinlashtiryapti, peshtaxtada burger va 2 ta energetik.",
   scene("jh", "deep night navy, bright red and warm lamp gold", "Medium shot at night at a small street kiosk counter lit by warm lamps (no signs). Jasur, yawning with tired eyes, holds "
         f"{HR} just above a plain grey payment terminal; on the counter a wrapped burger and two plain unlabelled energy-drink cans; his phone glows in his other hand.")),
+ ("5b", "5", "j", "Kechasi karavotda Jasur yonboshlab telefonga tikilgan, yonida energetik, soat 3 ni ko'rsatadi.",
+  scene("j", "deep night navy, bright red and cold phone white-blue", "Medium shot at night in a dark small bedroom, lit only by the cold white-blue glow of a phone. Jasur (20, the same face as the reference, "
+        "messy black hair, no glasses) lies on his side on a bed under a dark blanket, wearing his bright red hoodie, holding the phone in front of his face with one hand, his thumb on the screen, "
+        "eyes red and heavy with dark circles, about to yawn. His other arm rests on the blanket. On the nightstand beside the bed, within his reach, stands one plain dark energy-drink can with no label. "
+        "On the wall above the nightstand a plain round clock with tick marks and no numbers, its hands pointing to three o'clock. The phone screen shows only a soft glow, nothing readable. Side view, camera at bed height.")),
  ("6a", "6", "s", "Sardorning xonasi, kecha: tangani ko'za ustida ushlab turibdi, stol chirog'i yoniq.",
   scene("s", "night blue, emerald green and warm gold", "Medium close shot at night in Sardor's tidy small room: on the windowsill a clear glass jar with only a few gold coins at the bottom; "
         "Sardor holds one plain gold coin (no symbols) between two fingers just above the jar's opening, calm smile; a small desk lamp beside him is on.")),
