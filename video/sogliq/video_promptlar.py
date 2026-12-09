@@ -31,7 +31,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
  ("5b", "5", "Sekin truck o'ngga, karavot bo'ylab",
   "Slow truck to the right along the bed, the camera moves sideways and stops at Jasur's face. Night, a dark small bedroom lit only by the cold white-blue light of the phone. "
   "Jasur lies on his side on the bed under a dark blanket, in his bright red hoodie, holding the phone in front of his face with one hand and scrolling with his thumb. "
-  "His eyes are red and heavy, with dark circles; he yawns widely once, blinks slowly, then without looking reaches with his free hand to the plain dark energy-drink can on the nightstand, "
+  "His eyes are red and heavy, with dark circles; he yawns widely once (if he is already yawning, he finishes that yawn and closes his mouth), blinks slowly, then without looking reaches with his free hand to the plain dark energy-drink can on the nightstand, "
   "takes one sip, puts the can back on the nightstand and keeps scrolling. On the wall above the nightstand a plain round clock with tick marks and no numbers; its hands stay at three o'clock and do not move. "
   "He does not speak; his mouth opens only for the yawn and the sip. The phone screen shows only a soft glow, nothing readable."),
  ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
@@ -65,7 +65,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, first looks at Bobo, then slowly looks down at the energy-drink can in his hands, "
   "puts it down on the carpet beside him and looks back up at Bobo, thoughtful; the can stays down and he never picks it up again. The two tea bowls on the table stay where they are."),
 ]
-DONE = {"1", "2", "3a", "3b", "5", "6b"}  # tayyor kliplar (clips/sNN.mp4)
+DONE = {"1", "2", "3a", "3b", "4", "5", "6b"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
 VID = {n: p for n, ln, c, p in S}
 if __name__ == "__main__":
