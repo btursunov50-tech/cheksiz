@@ -28,6 +28,12 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Slightly handheld camera at a small night street kiosk lit by warm lamps. Jasur, yawning, taps the green card with the concentric red-gold-green heart rings on the plain grey payment terminal, the terminal "
   "light blinks green, then he slips the card into his hoodie pocket, picks up the wrapped burger with that same hand and walks away to the left out of the frame, still yawning, his phone glowing in his other hand; the two cans stay on the counter. "
   "He does not speak. The terminal screen shows only a plain green light, no digits."),
+ ("5b", "5", "Sekin truck o'ngga, karavot bo'ylab",
+  "Slow truck to the right along the bed, the camera moves sideways and stops at Jasur's face. Night, a dark small bedroom lit only by the cold white-blue light of the phone. "
+  "Jasur lies on his side on the bed under a dark blanket, in his bright red hoodie, holding the phone in front of his face with one hand and scrolling with his thumb. "
+  "His eyes are red and heavy, with dark circles; he yawns widely once, blinks slowly, then without looking reaches with his free hand to the plain dark energy-drink can on the nightstand, "
+  "takes one sip, puts the can back on the nightstand and keeps scrolling. On the wall above the nightstand a plain round clock with tick marks and no numbers; its hands stay at three o'clock and do not move. "
+  "He does not speak; his mouth opens only for the yawn and the sip. The phone screen shows only a soft glow, nothing readable."),
  ("6a", "6", "Sekin push-in ko'zaga; tanga tushishi sekin",
   "Slow push-in toward the glass jar on the wooden desk in Sardor's room at night. Sardor holds exactly ONE gold coin between two fingers above the jar opening. He lets go once: that one coin falls in slow motion and lands on the few coins at the bottom "
   "with a soft clink, then normal speed; after that his fingers are empty and no other coin ever appears in his hand. He does not raise his hand or show the coin to the camera. Sardor smiles calmly, then reaches to the desk lamp and switches it off; the room turns soft night blue. He does not speak."),
@@ -63,6 +69,6 @@ DONE = {"1", "2", "3a", "3b", "5", "6b"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
 VID = {n: p for n, ln, c, p in S}
 if __name__ == "__main__":
-    cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=f"web/s{n.zfill(2) if n.isdigit() else n.zfill(3)}.webp",
+    cards = [dict(num=n, title=f"{n}-sahna — video, 9:16 (tik), 8 s", shot=(lambda w: w if os.path.exists(os.path.join(D, w)) else None)(f"web/s{n.zfill(2) if n.isdigit() else n.zfill(3)}.webp"),
                   whatlbl="Videoda", what=p, cam=c, prompt=prompt(p)) for n, ln, c, p in S if n not in DONE]
     page("Sog'liq kartasi sahnalari", "«Sog'liq kartasi» — <em>Veo promptlari</em>", "Har prompt «Make this video with Veo Lite» bilan boshlanadi.", cards, os.path.join(D, "sahnalar.html"))
