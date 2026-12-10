@@ -64,6 +64,22 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Slow push-in to a close two-shot on the tapchan in the warm evening light. Bobo keeps his left hand resting gently on Jasur's shoulder, gestures softly with his open right hand and says softly in Uzbek: \"Sog'lik — tuman boylik. Hayot va sog'likni "
   "senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. Jasur, mouth closed, first looks at Bobo, then slowly looks down at the energy-drink can in his hands, "
   "puts it down on the carpet beside him and looks back up at Bobo, thoughtful; the can stays down and he never picks it up again. The two tea bowls on the table stay where they are."),
+ ("6c", "6", "Statik makro, yaqin plan; tanga tushishi sekin (speed ramp)",
+  "Static macro close-up, the camera does not move. Sardor's fingers hold exactly ONE gold coin above the open glass jar. The fingers open once: that single coin falls straight down in slow motion, turning slightly, and lands on the few coins at the bottom of the jar with a soft clink and a tiny bounce, then normal speed. "
+  "Right after letting go, his hand moves up and out of the top of the frame and never comes back. No other coin appears anywhere: one coin falls, one coin lands, the coins at the bottom stay the same few plus this one. His other hand rests still on the desk. He does not speak."),
+ ("10b", "10", "Sekin push-in yuzga (hayrat)",
+  "Slow push-in toward Jasur's face. Jasur keeps holding the top of the long paper receipt in one hand; the receipt keeps hanging straight down to the floor and never falls, he never drops it. "
+  "His shock grows: eyes wide, eyebrows high, mouth open; then he slowly raises his free hand and slaps his own forehead, closes his eyes for a moment, cheeks tight, and shakes his head slightly while the hand stays on his forehead. "
+  "Nothing new appears in front of him: no table, no counter, no other objects. The receipt shows only faint grey lines, no readable text or numbers. He does not speak."),
+ ("11b", "11", "Sekin truck o'ngga (to'p ortidan), keyin to'xtaydi",
+  "Slow truck to the right following the ball, then the camera stops. Bobo, still moving to the right, kicks the football once with his right foot to the right; the ball rolls along the ground to Sardor (emerald-green track jacket) who comes in from the right edge and stops it under his sole; the ball stays still under his foot. "
+  "Bobo stops, turns his face toward the camera with a big proud grin, eyes crinkled, and says in Uzbek: \"Mana men, yetmishda ham nevaralarim bilan to'p tepaman!\" His lips and jaw move naturally with the words and his hand gestures toward the children. "
+  "The little girl in the blue dress keeps laughing and stops next to him. Jasur (20, red hoodie, no glasses) at the left slows down, stops and bends over with his hands on his knees, panting, mouth closed. "
+  "Every person keeps their own face and clothes; no person merges with another, no new people appear, there is only one ball and it moves only when kicked."),
+ ("12b", "12", "Sekin push-in, yaqin ikki kishi",
+  "Slow push-in to a closer two-shot. Bobo keeps his left hand resting gently on Jasur's shoulder for the whole clip, gestures softly with his open right hand and says softly in Uzbek: \"Hayot va sog'likni senga Yaratguvchi va ota-onang omonat qilib bergan.\" His lips move naturally, his face warm and serious. "
+  "Jasur, mouth closed, looks down at the can in his hands, then leans forward and puts it down on the table next to the tea bowls, lets go, and slowly looks up at Bobo, thoughtful; he never picks the can up again. "
+  "The can stays exactly as in the image: a plain matte dark-blue can with nothing printed on it, no letters, no logo, no label, on every side. The teapot and tea bowls stay where they are."),
 ]
 DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "5b", "9b", "10", "11", "12"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
