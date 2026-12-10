@@ -81,7 +81,7 @@ S = [  # (raqam, ovoz qatori, kamera (uz), Veo harakati)
   "Jasur, mouth closed, looks down at the can in his hands, then leans forward and puts it down on the table next to the tea bowls, lets go, and slowly looks up at Bobo, thoughtful; he never picks the can up again. "
   "The can stays exactly as in the image: a plain matte dark-blue can with nothing printed on it, no letters, no logo, no label, on every side. The teapot and tea bowls stay where they are."),
 ]
-DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "5b", "9b", "10", "11", "12", "6c", "10b"}  # tayyor kliplar (clips/sNN.mp4)
+DONE = {"1", "2", "3a", "3b", "4", "5", "6a", "6b", "7", "8", "9a", "5b", "9b", "10", "11", "12", "6c", "10b", "11b", "12b"}  # tayyor kliplar (clips/sNN.mp4)
 def prompt(p): return f"Make this video with Veo Lite. Vertical 9:16 video, 8 seconds, from the attached image (this image is the first frame). {p} {STYLE} {QUIET} No subtitles.\n{VEO_NEG}"
 VID = {n: p for n, ln, c, p in S}
 if __name__ == "__main__":
