@@ -65,3 +65,12 @@ Kartalar (egasi, 2026-12-08): ref_karta.png (oddiy yurak) — faqat 4-qator, «�
 | 12 | 8.0 s | 12 | ✅ |
 | 13 | 7.3 s | bot kartasi (kod) | ✅ |
 | 14 | 3.9 s | avatar | ✅ |
+
+## Qayta qilinadigan qismlar (2026-12-10, egasi: «kerakli joyini olib qol, qolganiga boshqa prompt ber»)
+Yaxshi qism qoladi; yangi klip shu qism tugagan kadrdan (img/sNNx.png) boshlanadi.
+| Yangi | Boshlanish kadri | Montaj |
+|---|---|---|
+| 6c | img/s06c.png (s06a.png dan tanga + ko'za yaqin kesimi) | 6a 0–1.2 → **6c** (bitta tanga sekin tushadi, «chink») → 6a 6.0–7.2 (chiroq o'chadi) → 6b. Past sifatli crop rejasi o'rniga. |
+| 10b | img/s10b.png (10-klip 3.9 s) | 10 0–3.9 (1.0×) → **10b** ~3.3 s (peshonaga uradi, chek qo'lida qoladi, stol yo'q) = 7.2 s. |
+| 11b | img/s11b.png (11-klip 3.0 s) | 11 0–3.0 → **11b** ~4 s (Bobo Sardorga oshiradi, gapiradi, Jasur hansiraydi) = 7.0 s; jump-cut yo'qoladi. |
+| 12b | img/s12b.png (12-klip 3.4 s) | 12 0–3.4 → **12b** ~4.6 s (bankani qo'yadi; bankada yozuv yo'q) = 8.0 s; xiralashtirish kerak bo'lmaydi. Agar Veo yana yozuv chizsa, eski xiralashtirish rejasi qoladi. |
