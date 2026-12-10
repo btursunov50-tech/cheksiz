@@ -4,6 +4,7 @@ python3 video/sogliq/build.py <work> [N] [--music fayl.mp3:boshlanish_s]
 N = nechta ovoz qatori (ko'rib chiqish uchun, masalan 5 ≈ 44 s). Kesimlar SSENARIY.md dagi rejaga mos."""
 import os, sys, re, subprocess, json
 import numpy as np
+from scipy import ndimage
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(D))
 W0 = os.path.abspath(sys.argv[1]); os.makedirs(W0, exist_ok=True)
@@ -51,10 +52,11 @@ def allah_clip(src, out):
     box = []
     for f in fr:
         r, g, b = f[..., 0].astype(int), f[..., 1].astype(int), f[..., 2].astype(int)
-        m = (r > 190) & (g < 120) & (b < 90); m[950:] = False
-        ys, xs = np.nonzero(m)
-        box.append((np.percentile(xs, 2), np.percentile(xs, 98), np.percentile(ys, 2), np.percentile(ys, 98)))
-    box = np.array(box); k = 5
+        m = ndimage.binary_opening((r > 200) & (g < 110) & (b < 100) & (r - g > 130), iterations=2)
+        lab, n = ndimage.label(m); sz = ndimage.sum(m, lab, range(1, n + 1))
+        ys, xs = np.nonzero(lab == np.argmax(sz) + 1)  # yurak = eng katta qizil dog'
+        box.append((xs.min(), xs.max(), ys.min(), ys.max()))
+    box = np.array(box, float); k = 2
     sm = np.array([box[max(0, i - k):i + k + 1].mean(0) for i in range(len(box))])
     font = ImageFont.truetype(os.path.join(D, "font", "amiri-arabic-700-normal.woff"), 200, layout_engine=ImageFont.Layout.RAQM)
     t0 = Image.new("L", (520, 420), 0); ImageDraw.Draw(t0).text((60, -40), "الله", font=font, fill=255, direction="rtl")
@@ -66,9 +68,9 @@ def allah_clip(src, out):
         a = min(1.0, max(0.0, (t - 1.0) / 0.6))
         im = Image.fromarray(f).convert("RGBA")
         if a > 0:
-            tw = int(hw * 0.46); th = int(t0.height * tw / t0.width)
+            tw = int(hw * 0.40); th = int(t0.height * tw / t0.width)
             m = t0.resize((tw, th), Image.LANCZOS)
-            cx, cy = (x0 + x1) / 2, y0 + (y1 - y0) * 0.44
+            cx, cy = (x0 + x1) / 2, y0 + (y1 - y0) * 0.45
             L = Image.new("L", (W, H), 0); L.paste(m, (int(cx - tw / 2), int(cy - th / 2)))
             glow = L.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(min(255, v * 1.6 * a)))
             gl = Image.new("RGBA", (W, H), (30, 140, 255, 0)); gl.putalpha(glow); im = Image.alpha_composite(im, gl)
