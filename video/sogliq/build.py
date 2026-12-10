@@ -132,7 +132,8 @@ for ln in range(1, min(N, 13) + 1):
         if ln in CLINK and j == CLINK[ln]: clinks.append(t + tt + 1.0 * s)
         flt = (f"trim={a}:{b},setpts={s:.4f}*(PTS-STARTPTS)," + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1," if s > 1.04 else "fps=30,") +
                f"tpad=stop_mode=clone:stop_duration=0.3,trim=0:{pd:.3f},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,setsar=1,format=yuv420p")
-        run(["ffmpeg", "-v", "error", "-y", "-i", src(c), "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "17", "-preset", "fast", po])
+        if not (os.path.exists(po) and abs(dur(po) - pd) < 0.1):  # tayyor bo'lak qayta ishlanmaydi
+            run(["ffmpeg", "-v", "error", "-y", "-i", src(c), "-vf", flt, "-an", "-r", "30", "-c:v", "libx264", "-crf", "17", "-preset", "fast", po])
         parts.append(po); tt += pd
         print(ln, c, f"{a}-{b}", f"{s:.2f}x", round(pd, 2), flush=True)
     open(f"{W0}/l{ln}.txt", "w").write("".join(f"file '{x}'\n" for x in parts))
