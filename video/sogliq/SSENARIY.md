@@ -74,3 +74,8 @@ Yaxshi qism qoladi; yangi klip shu qism tugagan kadrdan (img/sNNx.png) boshlanad
 | 10b | img/s10b.png (10-klip 3.9 s) | 10 0–3.9 (1.0×) → **10b** ~3.3 s (peshonaga uradi, chek qo'lida qoladi, stol yo'q) = 7.2 s. |
 | 11b | img/s11b.png (11-klip 3.0 s) | 11 0–3.0 → **11b** ~4 s (Bobo Sardorga oshiradi, gapiradi, Jasur hansiraydi) = 7.0 s; jump-cut yo'qoladi. |
 | 12b | img/s12b.png (12-klip 3.4 s) | 12 0–3.4 → **12b** ~4.6 s (bankani qo'yadi; bankada yozuv yo'q) = 8.0 s; xiralashtirish kerak bo'lmaydi. Agar Veo yana yozuv chizsa, eski xiralashtirish rejasi qoladi. |
+
+| Klip | Natija (2026-12-10) |
+|---|---|
+| 6c | ✅ clips/s06c.mp4: 0–1.05 s olinadi — bitta tanga sekin tushadi, 1.0 s da yerga tegadi. 1.0 s dan qo'l yana tanga bilan qaytadi (1.75, 3.25, 4.0, 5.75 s da yana tangalar tushadi — Veo tangani yana ko'paytirdi) — olinmaydi. 0–1.05 s ni 1.8× sekin (~1.9 s) + «chink». Montaj: 6a 0–1.2 → 6c → 6a 6.0–7.2 → 6b 0–4.9 (6-qator 9.2 s). |
+| 10b | ✅ clips/s10b.mp4: 3.5–6.8 s olinadi (yaqin kadr, hayratdan peshonaga uradi, chek qo'lda). 1.25–2.0 s da chek qisqarib qoladi (Veo) — olinmaydi. Chekdagi raqamlar ma'nosiz va mayda, o'qilmaydi. Montaj: 10 0–3.9 → 10b 3.5–6.8 = 7.2 s. |
