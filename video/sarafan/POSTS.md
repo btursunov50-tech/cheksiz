@@ -1,12 +1,12 @@
-# «Sarafan radio» — post matnlari
+# «Mish-mish» (ish nomi: «Sarafan radio») — post matnlari
 
-Fayllar (`video/final/sarafan/`): `1-telegram-sarafan-uz.mp4` (Telegram), `2-youtube-linkedin-sarafan-en.mp4` (YouTube + LinkedIn), `3-instagram-facebook-sarafan-ru.mp4` (Instagram; Facebook'ga Instagram'dan ulashiladi), `sarafan-uz.srt`, `sarafan-ru.srt`, `sarafan-en.srt`.
+Fayllar (`video/final/mish-mish/`): `1-telegram-mish-mish-uz.mp4` (Telegram), `2-youtube-linkedin-mish-mish-en.mp4` (YouTube + LinkedIn), `3-instagram-facebook-mish-mish-ru.mp4` (Instagram; Facebook'ga Instagram'dan ulashiladi), `mish-mish-uz.srt`, `mish-mish-ru.srt`, `mish-mish-en.srt`.
 Ovoz hamma versiyada o'zbekcha (hikoyachi, Usta ovozi), yozuvlar tarjima. 9:16, 2:02.
 Musiqa: «Nocturnal Tension» (egasi, Suno, bepul tarif) → «Music: made with Suno», monetizatsiya yo'q. Rasmlar ChatGPT, kliplar Veo, doska va kartalar kodda. Begona kadr yo'q.
 YouTube sarlavhasi hook bahosi: 87.0 (STRONG), `hookscore.py`. Bot: shubhali xabarni 3 savol bilan tekshirishni o'rgatadi (`bot/knowledge.js`, Rumours and fake news).
 Fakt: Solomon Asch, 1951 (Asch 1956, Psychological Monographs 70(9)): tanqidiy sinovlarda javoblarning ~32% ko'pchilikka ergashgan. Oyatlar ma'nosi: Hujurot 12, Hujurot 6, Isro 36.
 
-## Telegram (uz) — 1-telegram-sarafan-uz.mp4
+## Telegram (uz) — 1-telegram-mish-mish-uz.mp4
 ```
 To'xtang! Bu xabarni ulashishdan oldin shuni ko'ring ✋
 
@@ -30,7 +30,7 @@ Siz-chi? Oxirgi marta qaysi gapga ishonib, keyin yolg'on chiqdi? Izohga yozing �
 Video sun'iy intellekt yordamida yaratilgan. Qahramonlar o'ylab topilgan, haqiqiy shaxslarga o'xshashlik tasodifiy.
 ```
 
-## YouTube (en) — 2-youtube-linkedin-sarafan-en.mp4 + sarafan-uz.srt, sarafan-ru.srt
+## YouTube (en) — 2-youtube-linkedin-mish-mish-en.mp4 + mish-mish-uz.srt, mish-mish-ru.srt
 Title:
 ```
 Stop. Before you forward that message, watch this. #shorts
@@ -59,9 +59,9 @@ Made with AI. The characters are fictional; any resemblance to real people is co
 
 #shorts #rumours #fakenews #psychology #uzbekistan #ai
 ```
-YouTube Studio: «Altered or synthetic content» = **Yes**; monetizatsiya yo'q; Subtitles → Upload file → `sarafan-uz.srt` (Uzbek), `sarafan-ru.srt` (Russian).
+YouTube Studio: «Altered or synthetic content» = **Yes**; monetizatsiya yo'q; Subtitles → Upload file → `mish-mish-uz.srt` (Uzbek), `mish-mish-ru.srt` (Russian).
 
-## Instagram (ru) — 3-instagram-facebook-sarafan-ru.mp4
+## Instagram (ru) — 3-instagram-facebook-mish-mish-ru.mp4
 ```
 Стоп! Прежде чем переслать это сообщение, посмотрите вот это ✋
 
@@ -88,7 +88,7 @@ YouTube Studio: «Altered or synthetic content» = **Yes**; monetizatsiya yo'q; 
 ```
 Instagram: «Оригинал», joy Ташкент, «Метка ИИ» yoqiladi; «Facebook'ga ham ulashish» yoqiladi.
 
-## LinkedIn (en) — 2-youtube-linkedin-sarafan-en.mp4
+## LinkedIn (en) — 2-youtube-linkedin-mish-mish-en.mp4
 ```
 One rumour emptied a butcher shop. The meat was clean.
 
