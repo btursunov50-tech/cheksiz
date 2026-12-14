@@ -35,10 +35,45 @@ for k,(y0,y1) in enumerate(S):
 rows.append(("cat","Turniketlar"))
 rows.append(("SAMVISION","Turniket tripod, Face ID bilan (2 ta Face ID)","—",crop('240.png',(192,237,615,449),'tur1')))
 rows.append(("SAMVISION","Turniket tripod (po'lat)","—",crop('240.png',(192,453,615,665),'tur2')))
-rows.append(("cat","Konditsionerlar"))
-for n,m,k in [("Konditsioner Marvarid","09 · 12 · 18","marvarid"),("Konditsioner Iceberg Inverter","09 · 12 · 18 · 24 · 30","iceberg"),
-            ("Konditsioner Everest Inverter","09 · 12 · 18 · 24 · 48 · 60 · 90","everest"),("Konditsioner Shahrisabz Inverter","09 · 12 · 18 · 24 · 60","shahrisabz")]:
-    rows.append(("ARTEL",n,m,O+f'img/ac_{k}.png'))
+rows.append(("cat","Konditsionerlar — devorga o'rnatiladigan"))
+AC=[("ARTEL","Konditsioner Marvarid (oddiy va inverter)","09 · 12 · 18","marvarid"),
+ ("ARTEL","Konditsioner Iceberg Inverter","09 · 12 · 18 · 24","iceberg"),
+ ("ARTEL","Konditsioner Everest Inverter","09 · 12 · 18 · 24","everest"),
+ ("ARTEL","Konditsioner Shahrisabz Inverter (Full DC, Plus)","09 · 12 · 18 · 24","shahrisabz"),
+ ("ARTEL","Konditsioner Baraka (oq, oltin rang)","12",None),
+ ("SHIVAKI","Konditsioner Sendo Inverter","09 · 12 · 18 · 24","sendo"),
+ ("SHIVAKI","Konditsioner Sensei Inverter","09 · 12 · 18 · 24","sensei"),
+ ("SHIVAKI","Konditsioner Elegant (oddiy va inverter)","09 · 12 · 18","elegant"),
+ ("SHIVAKI","Konditsioner Emura Inverter","12","emura"),
+ ("SHIVAKI","Konditsioner Breeze (oq, qora)","09 · 12 inverter",None),
+ ("SHIVAKI","Konditsioner Sakura Inverter (oq, kulrang)","12",None),
+ ("SHIVAKI / ARCTIC","Konditsioner Crystal Inverter","09 · 12 · 18 · 24",None),
+ ("AVALON","Konditsioner Brugge Inverter (oq, kulrang)","09 · 12",None),
+ ("AVALON","Konditsioner Brussel Inverter","09 · 12 · 18 · 24",None),
+ ("AVALON","Konditsioner Expert Inverter (oq, oltin)","12",None),
+ ("AVALON","Konditsioner Inverter R32 (oq, qora)","18 · 24",None),
+ ("PREMIER","Konditsioner Forever Inverter (PRMFR)","09 · 12 · 18 · 24",None),
+ ("PREMIER","Konditsioner Crown Inverter (PRMCR)","12 · 18",None),
+ ("PREMIER","Konditsioner Everest (PRMEV)","12 · 18",None),
+ ("PREMIER","Konditsioner Chimyon (PRMCN)","09 · 12 · 18 · 24",None),
+ ("PREMIER","Konditsioner PRMZN","09 · 12 · 18 · 24",None),
+ ("PREMIER","Konditsioner Inverter (ARSPH, LVSPH, GE, SM, SR, XV)","12 · 18",None),
+ ("SAMSUNG","Konditsioner Inverter (AR09TXHQ, AR12DXHQ)","09 · 12",None),
+ ("FERRE","Konditsioner FDC Inverter / FDG","12 · 18",None)]
+for b_,n_,m_,k_ in AC: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
+rows.append(("cat","Konditsionerlar — kolonna (polga qo'yiladigan)"))
+COL=[("ARTEL","Kolonna konditsioner Everest (inverter va oddiy)","24 · 48 · 60 · 90","col_everest"),
+ ("ARTEL","Kolonna konditsioner Iceberg Inverter","24 · 30","col_iceberg"),
+ ("ARTEL","Kolonna konditsioner Sherdor","24 · 30","col_sherdor"),
+ ("ARTEL","Kolonna konditsioner Registon","48 · 60","col_registon"),
+ ("ARTEL","Kolonna konditsioner Shahrisabz / Shahrisabz Plus Inverter","24 · 60",None),
+ ("ARTEL","Konditsioner Jayhun","100",None),
+ ("SHIVAKI","Kolonna konditsioner Sendo Inverter","24 · 90",None),
+ ("SHIVAKI","Kolonna konditsioner Sensei (inverter va oddiy)","24 · 30 · 48 · 60",None),
+ ("SHIVAKI","Kolonna konditsioner Sakura Inverter","24",None),
+ ("AVALON","Kolonna konditsioner Inverter","24",None),
+ ("PREMIER","Kolonna konditsioner Floor Stand (PRMFS)","24 · 60",None)]
+for b_,n_,m_,k_ in COL: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
 rows.append(("cat","Oshxona texnikasi"))
 for b,n,m,i in [("FERRE","Gaz plita","LP-21 B-ECO · LP-22 W-ECO · LP-21 BR · LP-22 W","ferre/ferre_010.jpg"),
  ("FERRE","Gaz panel (varochnaya)","640 Br · 640 C · 631 W","ferre/ferre_035.jpg"),
