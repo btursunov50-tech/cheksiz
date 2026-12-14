@@ -68,9 +68,9 @@ COL=[("ARTEL","Kolonna konditsioner Everest (inverter va oddiy)","24 · 48 · 60
  ("ARTEL","Kolonna konditsioner Registon","48 · 60","col_registon"),
  ("ARTEL","Kolonna konditsioner Shahrisabz / Shahrisabz Plus Inverter","24 · 60","col_shahrisabz"),
  ("ARTEL","Konditsioner Jayhun","100","col_jayhun"),
- ("SHIVAKI","Kolonna konditsioner Sendo Inverter","24 · 90",None),
- ("SHIVAKI","Kolonna konditsioner Sensei (inverter va oddiy)","24 · 30 · 48 · 60",None),
- ("SHIVAKI","Kolonna konditsioner Sakura Inverter","24",None),
+ ("SHIVAKI","Kolonna konditsioner Sendo Inverter","24 · 90","col_shivaki"),
+ ("SHIVAKI","Kolonna konditsioner Sensei (inverter va oddiy)","24 · 30 · 48 · 60","col_shivaki"),
+ ("SHIVAKI","Kolonna konditsioner Sakura Inverter","24","col_shivaki"),
  ("AVALON","Kolonna konditsioner Inverter","24","col_avalon"),
  ("PREMIER","Kolonna konditsioner Floor Stand (PRMFS)","24 · 60","col_premier")]
 for b_,n_,m_,k_ in COL: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
