@@ -23,14 +23,14 @@ S=[(140,270),(272,443),(445,626),(628,786),(788,963),(965,1136),(1138,1322),(132
 cam=[("SV-BL4G1-AI","IP kamera, silindr (tashqi)"),("SV-BL5G1-AI","IP kamera, silindr, chiroqli (tashqi)"),
  ("SV-PT4GI-AI","PTZ aylanuvchi kamera, kronshteynli"),("SV-PT2GI-AI","IP kamera, silindr (tashqi)"),
  ("AI PTZ Speed Dome","PTZ Speed Dome aylanuvchi kamera"),("PTZ gumbaz","PTZ gumbaz (kupol) kamera"),
- ("SV-BL8G1-AI","IP kamera, uzun silindr (tashqi)"),("SV-BL8-1G1-AI","IP kamera, silindr (qutisi bilan)"),
+ ("SV-BL8G1-AI","IP kamera, uzun silindr (tashqi)"),("SV-BL8-1G1-AI","IP kamera, silindr (tashqi)"),
  ("Shift kamera 4 MP","Shiftga o'rnatiladigan kamera, 4 MP"),("Shift kamera 5 MP","Shiftga o'rnatiladigan kamera, 5 MP"),
  ("SV-BL4G1-AI (?)","IP kamera, silindr, katta (tashqi)")]
 rows=[]
 rows.append(("cat","Kuzatuv kameralari (IP)"))
 for k,(y0,y1) in enumerate(S):
     m,n=cam[k]
-    p=own(D+'243.png','cam2') if k==1 else own(D+'242.webp','cam9') if k==8 else crop('239.webp',(172,y0,544,y1),f'cam{k+1}')
+    p=own(D+'243.png','cam2') if k==1 else own(D+'265.png','cam8') if k==7 else own(D+'242.webp','cam9') if k==8 else crop('239.webp',(172,y0,544,y1),f'cam{k+1}')
     rows.append(("SAMVISION",n,m,p))
 rows.append(("cat","Turniketlar"))
 rows.append(("SAMVISION","Turniket tripod, Face ID bilan (2 ta Face ID)","—",crop('240.png',(192,237,615,449),'tur1')))
