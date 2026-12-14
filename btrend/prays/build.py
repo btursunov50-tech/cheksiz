@@ -48,7 +48,7 @@ AC=[("ARTEL","Konditsioner Marvarid (oddiy va inverter)","09 · 12 · 18","marva
  ("SHIVAKI","Konditsioner Breeze (oq, qora)","09 · 12 inverter",None),
  ("SHIVAKI","Konditsioner Sakura Inverter (oq, kulrang)","12",None),
  ("SHIVAKI / ARCTIC","Konditsioner Crystal Inverter","09 · 12 · 18 · 24",None),
- ("AVALON","Konditsioner Brugge Inverter (oq, kulrang)","09 · 12",None),
+ ("AVALON","Konditsioner Brugge Inverter (oq, kulrang)","09 · 12","samsung"),
  ("AVALON","Konditsioner Brussel Inverter","09 · 12 · 18 · 24",None),
  ("AVALON","Konditsioner Expert Inverter (oq, oltin)","12",None),
  ("AVALON","Konditsioner Inverter R32 (oq, qora)","18 · 24",None),
@@ -58,7 +58,7 @@ AC=[("ARTEL","Konditsioner Marvarid (oddiy va inverter)","09 · 12 · 18","marva
  ("PREMIER","Konditsioner Chimyon (PRMCN)","09 · 12 · 18 · 24",None),
  ("PREMIER","Konditsioner PRMZN","09 · 12 · 18 · 24",None),
  ("PREMIER","Konditsioner Inverter (ARSPH, LVSPH, GE, SM, SR, XV)","12 · 18",None),
- ("SAMSUNG","Konditsioner Inverter (AR09TXHQ, AR12DXHQ)","09 · 12",None),
+ ("SAMSUNG","Konditsioner Inverter (AR09TXHQ, AR12DXHQ)","09 · 12","samsung"),
  ("FERRE","Konditsioner FDC Inverter / FDG","12 · 18",None)]
 for b_,n_,m_,k_ in AC: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
 rows.append(("cat","Konditsionerlar — kolonna (polga qo'yiladigan)"))
