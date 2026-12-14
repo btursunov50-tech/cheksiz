@@ -40,15 +40,15 @@ AC=[("ARTEL","Konditsioner Marvarid (oddiy va inverter)","09 · 12 · 18","marva
  ("ARTEL","Konditsioner Iceberg Inverter","09 · 12 · 18 · 24","iceberg"),
  ("ARTEL","Konditsioner Everest Inverter","09 · 12 · 18 · 24","everest"),
  ("ARTEL","Konditsioner Shahrisabz Inverter (Full DC, Plus)","09 · 12 · 18 · 24","shahrisabz"),
- ("ARTEL","Konditsioner Baraka (oq, oltin rang)","12",None),
+ ("ARTEL","Konditsioner Baraka (oq, oltin rang)","12","baraka"),
  ("SHIVAKI","Konditsioner Sendo Inverter","09 · 12 · 18 · 24","sendo"),
  ("SHIVAKI","Konditsioner Sensei Inverter","09 · 12 · 18 · 24","sensei"),
  ("SHIVAKI","Konditsioner Elegant (oddiy va inverter)","09 · 12 · 18","elegant"),
  ("SHIVAKI","Konditsioner Emura Inverter","12","emura"),
- ("SHIVAKI","Konditsioner Breeze (oq, qora)","09 · 12 inverter",None),
- ("SHIVAKI","Konditsioner Sakura Inverter (oq, kulrang)","12",None),
- ("SHIVAKI / ARCTIC","Konditsioner Crystal Inverter","09 · 12 · 18 · 24",None),
- ("AVALON","Konditsioner Brugge Inverter (oq, kulrang)","09 · 12","samsung"),
+ ("SHIVAKI","Konditsioner Breeze (oq, qora)","09 · 12 inverter","breeze"),
+ ("SHIVAKI","Konditsioner Sakura Inverter (oq, kulrang)","12","sakura"),
+ ("SHIVAKI / ARCTIC","Konditsioner Crystal Inverter","09 · 12 · 18 · 24","elegant"),
+ ("AVALON","Konditsioner Brugge Inverter (oq, kulrang)","09 · 12",None),
  ("AVALON","Konditsioner Brussel Inverter","09 · 12 · 18 · 24",None),
  ("AVALON","Konditsioner Expert Inverter (oq, oltin)","12",None),
  ("AVALON","Konditsioner Inverter R32 (oq, qora)","18 · 24",None),
@@ -59,7 +59,7 @@ AC=[("ARTEL","Konditsioner Marvarid (oddiy va inverter)","09 · 12 · 18","marva
  ("PREMIER","Konditsioner PRMZN","09 · 12 · 18 · 24",None),
  ("PREMIER","Konditsioner Inverter (ARSPH, LVSPH, GE, SM, SR, XV)","12 · 18",None),
  ("SAMSUNG","Konditsioner Inverter (AR09TXHQ, AR12DXHQ)","09 · 12","samsung"),
- ("FERRE","Konditsioner FDC Inverter / FDG","12 · 18",None)]
+ ("FERRE","Konditsioner FDC Inverter / FDG","12 · 18","ferre")]
 for b_,n_,m_,k_ in AC: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
 rows.append(("cat","Konditsionerlar — kolonna (polga qo'yiladigan)"))
 COL=[("ARTEL","Kolonna konditsioner Everest (inverter va oddiy)","24 · 48 · 60 · 90","col_everest"),
