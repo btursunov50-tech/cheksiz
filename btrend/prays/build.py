@@ -97,6 +97,24 @@ rows.append(("ASL NAFIS","Unitaz (chinni, bachokli)","Kompakt",O+'img/unitaz.png
 rows.append(("ASL NAFIS","Chashagen (tovoqli unitaz, polga o'rnatiladigan)","Chashagen",O+'img/chashagen.png'))
 rows.append(("cat","Kompyuter texnikasi"))
 rows.append(("—","Monoblok (kompyuter, monitor ichida)","Katalog № O8354179",O+'img/monoblok.png'))
+rows.append(("cat","Printerlar va MFU"))
+for m_,n_,f_ in [("i-SENSYS MF275dw","Lazerli MFU (printer, skaner, nusxa, faks), Wi-Fi, ikki tomonlama","pr_mf275dw"),
+ ("i-SENSYS MF275dw II","Lazerli MFU (printer, skaner, nusxa, faks), Wi-Fi, Ethernet","pr_mf275dw2"),
+ ("imageCLASS LBP6030","Lazerli printer, oq-qora","pr_lbp6030")]: rows.append(("CANON",n_,m_,O+f'img/{f_}.png'))
+rows.append(("cat","Maishiy kimyo va gigiyena vositalari"))
+for b_,n_,m_,f_ in [("AXMA","Idish yuvish vositasi ANTIжир","5 kg · 1 kg · 500 g","ch_antijir"),
+ ("AXMA","Idish yuvish vositasi Premium","5 kg · 1 kg · 520 g","ch_premium"),
+ ("AXMA","Idish yuvish mashinasi uchun kukun","900 g","ch_mashina"),
+ ("AXMA","Oyna yuvish vositasi Profline Glass Cleaner","5 l · 500 ml","ch_oyna"),
+ ("AXMA","Pol yuvish vositasi","5 kg · 1,5 kg","ch_pol"),
+ ("AXMA","Unitaz tozalash vositasi Maxiclean","5 kg · 1 kg","ch_unitaz"),
+ ("AXMA","Vanna va hojatxona uchun «Ekspert»","5 kg · 1 kg · 750 g","ch_vanna"),
+ ("AXMA","Oshxona uchun «Ekspert» Antijir","5 kg · 1 kg","ch_oshxona"),
+ ("AXMA","Kanalizatsiya quvurlarini tozalash vositasi","6 kg · 1,2 kg · 250 g","ch_quvur"),
+ ("AXMA","Universal tozalash kukuni","1 kg · 500 g","ch_universal"),
+ ("AXMA","Suyuq sovun","5 kg · 1 kg · 320 g","ch_sovun"),
+ ("NATURAL BEAUTY","Suyuq krem-sovun","5 kg · 1 kg · 300 g","ch_kremsovun"),
+ ("NATURAL BEAUTY","Antiseptik suyuqlik","5 l · 1 l · 300 ml · 100 ml","ch_antiseptik")]: rows.append((b_,n_,m_,O+f'img/{f_}.png'))
 rows.append(("cat","Kanselyariya va ofis tovarlari — eng ko'p talab qilinadigan 30 tur"))
 for b_,n_,m_,f_ in json.load(open(O+'deskform.json')): rows.append((b_.upper(),n_,m_,O+'img/'+f_))
 wb=Workbook(); ws=wb.active; ws.title="Prays"
