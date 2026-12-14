@@ -91,6 +91,8 @@ for b,n,m,i in [("MAK PLAST","Bolalar vannasi","Universal · Chiko · Yangi · D
  ("ASL NAFIS","Kosa «Serviz» (chinni)","500 ml","aslnafis/an001.jpg"),("ASL NAFIS","Piyola «Serviz» (chinni)","200 ml","aslnafis/an002.jpg"),
  ("ASL NAFIS","Likopcha «Serviz» (chinni)","150 mm · 175 mm","aslnafis/an003.jpg")]:
     rows.append((b,n,m,R+'img/'+i))
+rows.append(("cat","Kompyuter texnikasi"))
+rows.append(("—","Monoblok (kompyuter, monitor ichida)","Katalog № O8354179",O+'img/monoblok.png'))
 rows.append(("cat","Kanselyariya va ofis tovarlari — eng ko'p talab qilinadigan 30 tur"))
 for b_,n_,m_,f_ in json.load(open(O+'deskform.json')): rows.append((b_.upper(),n_,m_,O+'img/'+f_))
 wb=Workbook(); ws=wb.active; ws.title="Prays"
