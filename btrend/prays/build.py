@@ -27,6 +27,8 @@ cam=[("SV-BL4G1-AI","IP kamera, silindr (tashqi)"),("SV-BL5G1-AI","IP kamera, si
  ("Shift kamera 4 MP","Shiftga o'rnatiladigan kamera, 4 MP"),("Shift kamera 5 MP","Shiftga o'rnatiladigan kamera, 5 MP"),
  ("SV-BL4G1-AI (?)","IP kamera, silindr, katta (tashqi)")]
 rows=[]
+rows.append(("cat","Interaktiv panellar"))
+rows.append(("PAPIRUS","65 dyuymli interaktiv sensorli panel, Android, 8 GB / 128 GB, aravachali","LT65",O+'img/panel65.png'))
 rows.append(("cat","Kuzatuv kameralari (IP)"))
 for k,(y0,y1) in enumerate(S):
     m,n=cam[k]
@@ -101,6 +103,10 @@ rows.append(("cat","Printerlar va MFU"))
 for m_,n_,f_ in [("i-SENSYS MF275dw","Lazerli MFU (printer, skaner, nusxa, faks), Wi-Fi, ikki tomonlama","pr_mf275dw"),
  ("i-SENSYS MF275dw II","Lazerli MFU (printer, skaner, nusxa, faks), Wi-Fi, Ethernet","pr_mf275dw2"),
  ("imageCLASS LBP6030","Lazerli printer, oq-qora","pr_lbp6030")]: rows.append(("CANON",n_,m_,O+f'img/{f_}.png'))
+rows.append(("cat","Yong'in xavfsizligi"))
+rows.append(("—","Kukunli o't o'chirgich","OP-5 (5 kg)",O+'img/ognetush.png'))
+rows.append(("cat","Kanselyariya va ofis tovarlari — eng ko'p talab qilinadigan 30 tur"))
+for b_,n_,m_,f_ in json.load(open(O+'deskform.json')): rows.append((b_.upper(),n_,m_,O+'img/'+f_))
 rows.append(("cat","Maishiy kimyo va gigiyena vositalari"))
 for b_,n_,m_,f_ in [("AXMA","Idish yuvish vositasi ANTIжир","5 kg · 1 kg · 500 g","ch_antijir"),
  ("AXMA","Idish yuvish vositasi Premium","5 kg · 1 kg · 520 g","ch_premium"),
@@ -115,8 +121,31 @@ for b_,n_,m_,f_ in [("AXMA","Idish yuvish vositasi ANTIжир","5 kg · 1 kg · 
  ("AXMA","Suyuq sovun","5 kg · 1 kg · 320 g","ch_sovun"),
  ("NATURAL BEAUTY","Suyuq krem-sovun","5 kg · 1 kg · 300 g","ch_kremsovun"),
  ("NATURAL BEAUTY","Antiseptik suyuqlik","5 l · 1 l · 300 ml · 100 ml","ch_antiseptik")]: rows.append((b_,n_,m_,O+f'img/{f_}.png'))
-rows.append(("cat","Kanselyariya va ofis tovarlari — eng ko'p talab qilinadigan 30 tur"))
-for b_,n_,m_,f_ in json.load(open(O+'deskform.json')): rows.append((b_.upper(),n_,m_,O+'img/'+f_))
+rows.append(("cat","Kir yuvish vositalari"))
+for n_,m_,f_ in [("Kir yuvish kukuni Standart","5 kg · 2 kg","kir_standart"),("Kir yuvish kukuni Color (rangli kiyim uchun)","5 kg · 2 kg","kir_color"),
+ ("Kir yuvish geli (rangli kiyim uchun)","5 kg · 4 kg · 2 kg","kir_gel"),("Kir yumshatgich (konditsioner)","5 l · 1,5 l","kir_konditsioner"),
+ ("Dog' ketkazuvchi OXI MAGIC","1 kg · 500 g","kir_oxi"),("Xlorli oqartiruvchi «Belizna»","5 kg · 1 kg","kir_belizna")]: rows.append(("AXMA",n_,m_,O+f'img/{f_}.png'))
+rows.append(("cat","Avtokimyo"))
+for n_,m_,f_ in [("Oyna yuvish suyuqligi, qishki (-20 °C)","5 l · 1 l","avto_oyna"),("Avtoshampun (qo'lda yuvish)","5 kg · 1 kg","avto_shampun"),
+ ("Antifriz G12 (-40 °C)","5 kg · 1 kg","avto_antifriz")]: rows.append(("AXMA",n_,m_,O+f'img/{f_}.png'))
+rows.append(("cat","Professional tozalash vositalari (klining)"))
+for n_,m_,f_ in [("Zang va ohak qoldig'ini ketkazuvchi universal vosita","VIRlan PRO A2 · 5,2 l","vr_a2"),
+ ("Ta'mirdan keyingi tozalagich (sement, ohak izlari)","VIRlan PRO A7 · 5,2 l","vr_a7"),
+ ("Faol xlorli tozalash va dezinfeksiya vositasi","VIRlan PRO H1 · 5,2 l","vr_h1"),
+ ("Quvur tiqilmasini ochuvchi vosita","VIRlan PRO H3 · 5,2 l","vr_h3"),
+ ("Oyna, plastik va ko'zgu yuvish vositasi","VIRlan PRO S1 · 5,2 l","vr_s1"),
+ ("Skotch, graffiti va saqich izlarini ketkazuvchi","VIRlan PRO S6 · 5,2 l · 500 ml","vr_s6"),
+ ("Neytral, kam ko'pikli pol yuvish vositasi","VIRlan PRO N4 · 5,2 l","vr_n4"),
+ ("Kuchli ishqoriy yuvish vositasi (moy, qurum)","VIRlan PRO F1 · 5,2 l","vr_f1"),
+ ("Universal ishqoriy, ko'p ko'pikli yuvish vositasi","VIRlan PRO F2 · 5,2 l","vr_f2"),
+ ("Pol uchun ishqoriy yuvish vositasi","VIRlan PRO F3 · 5,2 l","vr_f3"),
+ ("Yog', kuyindi va qurumni ketkazuvchi (oshxona)","VIRlan PRO F4 · 5,2 l","vr_f4"),
+ ("Moy-yog' dog'larini ketkazuvchi (beton, asfalt)","VIRlan PRO F5 · 5,2 l","vr_f5"),
+ ("Gilam va yumshoq mebel yuvish vositasi","VIRlan PRO F10 · 5,2 l","vr_f10"),
+ ("Antibakterial suyuq sovun (4 xil hid)","VIRida 0+ · 5,2 l","vr_virida"),
+ ("Suyuq sovun «Tropik yomg'ir»","VIRio · 5,2 l · 3,78 l","vr_virio"),
+ ("Idish yuvish vositasi («Yashil choy», gialuron kislotali)","VIRma · 5,2 l · 3,78 l","vr_virma"),
+ ("Mehmonxona to'plami: dush geli, shampun, konditsioner, sovun","VIRika · 10 ml · 13 g","vr_virika")]: rows.append(("VIRIDI GROUP",n_,m_,O+f'img/{f_}.png'))
 wb=Workbook(); ws=wb.active; ws.title="Prays"
 W={'A':5,'B':22,'C':16,'D':40,'E':34}
 for c,w in W.items(): ws.column_dimensions[c].width=w
