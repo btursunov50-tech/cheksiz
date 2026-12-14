@@ -83,6 +83,8 @@ for b,n,m,i in [("FERRE","Gaz plita","LP-21 B-ECO · LP-22 W-ECO · LP-21 BR · 
  ("FERRE","Mini pech (elektr duxovka)","MO 3700 · MO 4800","ferre/ferre_050.jpg"),
  ("FERRE","Changyutgich","DVC 18 C · DVC 21 C · DVC 25 C","ferre/ferre_055.jpg")]:
     rows.append((b,n,m,R+'img/'+i))
+rows.append(("LG","Mikroto'lqinli pech, grilli","MH6565DIS 25 l · MH6595GIH 25 l · MS2535GIS 25 l · MH6336GIB 23 l",O+'img/mw_grill.png'))
+rows.append(("LG","Mikroto'lqinli pech (solo)","MS2595DIS 25 l · MS2535GISH 25 l · MS2336GIH 23 l · MW23W35GIB 23 l · MS2044V 20 l · MS2042DB 20 l · MS2042DY 20 l",O+'img/mw_solo.png'))
 rows.append(("cat","Muzlatkich va vitrinalar"))
 for b,n,m,i in [("KLEO","Sovutish vitrinasi","VS 50 T · VS 100 T · VS 350 T","kleo/kleo_001.jpg"),
  ("KLEO","Muzlatgich (sandiq)","KDF 300 · KDF 300 A+","kleo/kleo_003.jpg"),("KLEO","Muzlatkich No Frost","FNF 440 W · FNF 470 I","kleo/kleo_008.jpg")]:
