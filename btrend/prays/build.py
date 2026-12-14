@@ -92,8 +92,9 @@ for b,n,m,i in [("MAK PLAST","Bolalar vannasi","Universal · Chiko · Yangi · D
  ("ASL NAFIS","Likopcha «Serviz» (chinni)","150 mm · 175 mm","aslnafis/an003.jpg")]:
     rows.append((b,n,m,R+'img/'+i))
 rows.append(("cat","Santexnika"))
-rows.append(("ASL NAFIS","Rakovina (chinni, oyoqli)","Oyoqli (pyedestal)",O+'img/rakovina.png'))
+rows.append(("ASL NAFIS","Rakovina (chinni, oyoqli)","Oyoqli",O+'img/rakovina.png'))
 rows.append(("ASL NAFIS","Unitaz (chinni, bachokli)","Kompakt",O+'img/unitaz.png'))
+rows.append(("ASL NAFIS","Chashagen (tovoqli unitaz, polga o'rnatiladigan)","Chashagen",O+'img/chashagen.png'))
 rows.append(("cat","Kompyuter texnikasi"))
 rows.append(("—","Monoblok (kompyuter, monitor ichida)","Katalog № O8354179",O+'img/monoblok.png'))
 rows.append(("cat","Kanselyariya va ofis tovarlari — eng ko'p talab qilinadigan 30 tur"))
