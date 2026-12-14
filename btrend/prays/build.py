@@ -98,6 +98,7 @@ rows.append(("ASL NAFIS","Rakovina (chinni, oyoqli)","Oyoqli",O+'img/rakovina.pn
 rows.append(("ASL NAFIS","Unitaz (chinni, bachokli)","Kompakt",O+'img/unitaz.png'))
 rows.append(("ASL NAFIS","Chashagen (tovoqli unitaz, polga o'rnatiladigan)","Chashagen",O+'img/chashagen.png'))
 rows.append(("cat","Kompyuter texnikasi"))
+rows.append(("LENOVO","Noutbuk 15,6\" FHD (AMD Ryzen 5, 8–16 GB, SSD 256–512 GB)","V15 G4",O+'img/nb_lenovo_v15.png'))
 rows.append(("—","Monoblok (kompyuter, monitor ichida)","Katalog № O8354179",O+'img/monoblok.png'))
 rows.append(("cat","Printerlar va MFU"))
 for m_,n_,f_ in [("i-SENSYS MF275dw","Lazerli MFU (printer, skaner, nusxa, faks), Wi-Fi, ikki tomonlama","pr_mf275dw"),
