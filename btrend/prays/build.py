@@ -71,8 +71,8 @@ COL=[("ARTEL","Kolonna konditsioner Everest (inverter va oddiy)","24 · 48 · 60
  ("SHIVAKI","Kolonna konditsioner Sendo Inverter","24 · 90",None),
  ("SHIVAKI","Kolonna konditsioner Sensei (inverter va oddiy)","24 · 30 · 48 · 60",None),
  ("SHIVAKI","Kolonna konditsioner Sakura Inverter","24",None),
- ("AVALON","Kolonna konditsioner Inverter","24",None),
- ("PREMIER","Kolonna konditsioner Floor Stand (PRMFS)","24 · 60",None)]
+ ("AVALON","Kolonna konditsioner Inverter","24","col_avalon"),
+ ("PREMIER","Kolonna konditsioner Floor Stand (PRMFS)","24 · 60","col_premier")]
 for b_,n_,m_,k_ in COL: rows.append((b_,n_,m_,O+f'img/ac_{k_}.png' if k_ else None))
 rows.append(("cat","Oshxona texnikasi"))
 for b,n,m,i in [("FERRE","Gaz plita","LP-21 B-ECO · LP-22 W-ECO · LP-21 BR · LP-22 W","ferre/ferre_010.jpg"),
