@@ -1,0 +1,111 @@
+1
+00:00:00,150 --> 00:00:02,600
+To'xtang! Bu yil Qorboboning o'rniga robot keldi.
+
+2
+00:00:03,450 --> 00:00:06,300
+Qarorgohga yaltiroq temir Qorbobo o'rnatildi.
+
+3
+00:00:06,300 --> 00:00:09,100
+Chol esa qutisini olib, tog'dagi uyiga jo'nadi.
+
+4
+00:00:09,820 --> 00:00:11,600
+Robot tog'-tog' xatni bir soniyada o'qidi.
+
+5
+00:00:11,600 --> 00:00:13,420
+Birorta sovg'a kechikmadi.
+
+6
+00:00:14,100 --> 00:00:18,370
+Lekin Yangi yil kechasi Madina sovg'asini ochib, negadir xafa bo'ldi.
+
+7
+00:00:19,060 --> 00:00:21,560
+Robot uning xatini qayta o'qidi: «Qo'g'irchoq.»
+
+8
+00:00:22,080 --> 00:00:23,700
+Pastida esa kichkina qilib:
+
+9
+00:00:23,700 --> 00:00:26,720
+«Buvijonim qishloqda yolg'iz. U ham biz bilan bo'lsin.»
+
+10
+00:00:27,460 --> 00:00:28,850
+Robotning javobi qisqa bo'ldi:
+
+11
+00:00:29,340 --> 00:00:31,390
+«Buvi — mahsulot emas. Topilmadi.»
+
+12
+00:00:32,220 --> 00:00:35,110
+O'sha kecha robot tog'dagi kichkina uyning eshigini qoqdi.
+
+13
+00:00:35,520 --> 00:00:37,100
+Birinchi marta yordam so'radi.
+
+14
+00:00:37,880 --> 00:00:40,150
+Qorbobo sandalda xatni o'qib, jilmaydi.
+
+15
+00:00:40,560 --> 00:00:42,540
+Robot faqat yozilganini o'qiydi.
+
+16
+00:00:43,000 --> 00:00:45,150
+Qorbobo esa satr orasini o'qiydi.
+
+17
+00:00:46,020 --> 00:00:47,500
+Robot chanani haydadi.
+
+18
+00:00:47,500 --> 00:00:50,810
+Qorbobo esa uzoq qishloqqa borib, buvining qo'lidan tutdi.
+
+19
+00:00:54,270 --> 00:00:57,320
+Buvi o'zi yopgan tandir noni bilan kirib keldi.
+
+20
+00:00:57,790 --> 00:00:59,960
+Madina yugurib borib, uni quchoqladi.
+
+21
+00:01:00,560 --> 00:01:02,300
+Bobolarimiz bejiz aytmagan:
+
+22
+00:01:02,300 --> 00:01:05,100
+qarisi bor uyning parisi bor.
+
+23
+00:01:05,930 --> 00:01:11,280
+Yarim tunda chanadan eski 2026 tushib, qorda erib ketdi.
+
+24
+00:01:11,710 --> 00:01:15,860
+O'rniga yangi, porloq 2027 keldi!
+
+25
+00:01:16,540 --> 00:01:19,770
+AI ishni tez qiladi. Mehrni esa odam beradi.
+
+26
+00:01:20,270 --> 00:01:22,610
+Ikkalasi birga — zo'r jamoa.
+
+27
+00:01:23,340 --> 00:01:25,930
+Yangi yil tabrigi yoki xarid ro'yxati kerakmi?
+
+28
+00:01:26,310 --> 00:01:29,360
+@sahiychishopbot bir daqiqada tayyorlab beradi.
